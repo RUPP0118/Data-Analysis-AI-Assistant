@@ -1,0 +1,24 @@
+# Environment variables and local secrets
+.env
+.env.*
+!.env.example
+.envrc
+
+# Python bytecode and virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Local application data
+data/
+
+# Generated charts
+static/charts/*.png
+
+# Local editor / OS files
+.claude/
+.DS_Store
+Thumbs.db

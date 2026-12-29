@@ -1,0 +1,38 @@
+AI DATA SCIENTIST - HOW TO RUN
+==============================
+
+ONE-TIME SETUP
+1. Open Anaconda Prompt (or a terminal with Conda installed).
+2. Activate the project environment:
+
+   conda activate ai-analyst
+
+3. From this project folder, install the dependencies:
+
+   pip install -r requirements.txt
+
+4. If you have not already configured your API key, copy .env.example
+   to .env and add your own Anthropic API key to .env. Never commit .env.
+
+START
+1. Open Anaconda Prompt.
+2. Activate the environment and change to this project folder. Replace
+   the example path below with the folder where you saved this project:
+
+   conda activate ai-analyst
+   cd "path\to\Group-Project-main"
+   uvicorn app.main:app --reload
+
+3. Wait until it says "Uvicorn running on http://127.0.0.1:8000".
+   Leave this window open.
+4. In your browser, go to: http://localhost:8000
+
+STOP
+1. Click on the terminal window running the server.
+2. Press Ctrl + C.
+3. Close the window.
+
+TIPS
+- If the page acts strangely after an update, press Ctrl + Shift + R.
+- After changing .env (API key or model), restart the server.
+- Sample data to test with: sample_data\customer_churn.csv

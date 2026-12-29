@@ -1,0 +1,2001 @@
+customer_id,signup_date,region,plan,contract_type,tenure_months,monthly_charges,total_charges,support_calls,satisfaction_score,churned
+C10000,2021-05-24,East,Basic,Two year,54,27.15,1466.04,3,3.0,Yes
+C10001,2022-11-16,West,Standard,Month-to-month,25,57.07,1426.77,3,4.0,Yes
+C10002,2023-03-06,East,Premium,Month-to-month,61,99.05,6041.98,0,3.0,No
+C10003,2023-01-31,North,Standard,One year,11,52.55,578.07,1,2.0,No
+C10004,2023-02-04,South,Standard,Month-to-month,1,53.08,53.08,2,3.0,Yes
+C10005,2021-06-27,West,Standard,Two year,48,62.7,3009.56,5,4.0,No
+C10006,2023-06-28,North,Standard,Month-to-month,3,63.81,191.44,1,2.0,Yes
+C10007,2023-09-01,West,Standard,Month-to-month,31,55.43,1718.21,1,2.0,Yes
+C10008,2022-04-20,East,Basic,One year,47,20.16,947.46,4,3.0,No
+C10009,2022-09-25,South,Basic,Month-to-month,20,42.54,850.78,1,4.0,No
+C10010,2021-09-11,South,Basic,One year,21,35.32,741.69,5,1.0,Yes
+C10011,2024-06-20,North,Standard,Month-to-month,17,60.93,1035.8,2,3.0,Yes
+C10012,2024-01-23,North,Standard,Month-to-month,1,52.69,52.69,1,2.0,Yes
+C10013,2022-05-30,South,Standard,One year,69,55.34,3818.5,1,5.0,No
+C10014,2023-02-07,South,Basic,Month-to-month,49,30.23,1481.48,5,3.0,Yes
+C10015,2022-08-25,East,Premium,Two year,35,93.1,3258.54,2,3.0,No
+C10016,2023-04-10,West,Basic,Month-to-month,15,38.3,574.48,0,4.0,No
+C10017,2023-10-26,East,Premium,Month-to-month,72,99.61,7171.65,0,3.0,No
+C10018,2022-08-27,East,Standard,Two year,13,61.12,794.61,1,3.0,No
+C10019,2022-06-19,West,Standard,Month-to-month,24,52.7,1264.71,1,3.0,Yes
+C10020,2023-01-12,North,Premium,Month-to-month,30,93.42,2802.53,3,2.0,Yes
+C10021,2023-10-14,North,Standard,Month-to-month,16,54.12,865.98,2,2.0,Yes
+C10022,2023-11-02,East,Standard,One year,44,60.43,2659.03,1,3.0,No
+C10023,2022-12-02,North,Basic,Month-to-month,52,27.22,1415.61,0,3.0,No
+C10024,2022-10-15,North,Standard,One year,2,57.08,114.17,2,4.0,No
+C10025,2021-06-02,South,Basic,Two year,66,30.66,2023.69,0,2.0,No
+C10026,2023-07-10,South,Basic,One year,28,30.13,843.61,1,4.0,No
+C10027,2024-03-21,West,Basic,One year,12,37.58,450.92,1,4.0,No
+C10028,2023-11-16,East,Standard,Two year,3,57.63,172.89,2,,No
+C10029,2024-03-15,South,Basic,Month-to-month,63,22.8,1436.54,0,3.0,No
+C10030,2023-07-28,South,Standard,Two year,28,58.73,1644.34,1,2.0,No
+C10031,2021-06-14,North,Basic,One year,43,37.45,1610.46,2,2.0,No
+C10032,2023-06-08,North,Basic,Month-to-month,7,25.52,178.65,2,,No
+C10033,2022-03-06,North,Premium,Month-to-month,66,99.08,6539.59,3,3.0,No
+C10034,2023-05-08,East,Basic,Month-to-month,63,26.68,1680.97,2,3.0,No
+C10035,2023-01-08,North,Standard,Month-to-month,69,61.19,4222.12,0,3.0,No
+C10036,2022-02-14,South,Basic,One year,54,30.32,1637.02,2,3.0,No
+C10037,2021-05-18,North,Basic,One year,31,24.01,744.18,3,3.0,No
+C10038,2023-10-11,West,Basic,Month-to-month,20,27.45,548.99,1,2.0,Yes
+C10039,2022-06-09,North,Standard,Two year,68,64.36,4376.45,4,2.0,No
+C10040,2023-12-18,North,Basic,One year,36,35.27,1269.62,2,4.0,Yes
+C10041,2021-03-27,West,Premium,Month-to-month,13,104.25,1355.22,0,5.0,No
+C10042,2022-12-16,South,Premium,Month-to-month,37,103.89,3844.05,1,3.0,Yes
+C10043,2022-11-23,West,Standard,Month-to-month,32,56.83,1818.65,0,3.0,Yes
+C10044,2021-11-04,East,Basic,Two year,8,26.65,213.21,5,4.0,No
+C10045,2022-09-20,East,Basic,One year,32,34.29,1097.14,0,3.0,No
+C10046,2023-03-25,North,Basic,Month-to-month,3,21.88,65.64,3,2.0,Yes
+C10047,2024-04-21,South,Basic,One year,18,28.46,512.26,2,3.0,No
+C10048,2021-06-30,South,Premium,One year,64,87.84,5621.95,4,3.0,Yes
+C10049,2023-11-12,West,Basic,One year,35,26.56,929.67,1,5.0,No
+C10050,2023-03-09,South,Standard,Month-to-month,19,54.63,1038.06,4,2.0,Yes
+C10051,2021-12-17,East,Standard,Month-to-month,55,51.69,2843.06,0,4.0,No
+C10052,2021-05-13,North,Basic,Month-to-month,48,32.22,1546.53,2,3.0,No
+C10053,2023-06-05,South,Basic,Two year,8,24.46,195.71,3,4.0,No
+C10054,2023-10-13,South,Standard,Month-to-month,2,56.64,113.27,1,4.0,No
+C10055,2024-05-29,North,Standard,Month-to-month,35,57.28,2004.89,2,3.0,No
+C10056,2023-03-03,West,Basic,One year,34,24.46,831.67,3,2.0,No
+C10057,2021-06-16,South,Premium,Month-to-month,38,107.19,4073.19,2,3.0,No
+C10058,2021-08-09,West,Basic,Two year,47,25.89,1216.84,0,3.0,No
+C10059,2022-11-23,East,Basic,Month-to-month,15,29.96,449.46,2,1.0,Yes
+C10060,2022-12-27,East,Basic,Month-to-month,46,21.1,970.72,0,4.0,No
+C10061,2021-07-07,East,Standard,Month-to-month,47,56.01,2632.64,3,3.0,Yes
+C10062,2024-05-18,East,Basic,Month-to-month,24,26.9,645.52,2,3.0,Yes
+C10063,2021-11-26,North,Basic,Month-to-month,19,26.99,512.9,2,3.0,Yes
+C10064,2021-01-24,South,Standard,Month-to-month,58,55.36,3210.9,2,3.0,No
+C10065,2022-10-05,North,Standard,One year,42,59.65,2505.28,2,,No
+C10066,2023-01-07,South,Standard,Month-to-month,51,67.99,3467.6,1,2.0,No
+C10067,2021-01-13,North,Standard,One year,42,58.02,2437.0,3,3.0,No
+C10068,2024-07-17,West,Standard,Month-to-month,34,57.99,1971.49,1,3.0,No
+C10069,2022-09-18,North,Basic,Month-to-month,54,26.51,1431.3,2,3.0,No
+C10070,2021-12-27,East,Standard,Two year,6,73.75,442.51,1,2.0,No
+C10071,2022-01-21,South,Basic,Two year,68,38.31,2605.35,0,3.0,No
+C10072,2024-04-06,West,Basic,One year,52,32.09,1668.64,2,2.0,No
+C10073,2021-03-23,East,Basic,Two year,67,32.96,2208.17,0,4.0,No
+C10074,2021-01-03,North,Basic,Month-to-month,12,24.62,295.49,2,4.0,No
+C10075,2022-11-23,West,Basic,Month-to-month,37,27.91,1032.59,3,4.0,Yes
+C10076,2023-06-16,West,Standard,Month-to-month,38,60.05,2281.86,2,3.0,No
+C10077,2021-09-18,West,Standard,Month-to-month,19,59.51,1130.75,1,3.0,Yes
+C10078,2023-06-07,East,Basic,Two year,48,23.76,1140.71,2,3.0,No
+C10079,2021-09-18,North,Basic,Month-to-month,18,24.22,435.92,1,4.0,No
+C10080,2023-08-05,North,Basic,Month-to-month,46,31.85,1464.94,2,3.0,No
+C10081,2024-05-08,West,Standard,One year,57,60.65,3457.09,1,3.0,Yes
+C10082,2024-05-15,East,Standard,Month-to-month,63,46.4,2923.27,1,1.0,Yes
+C10083,2022-07-22,North,Premium,Two year,55,99.35,5464.52,0,3.0,No
+C10084,2021-03-23,West,Basic,Month-to-month,34,36.3,1234.12,0,3.0,No
+C10085,2022-12-12,East,Premium,Month-to-month,58,95.01,5510.79,1,3.0,No
+C10086,2021-03-25,East,Premium,Month-to-month,41,100.23,4109.29,1,4.0,No
+C10087,2021-05-14,South,Basic,Month-to-month,61,20.25,1235.27,3,,No
+C10088,2022-06-13,South,Standard,One year,50,63.71,3185.71,4,1.0,No
+C10089,2024-05-22,North,Premium,Month-to-month,41,92.25,3782.33,2,4.0,Yes
+C10090,2022-03-16,North,Standard,Month-to-month,46,51.45,2366.56,4,,No
+C10091,2023-02-02,West,Basic,One year,65,26.95,1751.67,1,3.0,No
+C10092,2021-01-16,South,Standard,One year,72,72.76,5238.98,0,4.0,No
+C10093,2022-01-19,South,Premium,Month-to-month,48,95.22,4570.55,1,3.0,Yes
+C10094,2024-04-01,South,Basic,Month-to-month,1,21.39,21.39,0,3.0,Yes
+C10095,2023-05-12,East,Standard,Month-to-month,46,61.53,2830.49,2,4.0,No
+C10096,2024-04-21,North,Basic,Month-to-month,40,30.16,1206.57,2,4.0,Yes
+C10097,2023-04-18,South,Premium,Month-to-month,61,108.57,6622.91,2,2.0,Yes
+C10098,2023-09-17,North,Standard,Month-to-month,58,51.35,2978.42,1,3.0,No
+C10099,2022-09-24,North,Basic,Two year,47,19.44,913.56,1,4.0,No
+C10100,2022-11-10,West,Standard,Month-to-month,16,56.96,911.38,3,3.0,No
+C10101,2022-07-09,East,Standard,One year,56,61.04,3418.48,1,2.0,No
+C10102,2022-02-19,South,Basic,One year,11,30.92,340.1,1,3.0,No
+C10103,2021-05-03,South,Standard,Month-to-month,67,65.2,4368.38,4,3.0,No
+C10104,2022-01-04,West,Standard,Month-to-month,21,50.03,1050.6,2,2.0,Yes
+C10105,2023-09-16,South,Basic,Month-to-month,29,23.96,694.96,2,3.0,No
+C10106,2022-12-07,East,Standard,Month-to-month,42,58.04,2437.83,0,4.0,No
+C10107,2021-02-20,East,Premium,Month-to-month,55,103.76,5706.67,0,3.0,No
+C10108,2022-03-12,South,Standard,Two year,5,61.62,308.09,1,4.0,No
+C10109,2021-03-25,South,Standard,Month-to-month,22,56.34,1239.44,1,4.0,No
+C10110,2024-02-04,East,Basic,Month-to-month,31,22.81,707.19,4,,Yes
+C10111,2023-03-24,West,Basic,One year,36,34.01,1224.37,3,4.0,No
+C10112,2024-04-03,North,Premium,Month-to-month,35,104.41,3654.19,1,2.0,Yes
+C10113,2024-02-10,West,Standard,Month-to-month,63,74.78,4711.21,3,4.0,No
+C10114,2024-01-12,North,Premium,Month-to-month,43,97.77,4204.28,3,3.0,Yes
+C10115,2024-03-15,East,Standard,Month-to-month,71,68.37,4854.39,1,4.0,No
+C10116,2023-07-16,West,Standard,One year,56,51.71,2895.5,4,2.0,No
+C10117,2021-10-14,North,Standard,Month-to-month,69,55.62,3838.0,2,4.0,No
+C10118,2022-10-04,South,Standard,Month-to-month,46,54.84,2522.57,0,4.0,No
+C10119,2023-11-26,West,Basic,One year,55,26.09,1435.19,1,2.0,No
+C10120,2021-01-17,North,Standard,Month-to-month,41,53.67,2200.43,2,,No
+C10121,2021-08-26,East,Standard,Two year,62,55.63,3448.77,0,3.0,Yes
+C10122,2024-04-24,East,Standard,Month-to-month,20,58.5,1170.02,1,2.0,No
+C10123,2021-09-07,South,Basic,Month-to-month,64,26.18,1675.21,2,3.0,Yes
+C10124,2022-09-01,East,Basic,Month-to-month,31,32.7,1013.8,2,3.0,No
+C10125,2022-08-24,North,Basic,Month-to-month,44,28.33,1246.51,1,4.0,No
+C10126,2021-11-19,North,Basic,One year,16,28.81,461.0,0,3.0,No
+C10127,2023-01-18,South,Premium,Month-to-month,18,107.49,1934.76,1,4.0,No
+C10128,2021-03-22,North,Standard,Month-to-month,25,60.67,1516.87,3,4.0,No
+C10129,2022-11-22,South,Standard,One year,2,59.73,119.46,3,3.0,Yes
+C10130,2024-07-15,West,Basic,Month-to-month,61,28.71,1751.3,0,4.0,No
+C10131,2024-04-04,East,Basic,Month-to-month,55,29.19,1605.49,1,4.0,No
+C10132,2022-09-22,South,Standard,Month-to-month,38,62.19,2363.37,2,2.0,No
+C10133,2022-10-09,North,Premium,Month-to-month,55,94.11,5175.95,3,4.0,No
+C10134,2021-11-20,West,Standard,Month-to-month,50,65.55,3277.72,0,4.0,No
+C10135,2022-04-16,South,Standard,One year,53,68.06,3607.29,0,4.0,No
+C10136,2022-12-01,West,Basic,One year,25,35.61,890.14,2,4.0,No
+C10137,2022-08-25,South,Basic,Two year,42,25.93,1089.19,3,4.0,No
+C10138,2022-12-20,South,Standard,One year,1,49.46,49.46,2,4.0,No
+C10139,2021-08-29,West,Standard,Two year,48,56.26,2700.26,1,2.0,No
+C10140,2023-07-01,East,Basic,One year,10,29.73,297.28,1,4.0,No
+C10141,2023-07-27,East,Basic,Month-to-month,52,33.69,1751.97,0,3.0,Yes
+C10142,2023-03-08,South,Standard,Month-to-month,52,57.75,3003.1,3,3.0,Yes
+C10143,2021-08-18,West,Basic,Month-to-month,39,27.04,1054.59,0,,No
+C10144,2023-04-03,,Standard,Month-to-month,20,67.76,1355.29,2,3.0,No
+C10145,2022-09-20,West,Basic,Month-to-month,48,24.89,1194.58,1,5.0,No
+C10146,2023-07-16,North,Standard,One year,20,65.09,1301.77,1,4.0,No
+C10147,2021-04-30,South,Basic,One year,17,34.14,580.46,1,3.0,No
+C10148,2022-09-21,South,Standard,One year,49,51.01,2499.39,1,4.0,No
+C10149,2023-07-27,West,Premium,Month-to-month,39,100.46,3917.97,2,4.0,No
+C10150,2021-06-12,North,Standard,Month-to-month,12,55.55,666.6,3,4.0,Yes
+C10151,2022-04-17,West,Standard,Month-to-month,46,53.25,2449.5,0,4.0,No
+C10152,2023-10-03,East,Basic,Two year,55,17.95,987.21,1,3.0,No
+C10153,2023-10-19,East,Premium,Month-to-month,41,89.62,3674.23,1,3.0,No
+C10154,2022-11-05,East,Basic,Month-to-month,26,31.26,812.8,1,1.0,No
+C10155,2021-08-06,West,Premium,One year,19,96.54,1834.31,1,2.0,Yes
+C10156,2023-11-06,South,Premium,Month-to-month,6,100.43,602.58,3,4.0,Yes
+C10157,2022-09-27,South,Standard,Two year,10,52.58,525.78,2,3.0,No
+C10158,2022-05-16,North,Premium,Month-to-month,60,96.94,5816.45,1,5.0,No
+C10159,2024-02-10,North,Standard,Month-to-month,48,57.23,2746.98,1,5.0,No
+C10160,2023-04-15,North,Standard,Month-to-month,56,49.74,2785.71,2,2.0,No
+C10161,2023-08-07,West,Basic,Month-to-month,9,19.05,171.49,1,4.0,Yes
+C10162,2022-06-22,West,Premium,One year,45,101.41,4563.6,0,5.0,No
+C10163,2021-09-26,North,Premium,Month-to-month,58,99.69,5782.12,0,3.0,Yes
+C10164,2022-10-02,East,Basic,Month-to-month,14,23.34,326.78,1,4.0,Yes
+C10165,2021-05-08,South,Basic,One year,14,28.23,395.21,3,3.0,No
+C10166,2023-07-23,East,Standard,Month-to-month,46,62.72,2885.1,3,3.0,Yes
+C10167,2023-02-15,East,Standard,Two year,56,69.59,3896.99,2,3.0,No
+C10168,2022-06-20,South,Basic,One year,66,23.61,1558.09,4,3.0,No
+C10169,2024-06-27,West,Premium,One year,26,102.45,2663.71,2,4.0,Yes
+C10170,2024-03-09,South,Basic,Two year,20,41.28,825.53,0,3.0,No
+C10171,2022-06-11,East,Premium,Two year,65,99.21,6448.91,1,4.0,Yes
+C10172,2021-01-10,East,Standard,Month-to-month,41,67.45,2765.45,3,2.0,No
+C10173,2023-07-03,North,Standard,One year,17,43.62,741.61,1,,No
+C10174,2023-12-26,North,Basic,Month-to-month,7,37.34,261.4,1,4.0,Yes
+C10175,2023-06-06,South,Basic,Month-to-month,12,28.76,345.17,1,3.0,No
+C10176,2024-05-24,East,Basic,Month-to-month,70,17.79,1245.48,0,4.0,No
+C10177,2024-06-25,West,Standard,Month-to-month,49,63.41,3107.02,1,3.0,No
+C10178,2021-03-16,East,Standard,Month-to-month,56,65.0,3639.74,1,3.0,Yes
+C10179,2022-06-14,North,Premium,Month-to-month,56,105.93,5932.13,1,4.0,No
+C10180,2024-02-24,West,Basic,One year,43,35.88,1542.74,5,1.0,No
+C10181,2021-04-27,West,Premium,Month-to-month,26,98.65,2564.89,0,4.0,No
+C10182,2022-07-03,West,Basic,Month-to-month,19,24.43,464.1,0,4.0,No
+C10183,2021-05-09,South,Premium,Month-to-month,34,96.11,3267.87,0,3.0,Yes
+C10184,2021-09-16,West,Premium,Month-to-month,53,98.62,5226.88,1,4.0,Yes
+C10185,2024-03-28,North,Basic,One year,48,31.21,1498.19,1,4.0,No
+C10186,2022-11-13,North,Premium,Month-to-month,34,95.99,3263.81,0,2.0,Yes
+C10187,2021-10-07,North,Standard,One year,22,59.11,1300.44,1,4.0,Yes
+C10188,2021-10-20,North,Standard,Month-to-month,60,63.98,3838.96,1,4.0,Yes
+C10189,2023-01-30,North,Premium,Month-to-month,29,100.74,2921.41,0,3.0,No
+C10190,2023-02-20,North,Standard,Two year,11,72.32,795.52,3,3.0,No
+C10191,2023-04-09,East,Standard,Month-to-month,41,71.52,2932.22,3,4.0,Yes
+C10192,2023-01-16,North,Basic,Month-to-month,8,22.07,176.56,1,3.0,No
+C10193,2024-03-16,East,Premium,Month-to-month,22,95.48,2100.66,4,1.0,Yes
+C10194,2023-12-06,North,Premium,Month-to-month,20,91.12,1822.41,0,4.0,No
+C10195,2022-07-07,East,Basic,Month-to-month,11,21.97,241.68,1,3.0,No
+C10196,2021-04-05,North,Standard,Two year,48,62.04,2977.85,3,1.0,No
+C10197,2021-11-23,South,Basic,Month-to-month,66,22.98,1516.91,1,3.0,Yes
+C10198,2023-07-06,West,Basic,One year,18,22.66,407.89,2,1.0,Yes
+C10199,2024-03-25,South,Basic,Month-to-month,9,27.24,245.12,2,3.0,Yes
+C10200,2021-02-16,West,Standard,Two year,23,63.54,1461.39,1,5.0,No
+C10201,2023-03-09,East,Basic,Month-to-month,72,26.73,1924.77,1,1.0,No
+C10202,2023-09-18,East,Basic,Month-to-month,59,26.72,1576.54,0,4.0,No
+C10203,2024-07-13,North,Basic,Month-to-month,61,34.23,2088.25,1,3.0,No
+C10204,2023-06-09,East,Basic,One year,22,31.6,695.29,3,3.0,No
+C10205,2023-10-09,North,Standard,Month-to-month,33,61.51,2029.88,3,2.0,Yes
+C10206,2021-03-19,West,Basic,Month-to-month,9,34.41,309.68,2,4.0,No
+C10207,2023-05-14,West,Standard,Month-to-month,62,52.86,3277.44,1,3.0,No
+C10208,2021-02-08,West,Standard,One year,45,60.09,2704.22,1,,No
+C10209,2022-09-08,North,Basic,Month-to-month,5,25.09,125.45,1,2.0,Yes
+C10210,2021-03-19,South,Basic,Month-to-month,54,34.87,1883.21,4,2.0,No
+C10211,2021-01-02,South,Premium,One year,41,103.63,4248.92,3,4.0,No
+C10212,2023-03-27,North,Premium,One year,4,92.67,370.68,1,2.0,No
+C10213,2023-12-05,East,Premium,Month-to-month,26,106.71,2774.45,1,4.0,No
+C10214,2023-02-05,East,Basic,Month-to-month,44,21.94,965.24,1,4.0,Yes
+C10215,2022-04-10,South,Standard,Month-to-month,22,65.72,1445.88,1,2.0,Yes
+C10216,2023-01-13,West,Standard,Month-to-month,14,60.03,840.47,0,5.0,Yes
+C10217,2021-03-16,East,Basic,Month-to-month,65,23.69,1539.55,4,3.0,Yes
+C10218,2022-09-25,North,Standard,Two year,68,52.23,3551.55,0,5.0,No
+C10219,2023-08-20,East,Premium,Month-to-month,3,97.03,291.09,2,5.0,No
+C10220,2021-10-17,West,Premium,Two year,5,98.68,493.41,1,3.0,No
+C10221,2024-07-05,North,Basic,Month-to-month,63,24.63,1551.9,2,3.0,No
+C10222,2021-08-29,East,Basic,Month-to-month,21,32.15,675.05,1,2.0,Yes
+C10223,2023-08-15,East,Premium,Month-to-month,6,90.56,543.37,2,2.0,Yes
+C10224,2022-06-10,East,Premium,Month-to-month,35,98.78,3457.32,0,4.0,No
+C10225,2021-08-15,North,Standard,Two year,49,58.83,2882.57,1,3.0,No
+C10226,2021-04-17,East,Basic,Two year,25,17.78,444.49,0,3.0,Yes
+C10227,2022-03-24,East,Standard,Two year,21,60.65,1273.63,1,3.0,No
+C10228,2023-11-29,West,Standard,Month-to-month,25,51.37,1284.18,2,4.0,No
+C10229,2022-03-20,West,Standard,Month-to-month,38,44.08,1675.05,0,4.0,No
+C10230,2023-04-20,South,Basic,One year,26,25.2,655.17,4,3.0,No
+C10231,2022-01-31,East,Basic,Two year,67,27.47,1840.61,2,3.0,No
+C10232,2022-09-25,West,Basic,Month-to-month,57,34.16,1947.18,2,3.0,No
+C10233,2023-06-07,West,Basic,Two year,58,25.95,1505.1,1,5.0,No
+C10234,2023-09-13,North,Basic,Month-to-month,18,37.52,675.4,1,2.0,No
+C10235,2023-07-28,North,Premium,One year,8,107.32,858.54,1,2.0,No
+C10236,2022-12-11,East,Basic,Month-to-month,67,35.28,2363.53,4,3.0,Yes
+C10237,2021-12-29,North,Standard,Two year,22,66.64,1466.06,1,3.0,No
+C10238,2021-07-04,East,Standard,Two year,37,60.89,2252.95,1,4.0,No
+C10239,2022-05-24,West,Basic,Month-to-month,36,25.53,919.07,0,5.0,No
+C10240,2023-09-28,South,Standard,Month-to-month,46,62.65,2881.94,2,5.0,No
+C10241,2022-02-22,North,Basic,Month-to-month,52,34.54,1796.05,0,3.0,Yes
+C10242,2022-05-15,South,Standard,Month-to-month,12,60.23,722.78,3,3.0,No
+C10243,2021-12-02,East,Standard,Month-to-month,1,57.37,57.37,3,3.0,Yes
+C10244,2021-08-16,North,Standard,Month-to-month,52,49.55,2576.65,1,4.0,No
+C10245,2023-05-04,South,Standard,Month-to-month,63,62.82,3957.42,3,3.0,No
+C10246,2023-09-16,North,Premium,Month-to-month,59,100.9,5953.05,1,4.0,Yes
+C10247,2023-11-08,East,Premium,Month-to-month,61,91.12,5558.5,1,3.0,No
+C10248,2021-07-11,West,Standard,Two year,6,59.41,356.45,0,4.0,No
+C10249,2023-07-19,South,Standard,Month-to-month,69,63.09,4353.35,2,3.0,No
+C10250,2021-07-10,South,Basic,Two year,19,28.17,535.3,1,3.0,No
+C10251,2024-06-04,South,Premium,Month-to-month,15,103.45,1551.81,1,3.0,Yes
+C10252,2024-06-24,North,Standard,Month-to-month,56,63.28,3543.78,1,2.0,No
+C10253,2024-05-08,North,Premium,Two year,16,90.08,1441.33,3,4.0,Yes
+C10254,2023-04-27,South,Basic,Month-to-month,40,27.04,1081.47,0,4.0,Yes
+C10255,2024-06-06,South,Premium,Month-to-month,60,101.69,6101.16,3,,Yes
+C10256,2023-02-18,North,Basic,Month-to-month,62,34.24,2123.03,1,2.0,No
+C10257,2023-10-15,East,Standard,Two year,38,67.16,2552.2,2,1.0,Yes
+C10258,2022-04-23,East,Basic,Month-to-month,36,17.47,628.82,2,3.0,No
+C10259,2022-04-26,North,Basic,Month-to-month,18,28.43,511.67,0,3.0,No
+C10260,2023-06-30,North,Standard,Month-to-month,21,63.05,1324.15,4,3.0,Yes
+C10261,2023-08-28,East,Basic,Month-to-month,2,36.07,72.13,0,5.0,No
+C10262,2023-05-05,North,Basic,Two year,33,38.81,1280.68,1,4.0,No
+C10263,2024-06-11,North,Basic,Month-to-month,16,23.28,372.54,2,4.0,Yes
+C10264,2022-05-21,North,Premium,One year,45,96.61,4347.52,0,4.0,No
+C10265,2021-12-24,North,Basic,Two year,49,22.58,1106.31,1,3.0,No
+C10266,2021-08-23,West,Basic,Month-to-month,23,33.66,774.25,0,3.0,No
+C10267,2022-04-03,North,Premium,Month-to-month,53,90.98,4821.78,1,4.0,No
+C10268,2022-06-13,South,Standard,Month-to-month,72,65.83,4739.75,2,3.0,No
+C10269,2021-01-31,West,Standard,Month-to-month,26,64.36,1673.49,1,3.0,No
+C10270,2022-03-04,East,Premium,Month-to-month,43,101.7,4373.31,1,4.0,No
+C10271,2024-03-24,North,Basic,Month-to-month,67,15.96,1068.99,0,4.0,No
+C10272,2021-08-21,South,Standard,Month-to-month,8,54.8,438.43,2,4.0,No
+C10273,2023-11-02,West,Standard,One year,37,63.26,2340.45,0,3.0,No
+C10274,2024-06-12,South,Standard,Month-to-month,17,50.42,857.16,2,4.0,No
+C10275,2021-06-09,East,Standard,Two year,38,57.4,2181.07,1,4.0,No
+C10276,2023-10-07,North,Basic,Month-to-month,22,28.2,620.37,3,3.0,Yes
+C10277,2022-08-02,East,Basic,Month-to-month,29,34.09,988.62,3,2.0,No
+C10278,2022-03-27,East,Standard,Month-to-month,9,60.49,544.42,2,2.0,Yes
+C10279,2022-01-13,West,Standard,Month-to-month,30,60.44,1813.29,1,2.0,No
+C10280,2023-02-14,East,Basic,Month-to-month,53,26.21,1388.97,0,5.0,No
+C10281,2022-03-29,South,Basic,One year,26,28.85,750.04,0,2.0,No
+C10282,2022-08-18,North,Standard,Two year,13,58.02,754.26,4,3.0,No
+C10283,2022-07-24,South,Basic,Month-to-month,60,33.13,1987.83,2,3.0,No
+C10284,2022-11-30,East,Standard,Two year,12,57.75,693.02,4,2.0,Yes
+C10285,2024-05-09,North,Basic,Month-to-month,32,34.94,1118.1,2,3.0,No
+C10286,2021-06-05,North,Premium,Month-to-month,17,88.75,1508.74,1,3.0,Yes
+C10287,2022-02-10,South,Basic,Month-to-month,17,35.93,610.79,2,4.0,No
+C10288,2022-05-17,East,Standard,Two year,65,57.8,3757.31,5,,No
+C10289,2023-01-20,West,Basic,Month-to-month,32,35.5,1136.02,3,3.0,No
+C10290,2022-01-21,North,Standard,One year,64,59.31,3795.73,0,2.0,No
+C10291,2023-08-26,North,Standard,Month-to-month,67,63.88,4279.85,4,1.0,No
+C10292,2021-03-26,East,Basic,One year,48,37.67,1808.05,3,5.0,No
+C10293,2023-07-09,East,Premium,Month-to-month,47,95.53,4489.75,0,3.0,No
+C10294,2023-02-21,East,Standard,Month-to-month,55,59.29,3260.69,3,1.0,Yes
+C10295,2021-02-18,West,Basic,One year,8,27.8,222.42,0,5.0,No
+C10296,2022-09-04,West,Premium,Month-to-month,45,100.04,4502.02,1,2.0,Yes
+C10297,2022-03-27,West,Basic,Month-to-month,31,19.21,595.49,1,4.0,No
+C10298,2021-01-19,East,Premium,Two year,39,97.79,3813.98,1,4.0,No
+C10299,2023-12-13,South,Basic,Month-to-month,34,27.33,929.27,1,4.0,No
+C10300,2022-07-25,East,Premium,Month-to-month,63,94.15,5931.29,1,4.0,No
+C10301,2021-08-16,North,Basic,Month-to-month,2,27.65,55.31,2,2.0,No
+C10302,2023-02-23,East,Standard,Month-to-month,56,49.66,2781.14,1,2.0,No
+C10303,2022-08-09,East,Basic,Month-to-month,70,37.1,2596.69,2,3.0,Yes
+C10304,2023-04-25,East,Basic,Month-to-month,63,31.46,1981.77,3,3.0,No
+C10305,2023-10-22,South,Standard,One year,66,69.98,4618.36,1,3.0,No
+C10306,2021-10-13,South,Basic,Two year,13,23.62,307.12,0,4.0,No
+C10307,2021-09-25,South,Basic,One year,8,21.89,175.1,2,2.0,No
+C10308,2024-03-03,North,Basic,Month-to-month,18,30.48,548.59,3,1.0,Yes
+C10309,2022-09-28,West,Standard,Month-to-month,40,48.92,1956.62,2,3.0,No
+C10310,2021-07-17,South,Basic,One year,7,30.14,211.0,1,3.0,Yes
+C10311,2024-05-22,,Standard,Two year,23,54.63,1256.59,1,4.0,No
+C10312,2022-08-08,South,Basic,One year,11,26.82,295.0,2,5.0,No
+C10313,2021-05-07,East,Basic,Month-to-month,16,30.31,484.89,1,3.0,No
+C10314,2023-10-09,South,Premium,Month-to-month,37,99.07,3665.6,2,4.0,Yes
+C10315,2022-01-07,West,Standard,Two year,20,69.84,1396.71,5,2.0,Yes
+C10316,2022-08-25,West,Standard,Month-to-month,40,62.54,2501.74,3,4.0,No
+C10317,2021-02-03,South,Standard,Month-to-month,4,51.14,204.55,0,4.0,No
+C10318,2021-06-26,North,Premium,Two year,55,104.61,5753.3,2,3.0,No
+C10319,2021-03-17,East,Basic,Month-to-month,50,20.86,1042.76,2,4.0,No
+C10320,2022-10-05,West,Basic,Two year,46,29.31,1348.08,1,2.0,No
+C10321,2023-11-13,North,Standard,Month-to-month,27,51.4,1387.77,0,4.0,No
+C10322,2023-02-11,East,Basic,Month-to-month,65,23.88,1552.4,2,4.0,No
+C10323,2022-11-21,West,Basic,Month-to-month,51,36.58,1865.56,1,5.0,No
+C10324,2024-02-06,West,Premium,One year,24,95.49,2291.69,0,2.0,No
+C10325,2023-03-12,North,Standard,Month-to-month,59,54.97,3243.19,2,3.0,Yes
+C10326,2022-02-03,North,Basic,Two year,69,25.45,1756.36,0,5.0,No
+C10327,2021-12-06,West,Basic,Month-to-month,42,26.93,1131.19,1,3.0,No
+C10328,2024-07-08,North,Standard,Two year,34,67.33,2289.21,2,3.0,No
+C10329,2023-07-06,North,Standard,Month-to-month,25,51.79,1294.82,4,4.0,No
+C10330,2023-12-04,East,Basic,Month-to-month,24,21.45,514.81,1,5.0,No
+C10331,2021-07-08,South,Premium,Month-to-month,11,102.21,1124.36,3,3.0,Yes
+C10332,2022-06-15,East,Premium,One year,5,89.32,446.61,1,3.0,No
+C10333,2021-09-18,North,Premium,Month-to-month,47,96.61,4540.51,2,3.0,No
+C10334,2021-02-21,West,Premium,One year,44,105.48,4641.15,1,3.0,No
+C10335,2021-03-22,North,Standard,Month-to-month,49,58.78,2880.14,0,3.0,No
+C10336,2024-04-11,East,Basic,One year,63,25.92,1633.22,2,2.0,No
+C10337,2024-05-14,North,Standard,Two year,57,54.56,3109.73,0,4.0,No
+C10338,2022-03-07,South,Basic,Month-to-month,17,23.33,396.61,0,4.0,No
+C10339,2022-03-04,North,Standard,Month-to-month,10,55.26,552.58,1,4.0,No
+C10340,2022-03-11,South,Basic,Two year,36,29.56,1064.33,0,4.0,No
+C10341,2022-01-12,South,Basic,Two year,4,36.13,144.51,0,3.0,No
+C10342,2021-09-04,East,Standard,Two year,44,64.48,2837.02,4,3.0,No
+C10343,2022-07-03,South,Basic,Month-to-month,64,25.4,1625.34,0,4.0,No
+C10344,2022-05-31,North,Standard,One year,53,54.41,2883.68,2,3.0,No
+C10345,2021-10-30,West,Standard,Month-to-month,44,62.86,2765.96,4,2.0,Yes
+C10346,2021-12-08,West,Premium,Month-to-month,60,87.98,5278.58,0,4.0,No
+C10347,2024-03-30,West,Standard,One year,7,56.13,392.93,1,3.0,No
+C10348,2021-09-16,North,Premium,Month-to-month,30,96.8,2904.12,0,4.0,Yes
+C10349,2021-12-31,South,Standard,Month-to-month,52,52.14,2711.4,0,4.0,No
+C10350,2022-10-07,North,Premium,Month-to-month,71,92.82,6590.45,1,4.0,No
+C10351,2021-03-01,North,Premium,Month-to-month,5,100.78,503.89,1,3.0,No
+C10352,2021-04-04,North,Basic,Month-to-month,5,18.91,94.54,1,,No
+C10353,2023-12-30,South,Basic,One year,46,23.29,1071.22,3,2.0,No
+C10354,2021-07-24,North,Basic,Month-to-month,49,24.86,1218.09,4,2.0,Yes
+C10355,2023-08-03,North,Basic,Two year,40,29.18,1167.14,3,3.0,No
+C10356,2022-09-19,West,Basic,Two year,7,20.56,143.94,1,4.0,No
+C10357,2021-08-26,South,Premium,Two year,52,105.12,5466.34,3,3.0,No
+C10358,2023-08-19,North,Basic,One year,37,26.85,993.56,0,4.0,No
+C10359,2022-05-04,East,Basic,Month-to-month,7,27.13,189.92,0,3.0,Yes
+C10360,2023-10-09,North,Standard,Month-to-month,3,56.52,169.56,0,4.0,No
+C10361,2021-07-26,South,Basic,Month-to-month,66,24.67,1628.48,0,3.0,No
+C10362,2021-01-31,North,Basic,Month-to-month,61,22.85,1393.76,1,3.0,No
+C10363,2024-03-15,South,Premium,Month-to-month,68,105.45,7170.73,2,3.0,Yes
+C10364,2024-04-08,East,Standard,Two year,13,59.85,778.06,3,2.0,Yes
+C10365,2024-04-01,South,Basic,Two year,71,27.99,1987.45,4,3.0,No
+C10366,2022-05-16,South,Basic,One year,38,34.53,1312.2,3,3.0,Yes
+C10367,2021-03-11,East,Basic,Month-to-month,56,24.42,1367.55,2,4.0,No
+C10368,2023-09-26,West,Premium,Two year,47,102.36,4810.72,1,3.0,No
+C10369,2021-10-10,North,Standard,Two year,23,58.76,1351.37,2,4.0,No
+C10370,2023-02-27,North,Basic,Month-to-month,25,23.35,583.83,1,5.0,No
+C10371,2022-06-19,North,Standard,Month-to-month,71,63.11,4480.9,3,3.0,Yes
+C10372,2022-04-12,West,Basic,Month-to-month,67,19.76,1324.13,1,4.0,No
+C10373,2023-03-17,West,Standard,Month-to-month,45,62.46,2810.62,0,3.0,No
+C10374,2022-09-03,North,Basic,Two year,43,23.37,1004.82,0,3.0,No
+C10375,2023-12-16,West,Basic,Month-to-month,52,31.02,1612.83,3,,Yes
+C10376,2023-11-03,North,Basic,Month-to-month,62,36.76,2279.15,3,3.0,No
+C10377,2024-03-13,South,Basic,Month-to-month,48,31.95,1533.45,1,2.0,No
+C10378,2021-06-10,South,Premium,Two year,17,95.02,1615.37,2,3.0,No
+C10379,2024-04-27,West,Premium,Month-to-month,15,98.41,1476.13,1,2.0,Yes
+C10380,2021-02-12,North,Standard,One year,69,56.4,3891.63,0,,No
+C10381,2023-01-18,South,Standard,Month-to-month,62,51.64,3201.38,4,3.0,No
+C10382,2022-08-27,East,Basic,One year,15,22.02,330.33,0,4.0,Yes
+C10383,2023-08-23,North,Basic,Two year,47,28.82,1354.42,1,2.0,No
+C10384,2024-04-25,North,Premium,Two year,30,101.73,3051.91,0,3.0,No
+C10385,2024-03-07,South,Premium,Two year,16,88.12,1409.96,2,5.0,No
+C10386,2022-11-05,West,Basic,Month-to-month,42,28.12,1180.95,4,3.0,No
+C10387,2023-08-22,East,Standard,Month-to-month,28,61.53,1722.91,2,3.0,No
+C10388,2023-07-03,West,Premium,Month-to-month,61,99.18,6050.03,2,1.0,No
+C10389,2022-08-27,East,Premium,Month-to-month,11,92.61,1018.66,2,2.0,Yes
+C10390,2022-11-18,East,Basic,Month-to-month,52,34.64,1801.12,4,3.0,Yes
+C10391,2023-12-13,West,Standard,One year,32,51.34,1642.8,1,4.0,No
+C10392,2023-06-25,East,Basic,Month-to-month,66,32.34,2134.43,0,4.0,No
+C10393,2023-03-28,East,Standard,Month-to-month,72,67.96,4893.28,3,4.0,No
+C10394,2021-01-17,South,Standard,One year,39,46.46,1811.83,4,3.0,No
+C10395,2022-01-08,North,Basic,One year,28,30.02,840.54,1,4.0,No
+C10396,2022-01-12,East,Basic,Two year,58,30.35,1760.1,0,2.0,No
+C10397,2021-02-08,North,Standard,Month-to-month,29,59.83,1734.99,4,5.0,No
+C10398,2024-01-25,West,Standard,Month-to-month,31,53.96,1672.73,2,3.0,No
+C10399,2023-09-20,East,Premium,Two year,58,96.64,5605.35,0,3.0,No
+C10400,2023-06-19,South,Basic,Month-to-month,3,20.24,60.72,0,5.0,Yes
+C10401,2021-01-27,West,Basic,One year,6,29.26,175.54,0,4.0,No
+C10402,2024-02-16,North,Standard,Month-to-month,17,61.64,1047.91,1,4.0,Yes
+C10403,2023-10-24,South,Premium,Month-to-month,9,94.55,850.91,2,3.0,Yes
+C10404,2024-06-29,North,Standard,One year,3,53.01,159.03,3,3.0,Yes
+C10405,2023-10-12,West,Basic,One year,54,25.68,1386.48,1,4.0,No
+C10406,2022-09-13,East,Standard,One year,5,58.41,292.05,3,2.0,Yes
+C10407,2021-09-07,West,Premium,Month-to-month,10,98.82,988.15,4,2.0,Yes
+C10408,2024-06-29,North,Premium,One year,3,97.84,293.52,0,3.0,Yes
+C10409,2024-01-18,West,Premium,Month-to-month,45,98.86,4448.5,2,3.0,Yes
+C10410,2022-04-19,East,Basic,Month-to-month,13,20.73,269.43,2,2.0,No
+C10411,2022-12-26,East,Basic,Month-to-month,59,12.36,729.36,2,2.0,Yes
+C10412,2021-06-03,West,Premium,Month-to-month,48,102.08,4899.76,2,3.0,No
+C10413,2024-05-23,South,Standard,Month-to-month,41,66.82,2739.52,1,4.0,No
+C10414,2021-03-22,South,Premium,Month-to-month,14,90.09,1261.31,2,4.0,Yes
+C10415,2024-04-28,East,Basic,Month-to-month,6,24.52,147.09,0,4.0,No
+C10416,2022-08-26,West,Basic,Month-to-month,69,30.2,2083.99,2,3.0,Yes
+C10417,2021-01-31,South,Basic,Month-to-month,15,34.05,510.71,2,2.0,No
+C10418,2022-10-01,East,Premium,Two year,32,102.25,3271.98,0,4.0,No
+C10419,2021-11-02,North,Premium,Two year,39,105.95,4132.22,2,3.0,No
+C10420,2022-09-14,East,Basic,Month-to-month,43,28.11,1208.73,2,5.0,No
+C10421,2023-11-25,East,Premium,Month-to-month,69,100.86,6959.62,0,5.0,No
+C10422,2022-02-15,North,Basic,Month-to-month,13,30.85,401.02,2,4.0,Yes
+C10423,2022-11-17,East,Basic,Month-to-month,48,25.88,1242.34,1,3.0,No
+C10424,2021-02-19,North,Standard,Month-to-month,46,65.5,3012.81,0,2.0,Yes
+C10425,2021-07-09,West,Basic,Month-to-month,51,32.09,1636.6,2,3.0,No
+C10426,2024-06-05,South,Basic,Month-to-month,71,34.18,2426.61,5,2.0,Yes
+C10427,2022-10-28,South,Basic,Month-to-month,43,26.13,1123.38,2,4.0,No
+C10428,2021-07-31,East,Basic,One year,60,34.48,2068.83,1,3.0,No
+C10429,2022-03-29,,Standard,Month-to-month,24,52.22,1253.26,1,3.0,No
+C10430,2021-05-27,East,Basic,Two year,19,30.73,583.89,0,4.0,No
+C10431,2022-05-17,North,Standard,Two year,44,43.05,1893.99,3,4.0,No
+C10432,2022-08-31,East,Basic,Month-to-month,32,22.48,719.31,1,3.0,No
+C10433,2021-05-24,East,Basic,One year,1,32.74,32.74,0,4.0,No
+C10434,2022-11-10,West,Standard,Two year,34,55.76,1895.91,3,2.0,No
+C10435,2023-03-01,North,Basic,Month-to-month,30,29.43,882.89,1,3.0,Yes
+C10436,2022-11-13,South,Basic,One year,58,18.88,1094.79,1,3.0,No
+C10437,2023-12-14,East,Standard,Month-to-month,59,67.5,3982.68,1,4.0,No
+C10438,2024-04-27,East,Standard,Month-to-month,44,61.91,2724.03,2,3.0,Yes
+C10439,2022-05-17,North,Premium,Month-to-month,15,98.25,1473.8,4,4.0,Yes
+C10440,2023-02-23,East,Standard,Month-to-month,38,60.85,2312.21,2,4.0,Yes
+C10441,2022-02-15,North,Basic,One year,47,30.33,1425.56,3,2.0,No
+C10442,2021-10-18,North,Premium,Month-to-month,4,106.72,426.87,1,2.0,Yes
+C10443,2024-03-21,West,Standard,Month-to-month,52,59.66,3102.46,0,,No
+C10444,2021-10-11,North,Standard,Two year,33,49.76,1642.06,4,2.0,Yes
+C10445,2023-04-01,South,Basic,Month-to-month,12,26.9,322.81,2,3.0,Yes
+C10446,2023-12-23,East,Standard,Month-to-month,25,65.94,1648.52,1,3.0,Yes
+C10447,2024-06-22,,Standard,Two year,62,61.75,3828.23,3,4.0,No
+C10448,2022-05-22,East,Standard,One year,19,55.93,1062.71,2,4.0,No
+C10449,2024-01-02,West,Premium,One year,18,101.98,1835.72,1,3.0,No
+C10450,2024-05-29,South,Basic,Month-to-month,63,29.09,1832.41,1,3.0,No
+C10451,2021-10-03,,Premium,One year,70,101.98,7138.6,2,3.0,No
+C10452,2022-08-14,West,Standard,Month-to-month,28,49.09,1374.47,1,3.0,Yes
+C10453,2023-06-30,East,Standard,Month-to-month,25,53.13,1328.28,3,3.0,Yes
+C10454,2022-08-22,East,Premium,Month-to-month,20,102.31,2046.25,0,,No
+C10455,2021-07-23,South,Basic,Month-to-month,45,27.09,1219.23,2,3.0,No
+C10456,2024-06-27,East,Premium,Two year,8,100.47,803.72,2,1.0,Yes
+C10457,2021-08-02,South,Premium,One year,69,109.9,7582.92,2,3.0,Yes
+C10458,2022-02-01,East,Premium,Two year,10,96.57,965.73,3,3.0,No
+C10459,2023-04-10,South,Basic,Month-to-month,60,29.82,1789.15,0,3.0,No
+C10460,2021-11-10,South,Standard,Month-to-month,65,55.13,3583.63,0,4.0,No
+C10461,2021-02-08,East,Basic,Month-to-month,35,24.74,865.73,0,3.0,No
+C10462,2023-07-15,South,Standard,Month-to-month,39,57.96,2260.57,1,3.0,Yes
+C10463,2021-10-27,South,Premium,Month-to-month,15,89.88,1348.18,0,5.0,Yes
+C10464,2023-07-06,West,Basic,Month-to-month,37,16.06,594.11,1,4.0,No
+C10465,2024-06-13,South,Standard,Month-to-month,45,66.41,2988.48,0,4.0,Yes
+C10466,2023-01-20,West,Standard,Month-to-month,49,57.79,2831.93,0,3.0,No
+C10467,2022-01-19,East,Basic,Two year,43,34.99,1504.7,2,3.0,No
+C10468,2023-09-26,South,Premium,Month-to-month,46,99.12,4559.48,0,3.0,No
+C10469,2023-07-22,East,Standard,Two year,5,59.28,296.38,0,4.0,No
+C10470,2023-02-06,North,Basic,Month-to-month,2,32.33,64.67,5,2.0,Yes
+C10471,2023-07-10,South,Basic,Month-to-month,28,32.61,913.2,2,3.0,Yes
+C10472,2022-05-08,West,Standard,Two year,14,51.35,718.85,3,3.0,No
+C10473,2022-12-05,East,Basic,Month-to-month,67,35.49,2377.6,5,1.0,No
+C10474,2023-05-28,East,Standard,Month-to-month,51,52.71,2688.3,2,5.0,No
+C10475,2023-12-29,East,Basic,Month-to-month,38,29.6,1124.64,3,4.0,No
+C10476,2024-02-06,East,Standard,Month-to-month,50,73.39,3669.44,3,2.0,Yes
+C10477,2021-09-21,East,Basic,Month-to-month,14,28.87,404.25,1,2.0,No
+C10478,2022-02-20,South,Premium,One year,56,108.18,6057.99,0,3.0,No
+C10479,2021-06-30,North,Standard,One year,47,56.37,2649.3,2,2.0,No
+C10480,2024-06-28,North,Standard,Month-to-month,58,62.01,3596.33,1,3.0,No
+C10481,2023-10-29,North,Basic,Month-to-month,33,28.71,947.31,2,2.0,No
+C10482,2024-01-24,South,Basic,Month-to-month,49,30.86,1511.9,4,2.0,No
+C10483,2022-03-25,West,Premium,Two year,66,93.4,6164.08,2,3.0,No
+C10484,2024-06-05,South,Premium,Month-to-month,25,93.03,2325.63,0,4.0,No
+C10485,2021-09-18,South,Standard,Month-to-month,36,60.37,2173.47,1,2.0,Yes
+C10486,2023-12-26,South,Premium,One year,49,89.25,4373.13,4,3.0,No
+C10487,2022-11-04,East,Standard,Month-to-month,2,53.46,106.92,2,2.0,No
+C10488,2022-07-03,West,Standard,Two year,38,62.17,2362.44,5,,No
+C10489,2023-06-15,West,Basic,Two year,12,24.8,297.63,1,3.0,No
+C10490,2022-08-31,South,Basic,Month-to-month,47,23.2,1090.47,0,3.0,No
+C10491,2022-11-14,North,Standard,One year,13,51.92,674.91,2,4.0,No
+C10492,2023-02-07,West,Basic,Month-to-month,5,29.27,146.36,0,4.0,No
+C10493,2023-11-18,South,Basic,Two year,69,26.28,1813.1,1,3.0,No
+C10494,2022-10-16,East,Standard,Month-to-month,17,59.29,1007.89,3,2.0,Yes
+C10495,2022-03-28,North,Basic,Month-to-month,26,27.31,710.0,2,5.0,No
+C10496,2023-07-24,West,Basic,Month-to-month,40,39.25,1570.15,3,5.0,No
+C10497,2023-11-08,South,Basic,Month-to-month,26,25.85,672.19,3,,No
+C10498,2023-07-09,South,Standard,Month-to-month,40,46.94,1877.68,1,3.0,No
+C10499,2024-04-09,North,Premium,Two year,71,99.09,7035.53,4,3.0,No
+C10500,2023-02-02,South,Standard,One year,3,58.42,175.27,1,5.0,No
+C10501,2023-01-28,West,Standard,One year,15,59.33,889.9,0,3.0,Yes
+C10502,2023-03-22,West,Standard,One year,28,49.01,1372.31,2,5.0,No
+C10503,2023-05-26,South,Basic,Month-to-month,45,35.04,1576.77,0,3.0,No
+C10504,2021-01-25,East,Basic,Two year,37,28.23,1044.44,0,5.0,No
+C10505,2023-01-13,South,Premium,One year,69,98.16,6773.09,2,3.0,Yes
+C10506,2023-02-06,South,Premium,Month-to-month,12,89.15,1069.78,1,3.0,Yes
+C10507,2022-01-25,South,Basic,Month-to-month,66,31.18,2057.98,0,3.0,No
+C10508,2021-02-01,North,Basic,Month-to-month,6,28.03,168.17,1,3.0,Yes
+C10509,2021-11-19,South,Premium,Month-to-month,12,106.32,1275.79,2,4.0,Yes
+C10510,2023-06-08,East,Premium,Month-to-month,32,95.98,3071.39,1,3.0,No
+C10511,2023-07-28,East,Standard,Month-to-month,34,51.19,1740.33,2,3.0,No
+C10512,2021-07-06,North,Premium,Two year,68,99.16,6743.14,1,4.0,No
+C10513,2021-07-09,East,Standard,Month-to-month,19,53.07,1008.36,0,3.0,Yes
+C10514,2024-02-28,West,Premium,Month-to-month,34,100.84,3428.59,3,5.0,Yes
+C10515,2022-06-11,South,Basic,Month-to-month,51,22.08,1126.24,3,2.0,No
+C10516,2023-11-18,North,Basic,One year,46,27.66,1272.28,1,5.0,No
+C10517,2022-04-30,East,Standard,One year,18,57.09,1027.58,2,3.0,No
+C10518,2024-02-24,North,Basic,Month-to-month,11,28.21,310.34,1,4.0,No
+C10519,2024-03-04,East,Standard,Two year,13,55.41,720.31,1,5.0,No
+C10520,2021-11-27,South,Basic,Month-to-month,30,23.68,710.29,3,3.0,No
+C10521,2022-11-29,East,Standard,Month-to-month,20,58.07,1161.31,0,2.0,No
+C10522,2022-05-13,North,Premium,One year,38,95.03,3611.07,1,3.0,Yes
+C10523,2021-12-13,South,Basic,Month-to-month,10,29.3,293.04,3,3.0,Yes
+C10524,2022-04-05,South,Premium,Two year,4,96.82,387.3,0,4.0,No
+C10525,2022-07-23,East,Standard,Month-to-month,52,45.31,2355.92,1,4.0,No
+C10526,2022-11-05,North,Standard,Month-to-month,51,58.05,2960.62,0,5.0,No
+C10527,2021-03-20,West,Basic,One year,21,36.51,766.78,5,4.0,Yes
+C10528,2023-02-23,North,Basic,Two year,30,30.18,905.42,3,2.0,Yes
+C10529,2021-12-28,South,Standard,Two year,29,61.9,1795.2,1,4.0,No
+C10530,2021-12-18,North,Premium,Month-to-month,7,101.07,707.47,1,2.0,Yes
+C10531,2023-06-07,North,Standard,Month-to-month,20,55.68,1113.58,0,4.0,No
+C10532,2023-07-19,South,Premium,Month-to-month,19,90.64,1722.25,0,3.0,Yes
+C10533,2021-11-15,East,Basic,One year,28,33.13,927.54,1,2.0,No
+C10534,2021-05-17,East,Premium,Month-to-month,50,104.55,5227.57,0,4.0,Yes
+C10535,2022-01-25,North,Premium,Two year,22,101.71,2237.62,0,4.0,No
+C10536,2023-06-19,North,Standard,One year,44,60.88,2678.81,1,4.0,No
+C10537,2024-04-01,South,Basic,Month-to-month,26,30.71,798.45,1,2.0,No
+C10538,2021-06-18,East,Standard,Month-to-month,37,58.25,2155.3,0,3.0,No
+C10539,2021-12-19,South,Basic,Month-to-month,52,30.01,1560.35,0,4.0,No
+C10540,2023-11-10,West,Standard,Two year,40,58.48,2339.34,5,2.0,Yes
+C10541,2023-01-18,East,Standard,Month-to-month,13,60.31,784.01,3,3.0,Yes
+C10542,2021-10-03,East,Standard,One year,72,52.93,3810.65,6,2.0,No
+C10543,2024-07-12,East,Basic,Two year,50,24.76,1237.98,1,3.0,No
+C10544,2023-10-21,East,Basic,Month-to-month,46,31.72,1458.89,1,2.0,No
+C10545,2021-04-27,South,Basic,Two year,26,26.45,687.7,1,,No
+C10546,2023-11-01,,Premium,Month-to-month,23,84.39,1940.9,2,3.0,Yes
+C10547,2022-06-16,South,Basic,Month-to-month,7,29.14,203.98,0,3.0,Yes
+C10548,2024-05-23,South,Basic,Month-to-month,31,15.17,470.18,4,3.0,No
+C10549,2023-11-08,North,Basic,One year,9,39.49,355.44,1,4.0,No
+C10550,2023-07-22,South,Standard,Month-to-month,32,62.59,2002.79,2,3.0,No
+C10551,2023-09-24,East,Standard,Two year,65,62.31,4050.35,1,4.0,No
+C10552,2022-06-25,North,Premium,Month-to-month,67,94.58,6336.83,2,3.0,No
+C10553,2023-03-19,North,Premium,One year,4,91.9,367.6,1,3.0,No
+C10554,2023-05-28,North,Premium,Month-to-month,42,97.2,4082.36,3,1.0,Yes
+C10555,2023-07-14,North,Premium,One year,20,98.54,1970.86,2,2.0,Yes
+C10556,2023-12-19,West,Standard,One year,13,53.98,701.69,1,2.0,No
+C10557,2021-07-07,North,Basic,Month-to-month,63,29.35,1848.8,0,4.0,No
+C10558,2022-01-16,North,Premium,Month-to-month,8,102.4,819.22,0,5.0,Yes
+C10559,2021-03-20,North,Basic,Two year,6,31.9,191.39,0,3.0,No
+C10560,2021-05-30,South,Standard,Two year,7,52.44,367.06,0,3.0,No
+C10561,2021-06-11,North,Basic,Month-to-month,16,15.95,255.2,1,4.0,Yes
+C10562,2023-04-20,South,Premium,Month-to-month,22,98.46,2166.11,2,3.0,Yes
+C10563,2024-03-15,North,Basic,Two year,20,24.64,492.81,3,3.0,No
+C10564,2021-08-13,North,Basic,Month-to-month,16,31.02,496.32,2,3.0,No
+C10565,2021-08-20,East,Basic,Two year,61,37.91,2312.51,3,2.0,No
+C10566,2023-08-13,North,Premium,One year,59,107.9,6366.38,2,3.0,No
+C10567,2023-06-18,East,Standard,Month-to-month,9,60.1,540.92,2,3.0,No
+C10568,2022-06-19,South,Standard,Two year,11,64.84,713.25,3,,No
+C10569,2021-04-12,South,Basic,Month-to-month,69,37.92,2616.73,0,3.0,No
+C10570,2022-03-20,West,Basic,One year,54,28.73,1551.17,1,2.0,No
+C10571,2024-03-01,North,Premium,Two year,9,100.03,900.26,1,5.0,Yes
+C10572,2024-03-17,West,Standard,One year,9,63.37,570.33,2,5.0,No
+C10573,2023-09-29,West,Standard,Two year,41,58.26,2388.78,1,4.0,No
+C10574,2023-06-13,East,Premium,Month-to-month,1,95.6,95.6,1,5.0,No
+C10575,2024-01-03,North,Standard,Month-to-month,56,54.16,3033.04,2,2.0,Yes
+C10576,2023-03-27,East,Basic,One year,69,28.52,1967.59,1,5.0,No
+C10577,2024-06-25,East,Standard,Month-to-month,41,54.91,2251.34,3,5.0,No
+C10578,2024-06-04,East,Basic,One year,62,33.07,2050.28,3,4.0,No
+C10579,2023-04-24,North,Standard,Month-to-month,37,56.57,2093.22,1,3.0,Yes
+C10580,2022-03-10,West,Standard,One year,63,66.9,4214.63,3,4.0,No
+C10581,2024-02-24,West,Standard,Two year,32,65.45,2094.37,1,3.0,No
+C10582,2022-08-26,North,Premium,One year,21,91.38,1919.06,2,4.0,No
+C10583,2024-07-20,South,Premium,Two year,19,104.7,1989.39,2,3.0,No
+C10584,2022-03-02,North,Basic,One year,1,26.19,26.19,3,3.0,No
+C10585,2021-04-30,West,Premium,Two year,72,106.37,7658.9,3,2.0,No
+C10586,2024-02-22,West,Premium,Month-to-month,2,101.46,202.92,4,3.0,Yes
+C10587,2021-03-02,West,Standard,Month-to-month,30,58.26,1747.69,0,4.0,No
+C10588,2022-10-15,East,Standard,One year,22,62.38,1372.29,1,4.0,Yes
+C10589,2023-08-25,East,Premium,Month-to-month,47,95.33,4480.61,0,4.0,No
+C10590,2022-02-26,East,Standard,Two year,53,60.42,3202.03,3,3.0,No
+C10591,2023-01-31,East,Basic,Month-to-month,42,30.74,1291.09,2,3.0,No
+C10592,2023-03-12,West,Basic,One year,6,27.7,166.17,0,3.0,No
+C10593,2021-11-15,East,Standard,Month-to-month,70,60.76,4253.11,4,,No
+C10594,2024-02-10,South,Basic,One year,61,22.82,1392.24,2,4.0,No
+C10595,2023-05-30,South,Basic,Two year,18,31.74,571.35,0,4.0,No
+C10596,2023-01-10,,Basic,Two year,40,21.62,864.85,3,3.0,No
+C10597,2023-05-08,East,Basic,Month-to-month,12,32.12,385.47,1,3.0,Yes
+C10598,2023-10-06,,Basic,Month-to-month,40,31.26,1250.5,2,3.0,No
+C10599,2022-03-20,South,Basic,Month-to-month,65,32.62,2120.36,0,3.0,Yes
+C10600,2023-04-09,West,Standard,Month-to-month,62,55.38,3433.75,4,1.0,Yes
+C10601,2021-03-08,East,Basic,Month-to-month,37,45.93,1699.52,1,4.0,No
+C10602,2022-06-15,South,Standard,Two year,34,57.29,1947.78,2,4.0,No
+C10603,2024-07-05,North,Premium,Two year,47,99.46,4674.47,1,2.0,No
+C10604,2021-09-28,North,Standard,Month-to-month,42,54.28,2279.93,0,5.0,No
+C10605,2022-12-06,North,Premium,One year,46,106.77,4911.61,2,2.0,No
+C10606,2023-06-05,South,Standard,Two year,70,55.92,3914.22,2,,No
+C10607,2021-05-06,South,Premium,Month-to-month,57,104.29,5944.32,1,4.0,Yes
+C10608,2021-06-02,West,Basic,Two year,51,23.22,1184.37,1,4.0,Yes
+C10609,2023-11-04,North,Basic,One year,61,30.39,1854.06,2,4.0,No
+C10610,2021-11-15,West,Premium,Two year,3,96.51,289.53,0,4.0,Yes
+C10611,2024-02-14,East,Standard,Month-to-month,51,63.95,3261.27,4,3.0,Yes
+C10612,2021-06-16,West,Premium,Two year,18,96.98,1745.61,2,2.0,No
+C10613,2022-05-01,South,Basic,Two year,1,23.72,23.72,3,2.0,Yes
+C10614,2023-04-29,North,Basic,Month-to-month,1,31.23,31.23,1,4.0,Yes
+C10615,2023-10-31,East,Premium,One year,61,91.85,5602.86,2,5.0,No
+C10616,2021-05-08,,Basic,Month-to-month,45,23.2,1044.05,1,4.0,No
+C10617,2021-03-30,North,Standard,One year,4,63.04,252.15,2,3.0,No
+C10618,2022-06-14,East,Premium,One year,40,88.0,3520.1,0,4.0,No
+C10619,2023-06-30,East,Basic,One year,62,33.0,2045.84,0,4.0,No
+C10620,2021-03-06,North,Premium,Two year,67,96.39,6458.34,3,4.0,No
+C10621,2024-06-22,North,Basic,Month-to-month,1,23.47,23.47,0,3.0,No
+C10622,2023-06-18,West,Basic,Month-to-month,20,30.08,601.51,3,4.0,No
+C10623,2023-09-01,,Basic,Two year,56,32.29,1808.06,1,4.0,No
+C10624,2021-08-15,East,Standard,Month-to-month,16,55.37,885.91,1,3.0,Yes
+C10625,2021-12-16,North,Standard,Month-to-month,46,57.7,2654.09,3,2.0,Yes
+C10626,2022-12-17,West,Premium,Month-to-month,48,103.26,4956.36,1,4.0,No
+C10627,2022-05-29,North,Basic,One year,2,32.99,65.99,0,4.0,No
+C10628,2022-07-07,South,Basic,Month-to-month,14,28.42,397.94,1,3.0,No
+C10629,2023-05-22,,Basic,Two year,55,24.34,1338.82,3,3.0,No
+C10630,2023-09-08,East,Standard,One year,59,53.35,3147.54,2,4.0,No
+C10631,2022-07-23,West,Standard,Two year,42,55.34,2324.42,0,4.0,No
+C10632,2023-05-21,North,Standard,One year,60,62.59,3755.62,1,5.0,No
+C10633,2024-07-16,North,Standard,Two year,9,62.02,558.17,3,3.0,No
+C10634,2022-03-25,East,Standard,Month-to-month,18,60.47,1088.48,4,2.0,Yes
+C10635,2023-10-16,East,Basic,Month-to-month,64,36.65,2345.68,1,3.0,No
+C10636,2024-02-20,South,Basic,One year,4,27.05,108.21,0,3.0,No
+C10637,2022-07-17,East,Premium,One year,43,96.6,4153.99,0,3.0,No
+C10638,2023-08-09,South,Basic,One year,46,26.58,1222.65,3,4.0,No
+C10639,2023-07-04,West,Premium,Two year,34,109.61,3726.78,2,,No
+C10640,2022-03-09,North,Standard,Month-to-month,27,47.11,1271.85,0,4.0,No
+C10641,2021-04-01,East,Basic,Month-to-month,69,30.43,2099.49,1,4.0,No
+C10642,2021-11-15,East,Basic,One year,65,31.31,2035.42,0,3.0,No
+C10643,2022-03-10,East,Basic,One year,15,29.14,437.11,0,3.0,Yes
+C10644,2023-09-16,South,Basic,Month-to-month,47,42.03,1975.43,0,4.0,No
+C10645,2021-02-20,East,Basic,Month-to-month,13,35.44,460.69,3,3.0,No
+C10646,2021-02-07,East,Basic,Month-to-month,11,33.17,364.92,2,,Yes
+C10647,2022-03-20,South,Standard,Month-to-month,65,53.72,3491.9,0,3.0,No
+C10648,2024-05-16,North,Standard,Month-to-month,45,61.64,2773.62,2,5.0,No
+C10649,2021-08-18,West,Basic,Month-to-month,12,26.71,320.57,1,4.0,No
+C10650,2023-10-30,East,Basic,Month-to-month,19,29.08,552.44,1,3.0,No
+C10651,2022-09-25,North,Premium,Month-to-month,59,99.97,5898.02,5,3.0,Yes
+C10652,2021-09-23,East,Basic,Month-to-month,59,26.11,1540.33,4,4.0,No
+C10653,2022-03-06,North,Standard,Month-to-month,16,62.42,998.71,0,4.0,No
+C10654,2024-03-04,South,Standard,Month-to-month,15,68.07,1021.02,3,3.0,No
+C10655,2021-03-18,West,Standard,Month-to-month,59,64.71,3817.92,1,2.0,Yes
+C10656,2021-03-14,South,Basic,Two year,72,30.08,2165.66,0,2.0,No
+C10657,2021-07-27,North,Basic,Two year,30,17.93,537.97,2,1.0,No
+C10658,2021-09-09,South,Standard,Month-to-month,71,65.01,4615.66,1,1.0,Yes
+C10659,2022-06-18,North,Premium,Month-to-month,45,104.96,4723.28,0,4.0,No
+C10660,2023-11-30,North,Basic,Month-to-month,68,27.78,1889.19,0,4.0,No
+C10661,2023-02-21,North,Basic,One year,44,26.18,1151.94,0,3.0,No
+C10662,2022-01-17,North,Basic,Month-to-month,42,32.6,1369.38,0,4.0,No
+C10663,2021-12-12,North,Premium,One year,29,94.31,2735.13,1,4.0,No
+C10664,2022-01-26,,Basic,One year,65,33.39,2170.43,3,3.0,No
+C10665,2022-06-06,North,Basic,One year,38,22.8,866.29,1,2.0,No
+C10666,2022-09-14,East,Standard,Two year,9,53.7,483.3,3,4.0,No
+C10667,2024-05-14,West,Premium,Month-to-month,47,99.0,4652.78,2,4.0,No
+C10668,2022-12-20,North,Standard,Month-to-month,19,50.68,963.01,2,3.0,No
+C10669,2022-06-17,East,Basic,Month-to-month,10,28.92,289.22,0,5.0,No
+C10670,2023-12-29,South,Basic,Month-to-month,3,31.92,95.75,0,4.0,No
+C10671,2022-09-20,North,Basic,One year,66,21.49,1418.53,2,2.0,No
+C10672,2024-02-23,North,Basic,Month-to-month,11,34.15,375.61,3,2.0,No
+C10673,2022-10-09,West,Premium,Month-to-month,60,95.76,5745.36,0,2.0,No
+C10674,2021-01-11,South,Standard,Month-to-month,60,62.02,3721.28,1,3.0,No
+C10675,2024-04-18,West,Basic,Month-to-month,15,30.13,452.01,0,2.0,No
+C10676,2022-04-14,North,Premium,Month-to-month,39,96.36,3757.99,0,5.0,No
+C10677,2021-08-06,East,Premium,Month-to-month,17,95.98,1631.72,0,4.0,Yes
+C10678,2024-05-12,West,Premium,Two year,45,89.31,4019.17,1,2.0,No
+C10679,2022-08-31,West,Basic,Month-to-month,29,25.01,725.38,1,4.0,No
+C10680,2022-10-25,North,Basic,One year,60,24.6,1475.74,2,2.0,No
+C10681,2023-11-20,South,Standard,Month-to-month,56,68.2,3819.27,1,3.0,No
+C10682,2021-10-18,South,Standard,Month-to-month,39,64.68,2522.56,3,3.0,Yes
+C10683,2022-11-22,East,Premium,Month-to-month,38,91.23,3466.66,1,3.0,Yes
+C10684,2022-04-02,North,Premium,Month-to-month,13,103.46,1344.99,2,2.0,No
+C10685,2022-03-11,North,Premium,One year,23,100.2,2304.65,2,3.0,No
+C10686,2022-02-01,West,Basic,Month-to-month,50,26.81,1340.52,2,3.0,No
+C10687,2022-05-05,South,Standard,Month-to-month,56,61.56,3447.13,2,3.0,No
+C10688,2022-10-01,South,Basic,Two year,25,33.41,835.26,1,5.0,No
+C10689,2021-09-12,West,Standard,Two year,15,55.75,836.28,4,4.0,No
+C10690,2021-08-13,South,Basic,Month-to-month,23,27.41,630.49,1,5.0,Yes
+C10691,2023-05-22,North,Basic,Month-to-month,52,29.89,1554.46,2,3.0,No
+C10692,2021-07-21,South,Basic,One year,32,23.42,749.47,3,2.0,No
+C10693,2024-01-03,North,Basic,Month-to-month,55,30.0,1650.14,4,3.0,No
+C10694,2023-04-22,North,Basic,Month-to-month,12,28.51,342.12,2,3.0,Yes
+C10695,2023-08-05,East,Standard,Month-to-month,8,55.14,441.14,0,2.0,No
+C10696,2021-08-22,West,Basic,Two year,45,24.24,1090.63,0,3.0,No
+C10697,2021-03-06,East,Basic,Month-to-month,42,30.69,1288.87,3,4.0,No
+C10698,2022-03-30,East,Standard,Two year,42,63.89,2683.59,0,2.0,No
+C10699,2023-10-19,South,Standard,Month-to-month,43,60.83,2615.78,1,3.0,Yes
+C10700,2021-04-18,East,Standard,Month-to-month,49,54.17,2654.12,1,3.0,No
+C10701,2023-08-30,East,Standard,Month-to-month,70,63.18,4422.89,3,3.0,Yes
+C10702,2021-05-20,East,Standard,Two year,23,59.93,1378.44,2,3.0,No
+C10703,2022-05-08,West,Standard,Two year,22,62.31,1370.71,0,3.0,No
+C10704,2022-03-27,East,Standard,Month-to-month,19,65.52,1244.81,1,2.0,No
+C10705,2022-01-05,North,Basic,Month-to-month,34,23.91,812.78,2,4.0,No
+C10706,2023-06-09,East,Basic,Month-to-month,36,28.19,1014.98,2,3.0,No
+C10707,2024-06-03,South,Standard,One year,68,55.62,3782.4,1,3.0,No
+C10708,2024-03-29,North,Basic,Month-to-month,13,24.07,312.92,2,3.0,No
+C10709,2021-06-30,East,Standard,Two year,10,70.24,702.37,2,4.0,No
+C10710,2022-11-23,West,Basic,Month-to-month,59,34.25,2021.02,1,2.0,No
+C10711,2023-10-25,North,Basic,Two year,65,19.06,1239.14,0,2.0,No
+C10712,2023-05-10,South,Premium,Month-to-month,3,101.38,304.13,1,2.0,Yes
+C10713,2021-12-17,East,Standard,One year,27,55.86,1508.32,2,2.0,No
+C10714,2022-11-30,South,Basic,Month-to-month,41,35.43,1452.6,1,1.0,Yes
+C10715,2022-12-08,North,Basic,Month-to-month,25,29.46,736.39,1,3.0,No
+C10716,2021-08-16,South,Premium,Month-to-month,12,98.01,1176.1,2,4.0,Yes
+C10717,2023-07-03,South,Standard,One year,72,59.79,4304.7,2,3.0,No
+C10718,2022-11-18,East,Basic,Month-to-month,10,31.14,311.42,2,4.0,No
+C10719,2024-04-04,East,Premium,Month-to-month,29,99.16,2875.56,0,1.0,Yes
+C10720,2024-03-17,North,Standard,Two year,46,57.76,2656.82,2,3.0,No
+C10721,2023-10-02,West,Premium,Month-to-month,18,98.22,1767.87,1,5.0,No
+C10722,2023-03-26,West,Standard,Month-to-month,53,61.86,3278.46,1,5.0,No
+C10723,2021-04-15,North,Premium,Month-to-month,15,92.66,1389.9,1,3.0,No
+C10724,2021-06-24,North,Standard,One year,69,58.98,4069.64,2,2.0,No
+C10725,2024-02-01,North,Standard,Two year,51,58.32,2974.25,2,3.0,No
+C10726,2023-07-13,West,Premium,Month-to-month,70,96.27,6738.66,2,2.0,Yes
+C10727,2024-06-17,West,Basic,Month-to-month,46,33.12,1523.62,0,3.0,No
+C10728,2022-08-28,North,Standard,Month-to-month,21,51.76,1086.91,0,2.0,No
+C10729,2021-02-17,South,Standard,Month-to-month,18,56.94,1025.0,3,3.0,No
+C10730,2021-01-18,North,Basic,Month-to-month,43,24.22,1041.26,1,3.0,No
+C10731,2022-01-21,South,Standard,Month-to-month,36,62.05,2233.79,1,5.0,No
+C10732,2023-12-31,West,Standard,Month-to-month,67,56.37,3776.82,2,3.0,Yes
+C10733,2024-02-22,North,Premium,Two year,21,99.27,2084.63,1,3.0,Yes
+C10734,2023-09-07,North,Basic,Month-to-month,20,31.15,623.04,3,3.0,Yes
+C10735,2022-11-22,South,Standard,Month-to-month,61,50.04,3052.55,0,2.0,No
+C10736,2023-10-07,South,Premium,Month-to-month,56,101.53,5685.64,1,3.0,No
+C10737,2021-01-12,East,Basic,Month-to-month,26,24.8,644.86,2,3.0,No
+C10738,2024-03-24,South,Premium,Two year,38,97.57,3707.6,0,4.0,No
+C10739,2023-09-26,North,Basic,Month-to-month,45,28.37,1276.43,4,3.0,Yes
+C10740,2022-06-09,South,Basic,Month-to-month,61,33.53,2045.21,0,2.0,No
+C10741,2024-07-06,West,Basic,Two year,66,33.13,2186.79,2,3.0,No
+C10742,2023-03-08,East,Basic,Month-to-month,35,38.89,1361.23,1,4.0,No
+C10743,2021-07-13,North,Basic,Month-to-month,18,29.99,539.79,4,2.0,Yes
+C10744,2022-05-01,West,Basic,Two year,6,26.33,157.96,3,5.0,No
+C10745,2024-02-01,South,Premium,Month-to-month,69,96.18,6636.45,1,3.0,No
+C10746,2023-01-04,East,Premium,Two year,56,102.66,5749.0,2,5.0,No
+C10747,2023-03-18,North,Basic,Month-to-month,35,37.98,1329.28,3,4.0,No
+C10748,2021-07-12,West,Basic,One year,59,30.91,1823.61,0,4.0,No
+C10749,2023-03-04,North,Basic,Month-to-month,47,25.77,1211.12,2,3.0,No
+C10750,2022-04-14,South,Premium,Month-to-month,38,100.54,3820.4,2,4.0,No
+C10751,2021-03-02,East,Basic,Two year,20,30.43,608.65,3,2.0,No
+C10752,2023-01-15,,Standard,Two year,13,59.18,769.37,2,2.0,No
+C10753,2024-06-18,North,Basic,Month-to-month,51,24.84,1266.68,0,2.0,No
+C10754,2022-01-21,North,Basic,One year,10,14.78,147.76,2,4.0,No
+C10755,2024-07-21,North,Basic,Month-to-month,53,25.99,1377.57,0,3.0,No
+C10756,2023-10-20,North,Standard,Month-to-month,28,64.9,1817.18,3,4.0,Yes
+C10757,2021-06-18,North,Basic,Month-to-month,43,30.19,1298.19,0,4.0,No
+C10758,2021-12-15,North,Premium,One year,2,86.62,173.25,2,2.0,Yes
+C10759,2023-11-29,South,Standard,One year,63,59.03,3718.76,2,4.0,No
+C10760,2022-04-19,South,Basic,One year,48,18.65,895.18,2,,Yes
+C10761,2022-04-01,East,Basic,One year,34,40.15,1365.06,1,4.0,No
+C10762,2021-04-22,North,Standard,Month-to-month,38,60.07,2282.55,3,3.0,No
+C10763,2021-02-08,North,Standard,Month-to-month,2,52.26,104.51,1,3.0,Yes
+C10764,2022-09-16,South,Basic,Month-to-month,62,33.47,2075.18,0,4.0,No
+C10765,2022-11-09,East,Basic,Month-to-month,66,24.62,1624.67,1,4.0,No
+C10766,2023-05-10,North,Standard,Two year,70,62.15,4350.24,3,2.0,No
+C10767,2024-01-01,South,Premium,Month-to-month,41,99.12,4063.97,1,2.0,Yes
+C10768,2022-05-16,East,Standard,One year,65,52.39,3405.27,1,3.0,No
+C10769,2023-01-27,South,Premium,Two year,45,102.73,4622.67,0,5.0,No
+C10770,2021-04-04,West,Standard,Two year,72,51.5,3707.67,1,3.0,No
+C10771,2021-03-15,West,Standard,One year,44,66.51,2926.48,1,5.0,No
+C10772,2021-11-16,South,Standard,One year,25,59.34,1483.48,1,1.0,No
+C10773,2024-01-28,East,Standard,Month-to-month,3,53.23,159.7,0,3.0,No
+C10774,2023-05-03,North,Standard,One year,9,48.84,439.58,0,,Yes
+C10775,2022-07-13,North,Standard,Month-to-month,21,68.06,1429.17,3,3.0,Yes
+C10776,2023-11-29,South,Basic,One year,52,37.13,1930.86,1,5.0,No
+C10777,2022-12-29,East,Basic,Month-to-month,7,21.96,153.7,0,3.0,Yes
+C10778,2022-04-07,West,Premium,Two year,12,108.23,1298.7,0,3.0,No
+C10779,2022-06-13,North,Basic,Month-to-month,47,29.94,1407.01,2,4.0,No
+C10780,2023-10-10,East,Premium,One year,53,97.76,5181.29,1,5.0,No
+C10781,2024-06-09,South,Premium,Two year,62,98.51,6107.79,2,1.0,No
+C10782,2021-07-07,North,Standard,Month-to-month,50,57.5,2874.77,1,4.0,No
+C10783,2022-12-04,West,Basic,Two year,48,37.02,1776.88,3,3.0,No
+C10784,2024-01-27,East,Standard,One year,28,59.84,1675.56,0,3.0,No
+C10785,2023-11-29,North,Standard,One year,59,48.68,2871.89,1,3.0,No
+C10786,2022-06-27,West,Basic,Month-to-month,47,40.73,1914.23,2,3.0,No
+C10787,2024-05-17,North,Premium,Month-to-month,24,103.94,2494.59,2,3.0,Yes
+C10788,2022-03-13,North,Standard,Month-to-month,13,52.9,687.69,1,3.0,No
+C10789,2023-02-12,South,Basic,Month-to-month,3,27.0,81.01,1,,Yes
+C10790,2021-08-11,West,Basic,One year,69,23.93,1651.31,1,4.0,No
+C10791,2024-01-10,North,Basic,One year,30,29.26,877.83,2,3.0,No
+C10792,2022-08-16,West,Standard,One year,66,61.21,4039.8,4,3.0,No
+C10793,2021-10-01,East,Premium,Month-to-month,13,100.33,1304.35,3,2.0,Yes
+C10794,2024-01-01,North,Basic,Month-to-month,11,25.65,282.12,1,4.0,No
+C10795,2021-09-08,East,Basic,One year,22,24.52,539.35,2,4.0,Yes
+C10796,2022-02-10,South,Standard,Two year,15,63.75,956.19,2,3.0,No
+C10797,2023-08-21,East,Basic,Month-to-month,18,28.44,511.86,0,4.0,No
+C10798,2023-05-26,East,Basic,Month-to-month,6,41.61,249.66,2,2.0,Yes
+C10799,2023-05-30,East,Premium,Month-to-month,14,94.48,1322.68,1,4.0,Yes
+C10800,2021-12-25,West,Premium,Two year,10,103.42,1034.18,0,4.0,No
+C10801,2024-05-25,North,Premium,Month-to-month,50,99.27,4963.7,3,2.0,Yes
+C10802,2023-06-17,West,Standard,Two year,62,54.74,3393.96,1,3.0,No
+C10803,2022-04-12,South,Basic,One year,44,36.63,1611.88,1,1.0,No
+C10804,2023-10-02,East,Basic,Month-to-month,39,29.69,1158.0,1,3.0,No
+C10805,2021-08-23,West,Standard,One year,60,53.99,3239.5,1,3.0,No
+C10806,2021-10-22,West,Premium,Month-to-month,64,97.21,6221.59,2,1.0,No
+C10807,2022-06-28,North,Basic,One year,71,34.7,2463.79,0,4.0,No
+C10808,2021-01-25,South,Standard,Month-to-month,66,52.14,3440.97,1,3.0,No
+C10809,2024-03-04,West,Basic,Two year,18,36.73,661.08,1,,No
+C10810,2024-07-15,West,Basic,Month-to-month,34,32.84,1116.54,4,2.0,Yes
+C10811,2022-12-13,South,Basic,Two year,68,27.44,1865.87,4,3.0,No
+C10812,2022-01-30,West,Basic,One year,69,36.6,2525.73,3,3.0,Yes
+C10813,2022-02-12,South,Basic,Month-to-month,56,38.8,2173.03,1,3.0,No
+C10814,2023-03-30,South,Basic,Two year,57,32.36,1844.38,3,3.0,No
+C10815,2022-10-13,East,Standard,Month-to-month,41,59.96,2458.22,2,4.0,No
+C10816,2024-07-04,South,Basic,Two year,70,39.36,2755.07,1,1.0,No
+C10817,2023-08-09,South,Standard,Two year,71,67.39,4784.46,2,3.0,No
+C10818,2024-02-13,South,Standard,Two year,53,53.8,2851.35,0,3.0,No
+C10819,2021-05-17,South,Premium,One year,37,97.84,3620.06,2,2.0,No
+C10820,2023-12-28,North,Basic,One year,2,27.79,55.58,1,,No
+C10821,2023-07-01,North,Premium,Two year,3,96.69,290.08,0,4.0,Yes
+C10822,2024-05-11,East,Basic,Month-to-month,7,20.59,144.16,1,2.0,No
+C10823,2022-07-22,East,Standard,Two year,9,64.07,576.59,1,2.0,No
+C10824,2022-04-12,East,Premium,One year,21,99.47,2088.88,2,4.0,No
+C10825,2024-02-15,West,Basic,Two year,23,29.55,679.76,1,3.0,No
+C10826,2022-12-06,North,Basic,Month-to-month,20,36.91,738.27,1,3.0,Yes
+C10827,2023-11-12,North,Standard,One year,51,55.82,2847.02,3,1.0,Yes
+C10828,2022-03-01,North,Basic,Month-to-month,18,28.68,516.24,4,2.0,Yes
+C10829,2023-09-26,South,Standard,Month-to-month,41,60.54,2482.14,1,4.0,No
+C10830,2022-12-10,East,Basic,Month-to-month,57,26.57,1514.39,1,3.0,No
+C10831,2021-03-04,South,Basic,One year,50,28.38,1418.78,0,3.0,No
+C10832,2024-03-04,South,Standard,Month-to-month,5,63.31,316.55,2,5.0,Yes
+C10833,2022-11-27,East,Premium,Two year,2,98.95,197.9,2,4.0,No
+C10834,2022-08-23,North,Premium,Month-to-month,39,106.49,4153.12,0,5.0,No
+C10835,2021-03-12,North,Basic,Month-to-month,18,24.77,445.94,1,4.0,No
+C10836,2021-07-18,East,Basic,Two year,1,30.14,30.14,1,4.0,No
+C10837,2022-04-06,East,Standard,Month-to-month,40,50.97,2038.64,1,2.0,Yes
+C10838,2023-09-18,North,Basic,Month-to-month,13,28.33,368.35,2,2.0,Yes
+C10839,2021-08-12,East,Basic,One year,48,25.04,1202.12,1,2.0,No
+C10840,2023-11-02,North,Standard,Month-to-month,42,66.67,2800.26,0,5.0,No
+C10841,2022-09-30,South,Standard,Two year,32,63.19,2022.21,2,3.0,No
+C10842,2023-12-25,East,Standard,Month-to-month,34,61.87,2103.53,2,3.0,Yes
+C10843,2021-10-06,North,Standard,Two year,16,69.4,1110.4,4,2.0,No
+C10844,2023-02-04,South,Standard,Month-to-month,10,67.14,671.38,1,2.0,Yes
+C10845,2022-02-16,East,Standard,Two year,23,63.05,1450.16,0,1.0,No
+C10846,2024-03-13,East,Premium,Month-to-month,17,95.11,1616.84,2,5.0,No
+C10847,2023-09-05,North,Premium,Two year,55,90.84,4996.38,2,3.0,Yes
+C10848,2023-07-17,East,Premium,Month-to-month,58,98.83,5732.27,1,3.0,No
+C10849,2023-10-04,North,Premium,Month-to-month,52,96.99,5043.65,1,2.0,No
+C10850,2021-05-22,West,Basic,One year,26,25.35,659.06,1,3.0,Yes
+C10851,2023-09-09,North,Standard,One year,18,57.36,1032.49,3,3.0,No
+C10852,2021-12-06,North,Standard,One year,71,49.66,3525.88,1,3.0,No
+C10853,2023-08-10,North,Basic,One year,69,37.42,2581.9,1,4.0,No
+C10854,2021-08-05,West,Standard,Month-to-month,60,52.56,3153.49,1,3.0,No
+C10855,2022-04-07,North,Basic,Month-to-month,4,25.2,100.82,2,3.0,Yes
+C10856,2022-01-25,East,Basic,One year,41,32.22,1321.02,3,4.0,No
+C10857,2021-02-20,West,Basic,One year,17,19.8,336.59,0,4.0,No
+C10858,2021-05-28,West,Basic,One year,8,34.21,273.66,1,4.0,No
+C10859,2021-03-21,North,Basic,Month-to-month,32,34.3,1097.7,1,3.0,No
+C10860,2021-05-15,South,Basic,Two year,67,27.23,1824.56,2,2.0,No
+C10861,2023-01-24,East,Premium,Month-to-month,58,92.9,5388.36,3,3.0,Yes
+C10862,2024-01-07,East,Basic,Two year,22,26.32,579.03,1,3.0,No
+C10863,2024-06-08,South,Basic,Month-to-month,41,18.53,759.67,0,3.0,No
+C10864,2023-11-19,South,Premium,One year,69,106.86,7373.11,0,4.0,No
+C10865,2022-10-28,North,Standard,Two year,49,59.31,2906.04,0,2.0,No
+C10866,2023-11-14,North,Basic,Month-to-month,29,24.83,720.1,3,2.0,No
+C10867,2022-08-28,,Basic,One year,69,23.86,1646.37,3,4.0,No
+C10868,2024-01-16,North,Standard,Month-to-month,35,62.25,2178.73,2,4.0,No
+C10869,2024-01-25,North,Basic,Month-to-month,27,37.52,1012.92,0,3.0,Yes
+C10870,2022-03-30,South,Basic,Month-to-month,47,21.78,1023.8,2,3.0,Yes
+C10871,2022-05-01,North,Standard,One year,14,55.74,780.4,1,4.0,No
+C10872,2022-06-25,North,Standard,Month-to-month,5,49.03,245.16,1,3.0,Yes
+C10873,2021-10-19,West,Basic,Two year,30,32.83,984.94,0,3.0,No
+C10874,2021-06-10,South,Standard,Month-to-month,7,59.89,419.21,1,4.0,Yes
+C10875,2024-05-20,North,Standard,Month-to-month,41,71.81,2944.24,0,4.0,No
+C10876,2024-07-01,East,Basic,Month-to-month,55,28.31,1556.8,1,3.0,No
+C10877,2021-01-03,North,Basic,Month-to-month,10,26.53,265.28,2,4.0,Yes
+C10878,2024-07-19,North,Basic,Month-to-month,9,24.98,224.79,1,4.0,No
+C10879,2022-11-24,West,Premium,Month-to-month,3,103.84,311.52,3,2.0,Yes
+C10880,2021-04-20,West,Basic,Month-to-month,5,19.76,98.78,2,3.0,Yes
+C10881,2021-08-18,East,Basic,Month-to-month,53,33.26,1762.78,3,5.0,No
+C10882,2021-03-16,North,Basic,One year,44,30.4,1337.65,2,2.0,No
+C10883,2021-11-19,South,Standard,Month-to-month,72,56.13,4041.36,1,3.0,No
+C10884,2023-09-28,North,Premium,One year,12,93.87,1126.49,2,2.0,No
+C10885,2024-05-07,North,Basic,Month-to-month,68,34.99,2379.35,0,4.0,No
+C10886,2021-09-02,North,Premium,Month-to-month,56,109.58,6136.24,1,2.0,No
+C10887,2023-05-25,North,Standard,Month-to-month,28,56.47,1581.07,2,3.0,No
+C10888,2024-02-07,East,Basic,Month-to-month,46,32.01,1472.39,2,4.0,No
+C10889,2022-12-15,North,Premium,Two year,33,108.9,3593.84,3,2.0,Yes
+C10890,2021-11-10,North,Basic,Month-to-month,2,25.48,50.95,0,3.0,No
+C10891,2021-05-19,West,Standard,Month-to-month,60,57.57,3454.07,2,2.0,Yes
+C10892,2021-11-07,South,Basic,Month-to-month,6,22.06,132.37,0,4.0,No
+C10893,2024-04-19,South,Standard,Two year,71,58.16,4129.32,2,2.0,No
+C10894,2024-07-07,North,Standard,One year,62,58.54,3629.25,0,3.0,No
+C10895,2022-07-21,East,Premium,One year,26,96.62,2512.11,2,3.0,Yes
+C10896,2024-03-29,East,Premium,Two year,68,94.79,6445.95,0,3.0,No
+C10897,2021-05-11,South,Standard,Month-to-month,69,49.99,3449.21,1,4.0,Yes
+C10898,2022-07-14,East,Basic,One year,9,21.34,192.08,4,4.0,No
+C10899,2022-12-13,North,Basic,Month-to-month,51,23.44,1195.27,2,1.0,Yes
+C10900,2024-06-01,North,Basic,One year,18,32.65,587.73,0,3.0,No
+C10901,2021-04-20,East,Premium,Month-to-month,11,96.1,1057.1,0,4.0,Yes
+C10902,2021-08-18,West,Standard,One year,16,54.15,866.36,3,2.0,Yes
+C10903,2024-01-13,West,Basic,Month-to-month,33,32.74,1080.41,1,3.0,Yes
+C10904,2021-05-17,East,Basic,Month-to-month,39,32.21,1256.07,1,4.0,Yes
+C10905,2022-06-13,South,Standard,One year,1,54.7,54.7,1,5.0,No
+C10906,2022-02-11,North,Basic,Two year,48,25.43,1220.54,4,4.0,No
+C10907,2022-01-14,West,Premium,Month-to-month,30,102.77,3083.01,1,3.0,No
+C10908,2021-03-14,North,Standard,Month-to-month,55,61.08,3359.5,2,3.0,No
+C10909,2021-11-25,North,Basic,Month-to-month,38,24.23,920.83,0,,No
+C10910,2023-10-24,East,Standard,One year,37,60.37,2233.77,1,3.0,No
+C10911,2021-09-28,West,Basic,Two year,58,28.83,1672.27,3,2.0,No
+C10912,2024-05-17,East,Basic,Month-to-month,5,35.36,176.79,1,2.0,Yes
+C10913,2021-09-08,South,Basic,Month-to-month,24,24.05,577.12,0,3.0,No
+C10914,2022-12-03,North,Basic,Month-to-month,50,34.04,1702.07,3,4.0,Yes
+C10915,2023-02-23,North,Basic,Two year,47,31.47,1479.0,1,,No
+C10916,2021-06-17,West,Basic,Month-to-month,18,23.24,418.28,1,2.0,No
+C10917,2021-08-08,West,Premium,Month-to-month,48,105.02,5041.12,3,3.0,Yes
+C10918,2021-04-25,North,Basic,One year,28,34.2,957.48,1,,No
+C10919,2022-12-12,West,Standard,Two year,38,51.46,1955.52,1,4.0,No
+C10920,2021-06-12,South,Premium,One year,63,110.33,6950.92,3,2.0,Yes
+C10921,2024-02-14,South,Premium,Month-to-month,45,92.44,4159.96,0,4.0,Yes
+C10922,2022-05-03,South,Premium,Month-to-month,49,93.74,4593.42,2,3.0,No
+C10923,2023-08-18,North,Standard,Month-to-month,34,57.15,1943.25,3,3.0,No
+C10924,2023-03-15,South,Standard,Two year,44,63.41,2789.98,4,3.0,Yes
+C10925,2022-12-03,North,Standard,One year,44,62.34,2742.81,1,2.0,No
+C10926,2022-03-22,East,Standard,Month-to-month,10,58.46,584.58,3,3.0,Yes
+C10927,2022-07-13,South,Standard,Month-to-month,34,66.83,2272.1,0,5.0,No
+C10928,2022-03-02,West,Basic,One year,20,31.32,626.4,0,4.0,No
+C10929,2022-03-26,West,Basic,Month-to-month,66,37.0,2441.91,2,4.0,No
+C10930,2023-01-09,South,Basic,One year,22,45.16,993.51,1,4.0,No
+C10931,2021-11-24,North,Basic,Two year,9,30.11,270.99,0,3.0,No
+C10932,2021-04-23,West,Standard,Two year,66,44.22,2918.61,2,3.0,No
+C10933,2022-06-28,South,Standard,Two year,63,56.4,3553.3,0,5.0,No
+C10934,2021-07-28,North,Basic,One year,62,22.82,1414.79,1,5.0,No
+C10935,2024-07-07,North,Premium,Month-to-month,54,99.53,5374.59,2,4.0,No
+C10936,2022-01-24,West,Basic,Month-to-month,34,29.56,1005.09,3,2.0,Yes
+C10937,2022-12-16,East,Premium,Month-to-month,1,91.94,91.94,0,4.0,Yes
+C10938,2023-07-27,North,Standard,One year,28,52.36,1466.18,2,2.0,Yes
+C10939,2022-01-15,South,Standard,One year,52,57.48,2989.0,0,3.0,No
+C10940,2024-07-21,South,Basic,Two year,23,27.87,640.96,1,3.0,No
+C10941,2021-12-20,South,Premium,Two year,27,83.99,2267.78,1,4.0,No
+C10942,2024-01-29,West,Basic,Month-to-month,67,34.61,2318.91,2,3.0,No
+C10943,2022-08-02,West,Basic,Month-to-month,37,29.18,1079.61,0,5.0,No
+C10944,2022-12-16,North,Standard,Month-to-month,20,58.94,1178.85,1,3.0,Yes
+C10945,2022-08-11,North,Basic,Month-to-month,38,30.71,1167.12,3,4.0,No
+C10946,2023-08-01,South,Basic,Two year,64,23.08,1477.43,0,4.0,No
+C10947,2022-03-27,West,Standard,One year,53,58.71,3111.43,0,4.0,No
+C10948,2022-01-01,East,Basic,Month-to-month,39,35.0,1365.11,1,2.0,Yes
+C10949,2022-12-16,East,Premium,Month-to-month,36,105.23,3788.31,2,4.0,No
+C10950,2023-10-13,East,Standard,Two year,57,61.67,3515.4,1,4.0,No
+C10951,2023-08-22,North,Basic,Two year,46,27.38,1259.62,2,4.0,No
+C10952,2021-02-08,West,Standard,One year,61,54.24,3308.62,4,3.0,No
+C10953,2023-07-01,North,Standard,Month-to-month,16,66.65,1066.45,1,3.0,Yes
+C10954,2022-01-21,East,Standard,Month-to-month,44,62.04,2729.84,1,4.0,No
+C10955,2023-08-03,North,Standard,One year,6,56.54,339.26,1,4.0,Yes
+C10956,2021-07-25,South,Premium,Two year,46,86.39,3973.89,0,4.0,No
+C10957,2022-11-12,West,Basic,Month-to-month,49,23.94,1173.22,2,5.0,No
+C10958,2024-05-19,South,Premium,Month-to-month,12,87.78,1053.35,1,3.0,No
+C10959,2023-12-17,North,Standard,Month-to-month,72,66.25,4770.2,0,5.0,No
+C10960,2021-03-08,South,Basic,Month-to-month,51,30.1,1534.91,1,1.0,No
+C10961,2021-04-18,East,Basic,Month-to-month,6,24.66,147.96,2,4.0,No
+C10962,2021-10-27,North,Basic,Two year,69,27.39,1889.61,1,3.0,No
+C10963,2023-01-24,North,Premium,One year,66,114.15,7534.21,0,5.0,No
+C10964,2023-07-03,North,Standard,Month-to-month,2,66.1,132.2,1,3.0,Yes
+C10965,2023-12-19,South,Basic,Month-to-month,28,21.15,592.14,2,4.0,Yes
+C10966,2024-03-29,South,Standard,Month-to-month,48,58.23,2795.28,7,1.0,Yes
+C10967,2023-08-12,South,Standard,One year,48,51.8,2486.44,1,2.0,No
+C10968,2022-11-19,North,Premium,Month-to-month,37,88.91,3289.7,2,4.0,No
+C10969,2024-05-29,East,Basic,Month-to-month,20,30.02,600.39,1,4.0,No
+C10970,2024-05-15,North,Premium,One year,68,113.15,7694.15,1,3.0,No
+C10971,2021-07-03,West,Premium,Two year,50,108.15,5407.57,2,,No
+C10972,2024-03-16,West,Basic,Month-to-month,16,29.26,468.1,1,3.0,Yes
+C10973,2023-05-08,South,Standard,Two year,32,56.79,1817.35,2,5.0,No
+C10974,2022-11-19,South,Basic,Month-to-month,2,30.18,60.36,0,3.0,No
+C10975,2023-10-22,West,Standard,Month-to-month,58,65.08,3774.38,1,2.0,Yes
+C10976,2021-07-23,North,Basic,Two year,1,20.41,20.41,3,3.0,No
+C10977,2022-06-06,West,Premium,Two year,20,88.01,1760.19,2,2.0,No
+C10978,2023-04-05,North,Basic,Month-to-month,17,40.06,681.1,2,4.0,Yes
+C10979,2021-11-23,East,Standard,One year,24,60.65,1455.56,1,1.0,Yes
+C10980,2024-04-30,South,Standard,One year,34,68.46,2327.56,1,4.0,No
+C10981,2022-07-31,East,Basic,Month-to-month,46,30.4,1398.39,0,3.0,No
+C10982,2023-06-10,West,Basic,One year,11,37.71,414.77,2,2.0,Yes
+C10983,2023-12-08,North,Premium,One year,8,95.4,763.16,1,4.0,No
+C10984,2022-05-09,West,Basic,Month-to-month,3,31.94,95.81,2,3.0,Yes
+C10985,2021-10-19,South,Basic,Month-to-month,71,38.16,2709.28,2,3.0,Yes
+C10986,2021-09-26,South,Basic,One year,10,35.03,350.29,1,4.0,No
+C10987,2023-10-19,South,Standard,One year,44,56.28,2476.39,2,3.0,No
+C10988,2022-07-01,North,Basic,Month-to-month,64,34.29,2194.38,2,3.0,Yes
+C10989,2023-08-29,North,Basic,One year,71,25.07,1779.9,2,4.0,No
+C10990,2021-03-29,East,Standard,Month-to-month,31,50.56,1567.5,0,4.0,Yes
+C10991,2022-12-16,North,Standard,Month-to-month,13,62.1,807.26,2,4.0,Yes
+C10992,2022-03-19,East,Standard,Month-to-month,48,67.29,3229.69,2,3.0,Yes
+C10993,2022-11-03,West,Standard,One year,52,64.03,3329.65,0,4.0,No
+C10994,2023-12-10,West,Basic,Month-to-month,40,21.55,861.81,1,4.0,Yes
+C10995,2024-05-13,West,Basic,Two year,15,34.15,512.28,0,3.0,No
+C10996,2022-08-17,West,Standard,Two year,64,63.03,4033.77,3,1.0,No
+C10997,2021-06-21,North,Standard,Month-to-month,6,56.27,337.63,2,2.0,No
+C10998,2022-03-26,West,Basic,Month-to-month,36,14.25,512.91,2,2.0,No
+C10999,2021-03-25,North,Premium,Month-to-month,32,105.03,3360.86,4,3.0,No
+C11000,2021-02-24,West,Basic,Month-to-month,40,34.26,1370.54,1,3.0,Yes
+C11001,2022-11-09,West,Premium,Two year,34,101.95,3466.41,2,3.0,No
+C11002,2024-02-02,East,Standard,One year,33,48.71,1607.56,1,4.0,No
+C11003,2021-04-20,South,Premium,Month-to-month,41,90.15,3695.99,0,4.0,No
+C11004,2022-11-26,North,Premium,One year,21,105.02,2205.37,1,5.0,No
+C11005,2021-11-29,South,Basic,Month-to-month,34,33.77,1148.33,2,3.0,Yes
+C11006,2021-09-06,North,Premium,One year,47,101.94,4791.2,2,4.0,No
+C11007,2021-06-21,North,Basic,Month-to-month,15,27.53,412.97,1,4.0,No
+C11008,2024-03-18,North,Standard,One year,58,61.34,3557.99,2,2.0,No
+C11009,2024-05-15,West,Premium,Month-to-month,50,95.77,4788.71,2,3.0,No
+C11010,2022-11-06,West,Standard,One year,47,57.14,2685.55,0,3.0,No
+C11011,2022-10-21,North,Standard,One year,20,53.83,1076.7,0,3.0,No
+C11012,2022-01-07,North,Basic,One year,69,30.54,2107.02,1,4.0,No
+C11013,2021-12-03,North,Standard,One year,21,56.51,1186.65,1,2.0,Yes
+C11014,2024-05-07,North,Basic,Month-to-month,58,34.67,2011.15,0,3.0,No
+C11015,2022-02-28,North,Basic,One year,57,33.29,1897.73,2,2.0,No
+C11016,2021-04-14,East,Basic,One year,72,24.16,1739.18,2,3.0,No
+C11017,2021-08-29,South,Premium,One year,50,109.96,5497.88,1,3.0,No
+C11018,2024-01-18,South,Standard,Month-to-month,66,52.3,3451.96,2,3.0,No
+C11019,2022-04-25,North,Standard,Month-to-month,53,61.69,3269.4,3,2.0,Yes
+C11020,2022-08-07,East,Basic,Two year,36,35.47,1276.83,0,3.0,No
+C11021,2021-08-25,North,Basic,Two year,67,36.65,2455.64,0,4.0,No
+C11022,2021-09-18,South,Premium,Two year,43,85.82,3690.2,1,4.0,No
+C11023,2023-12-29,South,Basic,Month-to-month,62,34.98,2168.81,1,3.0,No
+C11024,2023-01-21,West,Premium,Two year,4,106.29,425.16,1,3.0,No
+C11025,2022-12-29,North,Basic,Two year,16,37.6,601.59,1,,No
+C11026,2023-07-29,East,Basic,Month-to-month,30,15.7,470.96,0,5.0,No
+C11027,2021-05-20,South,Standard,Two year,71,54.95,3901.7,0,3.0,No
+C11028,2023-04-24,West,Basic,Two year,36,28.41,1022.73,1,3.0,No
+C11029,2024-01-12,South,Standard,Month-to-month,38,56.33,2140.63,0,3.0,Yes
+C11030,2021-04-16,South,Basic,Month-to-month,18,37.02,666.42,1,5.0,No
+C11031,2022-08-10,West,Standard,Month-to-month,41,54.94,2252.42,1,3.0,No
+C11032,2023-11-18,East,Basic,Month-to-month,71,36.35,2581.18,3,2.0,No
+C11033,2021-02-12,North,Basic,One year,21,32.36,679.58,0,4.0,No
+C11034,2022-11-12,North,Basic,One year,64,20.29,1298.67,1,,No
+C11035,2023-09-13,West,Basic,Two year,28,23.06,645.66,1,2.0,No
+C11036,2021-08-21,North,Basic,Two year,42,26.19,1099.96,1,,No
+C11037,2023-05-10,South,Standard,Month-to-month,41,59.58,2442.77,4,1.0,No
+C11038,2021-12-10,West,Standard,Month-to-month,63,64.95,4091.99,0,3.0,No
+C11039,2022-10-15,North,Basic,Two year,3,27.91,83.72,0,5.0,No
+C11040,2024-01-18,North,Basic,One year,2,34.45,68.9,2,3.0,Yes
+C11041,2022-06-24,North,Standard,Month-to-month,52,49.56,2577.2,0,3.0,No
+C11042,2022-06-07,North,Basic,One year,29,10.71,310.63,1,3.0,Yes
+C11043,2023-08-07,South,Premium,Month-to-month,26,96.98,2521.44,2,3.0,Yes
+C11044,2021-03-05,East,Standard,Month-to-month,65,61.75,4013.78,1,3.0,No
+C11045,2024-06-21,South,Basic,Two year,50,26.83,1341.65,0,3.0,No
+C11046,2021-03-23,North,Basic,Month-to-month,2,22.94,45.89,3,2.0,Yes
+C11047,2022-10-13,West,Standard,Two year,53,61.53,3261.3,1,5.0,No
+C11048,2023-02-01,West,Standard,Month-to-month,41,70.6,2894.5,2,2.0,Yes
+C11049,2024-03-11,East,Standard,Two year,45,58.38,2627.08,0,5.0,No
+C11050,2023-07-08,North,Premium,Two year,11,94.64,1041.08,1,3.0,No
+C11051,2022-12-14,South,Standard,Month-to-month,6,53.93,323.56,1,5.0,No
+C11052,2024-03-28,East,Standard,One year,32,70.8,2265.48,1,4.0,No
+C11053,2021-11-08,South,Premium,Two year,41,98.76,4049.08,3,3.0,No
+C11054,2024-06-09,West,Basic,Month-to-month,49,32.67,1600.98,2,5.0,No
+C11055,2023-07-18,South,Basic,One year,26,36.32,944.32,3,2.0,Yes
+C11056,2021-06-23,South,Basic,Month-to-month,11,35.46,390.09,1,3.0,No
+C11057,2023-10-20,North,Standard,Month-to-month,52,53.47,2780.35,3,2.0,No
+C11058,2024-01-19,East,Premium,Month-to-month,60,104.74,6284.17,2,2.0,No
+C11059,2021-06-13,East,Standard,Month-to-month,52,64.06,3331.28,2,3.0,No
+C11060,2022-08-30,East,Basic,Two year,14,31.94,447.1,2,2.0,Yes
+C11061,2021-10-07,North,Premium,Month-to-month,37,105.06,3887.13,3,3.0,No
+C11062,2021-08-18,West,Basic,Month-to-month,71,25.63,1819.9,1,5.0,No
+C11063,2021-06-01,East,Basic,Month-to-month,53,28.55,1513.36,2,2.0,Yes
+C11064,2021-12-19,South,Standard,One year,26,55.85,1452.15,0,2.0,Yes
+C11065,2021-02-18,South,Basic,Two year,11,33.55,369.05,0,3.0,No
+C11066,2024-01-09,East,Basic,One year,32,25.08,802.61,2,3.0,No
+C11067,2022-03-14,North,Standard,Two year,59,61.36,3620.24,1,4.0,No
+C11068,2021-07-18,East,Standard,Month-to-month,20,52.44,1048.72,1,4.0,No
+C11069,2022-10-02,East,Premium,One year,70,98.27,6878.76,1,4.0,No
+C11070,2021-02-24,,Basic,Month-to-month,41,26.83,1099.99,2,3.0,No
+C11071,2023-01-24,West,Premium,Two year,65,98.31,6390.45,1,5.0,No
+C11072,2023-12-06,South,Standard,One year,15,59.8,896.96,2,2.0,Yes
+C11073,2022-10-07,South,Basic,Month-to-month,59,27.9,1645.91,4,2.0,Yes
+C11074,2023-01-04,North,Standard,Two year,17,57.68,980.61,0,4.0,No
+C11075,2023-12-11,West,Standard,Month-to-month,30,46.58,1397.35,2,3.0,No
+C11076,2021-07-07,South,Basic,Month-to-month,14,35.63,498.84,2,,Yes
+C11077,2021-08-18,East,Basic,Month-to-month,68,25.26,1717.71,0,3.0,No
+C11078,2023-10-18,South,Premium,Two year,41,97.53,3998.79,1,2.0,Yes
+C11079,2024-05-27,West,Basic,Month-to-month,41,24.04,985.48,2,3.0,No
+C11080,2024-03-21,West,Standard,Two year,8,65.0,519.96,0,3.0,No
+C11081,2023-09-12,North,Basic,Month-to-month,16,23.57,377.19,3,2.0,Yes
+C11082,2021-01-06,West,Premium,One year,32,102.03,3264.83,1,2.0,Yes
+C11083,2021-03-08,East,Standard,Month-to-month,40,66.07,2642.79,0,5.0,No
+C11084,2022-03-24,North,Basic,Month-to-month,8,38.87,310.98,0,4.0,No
+C11085,2021-03-16,South,Premium,One year,62,106.13,6580.01,0,5.0,No
+C11086,2023-03-07,North,Basic,Two year,37,32.72,1210.54,1,3.0,No
+C11087,2021-05-22,South,Standard,Two year,49,51.82,2539.05,2,3.0,No
+C11088,2022-02-11,North,Basic,Month-to-month,2,36.74,73.49,1,3.0,No
+C11089,2023-03-10,South,Standard,Two year,60,66.13,3967.93,2,3.0,Yes
+C11090,2023-09-15,South,Standard,Month-to-month,11,64.03,704.38,2,3.0,No
+C11091,2023-01-04,East,Premium,Month-to-month,3,103.83,311.48,2,3.0,Yes
+C11092,2022-09-09,West,Standard,Month-to-month,40,59.48,2379.03,4,1.0,Yes
+C11093,2021-11-29,West,Basic,Month-to-month,70,25.93,1815.27,0,3.0,No
+C11094,2021-11-27,South,Standard,One year,72,65.5,4716.08,2,4.0,No
+C11095,2023-05-28,East,Premium,One year,67,106.66,7145.95,3,1.0,Yes
+C11096,2024-07-15,North,Basic,Month-to-month,32,22.81,729.85,3,3.0,Yes
+C11097,2022-03-18,South,Basic,One year,37,34.51,1276.83,2,4.0,No
+C11098,2023-03-08,West,Basic,Two year,30,30.51,915.34,3,4.0,No
+C11099,2023-10-22,North,Premium,One year,67,104.35,6991.53,1,3.0,No
+C11100,2022-06-10,West,Basic,One year,68,30.69,2086.92,1,4.0,No
+C11101,2023-08-10,East,Basic,Two year,14,35.7,499.84,2,5.0,No
+C11102,2021-05-31,North,Basic,Month-to-month,39,35.19,1372.42,0,5.0,Yes
+C11103,2021-11-01,East,Premium,Two year,27,104.37,2817.93,1,3.0,No
+C11104,2021-12-29,North,Basic,Month-to-month,55,20.82,1144.93,1,3.0,No
+C11105,2021-04-01,West,Standard,Month-to-month,13,63.99,831.91,2,4.0,No
+C11106,2023-12-07,,Standard,Two year,32,59.37,1899.83,2,3.0,No
+C11107,2023-03-09,North,Basic,Month-to-month,49,22.34,1094.83,2,3.0,No
+C11108,2022-05-12,East,Standard,Month-to-month,66,63.31,4178.14,3,3.0,Yes
+C11109,2021-04-21,South,Standard,Month-to-month,67,50.91,3410.94,1,4.0,No
+C11110,2023-07-06,North,Standard,Month-to-month,55,64.43,3543.78,1,3.0,No
+C11111,2023-01-10,South,Basic,Month-to-month,68,39.21,2666.05,0,3.0,No
+C11112,2022-09-16,North,Basic,Month-to-month,8,26.09,208.73,2,3.0,No
+C11113,2023-05-20,South,Standard,Month-to-month,6,64.59,387.53,1,2.0,Yes
+C11114,2021-01-01,East,Basic,One year,30,31.79,953.81,2,5.0,No
+C11115,2021-07-14,West,Basic,Month-to-month,56,32.99,1847.21,0,5.0,No
+C11116,2022-12-14,North,Premium,Month-to-month,9,91.04,819.4,2,4.0,Yes
+C11117,2023-09-28,East,Basic,One year,41,32.75,1342.6,2,3.0,No
+C11118,2023-06-14,West,Basic,Month-to-month,66,29.91,1974.32,2,3.0,No
+C11119,2022-06-06,South,Standard,Month-to-month,16,63.53,1016.45,1,4.0,No
+C11120,2023-07-28,East,Standard,Two year,29,59.17,1716.06,0,4.0,No
+C11121,2023-03-30,North,Basic,Month-to-month,65,35.66,2317.66,2,1.0,No
+C11122,2023-04-09,West,Basic,Month-to-month,53,30.76,1630.54,3,3.0,No
+C11123,2022-11-04,East,Standard,Month-to-month,39,63.18,2464.08,3,2.0,Yes
+C11124,2023-11-28,West,Basic,Month-to-month,6,37.29,223.74,1,3.0,No
+C11125,2023-07-17,East,Premium,Month-to-month,4,100.23,400.91,3,2.0,Yes
+C11126,2023-12-27,West,Standard,Month-to-month,36,65.06,2342.22,3,4.0,Yes
+C11127,2022-10-03,North,Standard,Month-to-month,28,60.5,1694.1,1,4.0,No
+C11128,2021-12-23,East,Premium,Month-to-month,5,102.26,511.3,1,3.0,Yes
+C11129,2022-11-10,North,Basic,One year,50,26.03,1301.37,1,5.0,No
+C11130,2023-10-16,North,Basic,Month-to-month,72,33.77,2431.32,2,3.0,No
+C11131,2022-09-04,South,Premium,Month-to-month,62,106.45,6599.89,2,2.0,Yes
+C11132,2023-09-10,East,Standard,Month-to-month,25,58.68,1467.05,1,3.0,No
+C11133,2021-07-25,East,Basic,Month-to-month,15,33.88,508.25,4,2.0,Yes
+C11134,2022-08-09,West,Standard,Month-to-month,26,61.72,1604.63,1,3.0,No
+C11135,2023-03-31,North,Standard,One year,43,52.62,2262.63,1,4.0,Yes
+C11136,2024-07-11,North,Standard,Two year,56,61.27,3431.17,4,2.0,No
+C11137,2021-02-01,South,Basic,Two year,7,37.0,259.01,1,3.0,No
+C11138,2024-06-16,West,Basic,Month-to-month,42,26.3,1104.8,2,4.0,No
+C11139,2022-06-27,South,Basic,One year,66,18.63,1229.62,1,4.0,No
+C11140,2021-09-05,South,Basic,One year,38,30.4,1155.17,0,4.0,No
+C11141,2023-10-09,East,Basic,One year,1,25.38,25.38,1,3.0,No
+C11142,2022-01-27,East,Standard,Two year,11,70.42,774.66,1,2.0,No
+C11143,2024-01-18,North,Basic,Month-to-month,70,28.95,2026.61,4,2.0,Yes
+C11144,2022-05-09,North,Basic,One year,45,29.17,1312.54,1,2.0,No
+C11145,2024-01-03,South,Premium,Month-to-month,41,95.48,3914.63,0,5.0,No
+C11146,2024-06-02,West,Basic,One year,42,30.68,1288.41,2,3.0,No
+C11147,2023-08-23,East,Premium,One year,55,95.87,5272.66,1,3.0,No
+C11148,2024-04-10,North,Standard,Month-to-month,31,53.87,1669.98,2,2.0,Yes
+C11149,2024-06-13,South,Standard,Two year,49,58.83,2882.89,3,3.0,No
+C11150,2021-08-18,South,Basic,Month-to-month,32,24.42,781.38,1,3.0,No
+C11151,2024-07-09,East,Standard,Month-to-month,37,66.99,2478.6,1,4.0,No
+C11152,2023-05-12,East,Basic,One year,23,22.32,513.4,3,2.0,No
+C11153,2022-06-08,West,Basic,Two year,32,28.77,920.77,1,2.0,No
+C11154,2021-01-24,South,Premium,Month-to-month,6,95.15,570.87,0,5.0,Yes
+C11155,2023-05-28,South,Basic,One year,15,21.07,316.01,0,3.0,No
+C11156,2022-09-25,East,Basic,Month-to-month,2,39.01,78.02,1,3.0,No
+C11157,2021-07-23,West,Standard,Month-to-month,21,46.82,983.17,2,4.0,Yes
+C11158,2022-04-06,East,Basic,Month-to-month,18,37.78,680.04,1,2.0,No
+C11159,2023-03-31,South,Basic,One year,7,20.89,146.23,2,4.0,Yes
+C11160,2021-09-02,West,Premium,Month-to-month,71,99.74,7081.67,1,3.0,Yes
+C11161,2022-03-05,South,Basic,Two year,20,42.54,850.83,1,3.0,No
+C11162,2022-08-10,West,Basic,Month-to-month,52,16.68,867.24,1,4.0,No
+C11163,2024-02-11,North,Premium,Month-to-month,48,91.13,4374.22,1,2.0,Yes
+C11164,2023-05-09,North,Basic,Month-to-month,7,36.94,258.55,2,1.0,Yes
+C11165,2021-06-25,West,Basic,Month-to-month,40,30.23,1209.21,1,5.0,No
+C11166,2022-02-16,North,Premium,Two year,45,96.0,4319.81,1,3.0,No
+C11167,2021-07-30,West,Basic,Two year,41,29.02,1189.95,3,4.0,No
+C11168,2021-03-24,East,Premium,Two year,48,93.53,4489.64,3,4.0,No
+C11169,2023-04-19,South,Premium,Month-to-month,39,99.93,3897.34,2,3.0,No
+C11170,2022-03-03,North,Premium,Two year,63,108.0,6804.25,1,4.0,No
+C11171,2022-12-28,East,Basic,Month-to-month,69,26.96,1860.3,1,4.0,No
+C11172,2023-01-19,North,Basic,Month-to-month,51,30.03,1531.56,1,5.0,No
+C11173,2023-03-19,West,Standard,One year,62,66.29,4110.03,2,4.0,No
+C11174,2023-09-07,West,Premium,Month-to-month,29,110.9,3216.24,4,4.0,Yes
+C11175,2023-02-12,South,Basic,Month-to-month,20,25.75,515.07,2,3.0,Yes
+C11176,2022-01-26,North,Basic,Two year,65,30.98,2013.74,0,3.0,No
+C11177,2021-03-02,West,Basic,Month-to-month,41,25.9,1061.99,2,3.0,No
+C11178,2024-07-23,South,Basic,One year,72,25.42,1830.36,2,3.0,No
+C11179,2023-02-17,North,Basic,Month-to-month,70,26.86,1880.12,1,4.0,No
+C11180,2023-01-03,South,Standard,Month-to-month,33,55.49,1831.25,0,5.0,Yes
+C11181,2022-07-25,North,Standard,Month-to-month,20,49.03,980.68,1,4.0,Yes
+C11182,2021-06-27,South,Basic,Month-to-month,16,17.51,280.16,3,3.0,Yes
+C11183,2021-09-13,East,Basic,Month-to-month,51,24.92,1270.71,1,5.0,No
+C11184,2022-10-19,West,Basic,Month-to-month,5,29.99,149.95,4,3.0,Yes
+C11185,2023-12-10,West,Basic,Month-to-month,47,36.35,1708.62,1,4.0,No
+C11186,2023-02-19,North,Basic,Month-to-month,22,26.09,574.08,0,4.0,Yes
+C11187,2023-08-13,South,Premium,Month-to-month,49,98.23,4813.2,4,2.0,Yes
+C11188,2023-09-19,South,Basic,Two year,22,33.1,728.13,0,3.0,No
+C11189,2023-05-02,West,Basic,Two year,41,33.56,1376.11,2,3.0,No
+C11190,2021-05-11,North,Standard,One year,71,58.54,4156.22,2,3.0,No
+C11191,2022-06-23,South,Premium,Month-to-month,54,98.9,5340.56,2,2.0,No
+C11192,2021-10-11,West,Standard,One year,8,70.22,561.77,0,4.0,No
+C11193,2021-07-26,South,Standard,One year,28,57.25,1602.89,2,,No
+C11194,2024-01-25,North,Basic,Month-to-month,39,26.33,1026.97,1,3.0,No
+C11195,2021-01-01,East,Basic,Month-to-month,68,19.66,1336.55,3,1.0,No
+C11196,2024-03-09,South,Basic,Month-to-month,39,31.76,1238.54,2,3.0,No
+C11197,2024-02-06,West,Premium,Month-to-month,41,97.66,4004.17,4,4.0,No
+C11198,2023-06-29,North,Premium,Month-to-month,24,110.43,2650.39,2,4.0,Yes
+C11199,2022-09-03,North,Standard,Two year,25,57.24,1431.11,1,4.0,No
+C11200,2023-08-20,North,Premium,Month-to-month,33,103.98,3431.44,0,4.0,No
+C11201,2022-09-22,East,Standard,One year,47,64.69,3040.65,0,5.0,No
+C11202,2021-10-11,North,Standard,Two year,55,68.89,3789.1,5,2.0,No
+C11203,2022-01-19,West,Basic,One year,50,21.51,1075.71,2,3.0,No
+C11204,2021-05-02,West,Basic,Month-to-month,17,38.41,652.92,0,4.0,Yes
+C11205,2022-06-27,West,Basic,Month-to-month,67,29.29,1962.43,3,2.0,No
+C11206,2023-02-21,North,Premium,Two year,50,98.6,4929.95,5,2.0,No
+C11207,2023-03-25,North,Premium,Month-to-month,46,97.39,4479.91,2,3.0,No
+C11208,2021-08-08,South,Premium,Month-to-month,62,96.89,6007.34,1,5.0,No
+C11209,2022-07-29,West,Premium,One year,38,97.19,3693.26,1,3.0,Yes
+C11210,2023-04-09,East,Premium,Two year,61,85.51,5216.15,2,3.0,No
+C11211,2023-12-03,North,Basic,Two year,26,32.21,837.39,2,3.0,No
+C11212,2021-04-29,East,Standard,One year,69,59.58,4110.94,3,2.0,Yes
+C11213,2021-09-08,West,Basic,One year,31,23.63,732.52,2,1.0,Yes
+C11214,2021-03-25,West,Standard,Month-to-month,47,58.84,2765.33,0,3.0,No
+C11215,2021-06-09,East,Basic,Month-to-month,21,42.7,896.7,1,4.0,No
+C11216,2021-02-06,West,Premium,One year,45,101.44,4564.91,3,3.0,No
+C11217,2024-01-14,West,Premium,Month-to-month,45,96.94,4362.08,2,3.0,No
+C11218,2022-08-23,South,Basic,One year,9,39.25,353.21,4,5.0,No
+C11219,2021-09-14,North,Standard,Month-to-month,63,54.54,3436.11,0,4.0,No
+C11220,2022-03-22,East,Premium,Month-to-month,55,98.31,5406.93,3,2.0,Yes
+C11221,2022-02-05,North,Basic,Two year,43,25.97,1116.51,1,3.0,No
+C11222,2024-07-10,South,Standard,Month-to-month,51,57.82,2948.87,0,4.0,No
+C11223,2023-08-19,West,Basic,One year,15,33.5,502.45,0,5.0,No
+C11224,2024-04-10,East,Standard,Month-to-month,52,62.61,3255.76,1,3.0,No
+C11225,2021-02-07,South,Premium,Two year,3,94.92,284.77,1,4.0,No
+C11226,2021-09-05,West,Standard,Month-to-month,15,58.45,876.73,2,4.0,No
+C11227,2022-11-06,North,Basic,One year,64,29.7,1901.11,0,3.0,No
+C11228,2021-01-03,West,Standard,Two year,72,56.81,4090.35,4,3.0,No
+C11229,2022-02-24,West,Standard,Month-to-month,22,58.99,1297.77,0,2.0,No
+C11230,2022-12-27,South,Basic,Month-to-month,55,24.98,1373.84,4,3.0,No
+C11231,2024-05-04,,Basic,Month-to-month,50,24.9,1244.84,1,1.0,Yes
+C11232,2024-03-27,North,Basic,Month-to-month,56,29.46,1649.79,2,3.0,Yes
+C11233,2022-11-16,West,Basic,One year,69,23.16,1597.75,2,5.0,No
+C11234,2022-07-27,,Basic,Month-to-month,23,31.65,727.84,2,3.0,No
+C11235,2022-10-31,North,Standard,Two year,68,58.06,3948.32,0,4.0,No
+C11236,2022-12-31,West,Premium,One year,39,93.8,3658.35,4,3.0,Yes
+C11237,2023-04-18,East,Standard,One year,40,55.61,2224.41,2,5.0,No
+C11238,2022-09-16,East,Standard,Month-to-month,34,56.4,1917.47,1,4.0,No
+C11239,2023-11-07,East,Standard,Month-to-month,66,58.26,3844.88,4,4.0,Yes
+C11240,2023-12-10,North,Standard,Two year,68,59.86,4070.24,3,2.0,No
+C11241,2022-01-15,North,Standard,Two year,29,57.97,1681.13,1,3.0,Yes
+C11242,2022-10-13,South,Basic,Month-to-month,10,24.12,241.16,2,2.0,No
+C11243,2021-02-01,North,Premium,One year,68,107.55,7313.57,1,3.0,No
+C11244,2021-01-24,South,Basic,One year,11,34.47,379.2,3,2.0,Yes
+C11245,2023-02-06,East,Basic,Month-to-month,49,29.83,1461.83,2,4.0,No
+C11246,2024-06-28,East,Standard,Month-to-month,28,64.74,1812.74,1,4.0,Yes
+C11247,2022-08-05,East,Standard,One year,6,61.09,366.56,2,3.0,No
+C11248,2021-02-26,North,Standard,Two year,70,57.68,4037.29,1,3.0,Yes
+C11249,2021-10-03,North,Basic,Two year,59,29.68,1751.23,1,1.0,No
+C11250,2021-10-13,West,Premium,Month-to-month,25,114.73,2868.22,2,3.0,No
+C11251,2023-07-24,North,Standard,Month-to-month,12,64.97,779.67,1,4.0,No
+C11252,2023-09-02,South,Premium,Month-to-month,44,105.26,4631.36,1,4.0,Yes
+C11253,2023-08-13,North,Standard,Month-to-month,72,56.88,4095.49,0,1.0,No
+C11254,2022-09-26,West,Basic,Two year,20,32.68,653.61,2,1.0,No
+C11255,2024-06-27,North,Basic,Month-to-month,4,42.34,169.38,2,3.0,Yes
+C11256,2022-06-21,South,Standard,Two year,12,61.67,740.01,1,2.0,No
+C11257,2024-05-15,South,Basic,Month-to-month,55,35.43,1948.83,1,3.0,No
+C11258,2021-04-14,East,Basic,Two year,67,36.51,2445.95,1,3.0,Yes
+C11259,2021-11-02,West,Basic,Month-to-month,11,32.93,362.21,2,4.0,Yes
+C11260,2023-08-09,East,Basic,Two year,1,38.36,38.36,1,2.0,No
+C11261,2022-05-16,South,Standard,One year,39,60.52,2360.23,1,3.0,No
+C11262,2022-01-26,North,Basic,One year,39,32.07,1250.81,0,4.0,No
+C11263,2023-08-29,East,Premium,Month-to-month,27,95.52,2579.09,2,3.0,No
+C11264,2021-03-24,West,Basic,Month-to-month,15,44.54,668.12,1,3.0,Yes
+C11265,2021-01-24,North,Premium,Month-to-month,64,100.95,6460.61,1,4.0,No
+C11266,2024-04-06,East,Premium,Two year,61,99.82,6089.02,2,3.0,No
+C11267,2023-12-06,North,Basic,Two year,20,37.26,745.19,4,2.0,No
+C11268,2023-08-25,South,Standard,One year,15,56.34,845.09,4,3.0,No
+C11269,2023-05-03,South,Standard,One year,52,59.14,3075.42,3,3.0,No
+C11270,2023-06-14,East,Standard,Month-to-month,30,54.62,1638.71,2,3.0,No
+C11271,2022-02-05,West,Premium,Two year,68,99.3,6752.42,3,4.0,No
+C11272,2021-02-18,East,Premium,One year,63,96.91,6105.51,0,3.0,No
+C11273,2024-02-16,South,Basic,One year,5,32.33,161.63,2,4.0,Yes
+C11274,2024-07-04,East,Premium,Two year,21,98.43,2067.09,0,3.0,No
+C11275,2022-08-29,South,Basic,Month-to-month,52,25.69,1335.88,0,3.0,Yes
+C11276,2023-03-20,South,Basic,One year,4,27.46,109.83,4,2.0,No
+C11277,2021-11-05,South,Standard,One year,7,58.48,409.33,1,4.0,No
+C11278,2023-02-17,South,Basic,One year,19,26.19,497.64,2,3.0,No
+C11279,2023-11-22,North,Basic,Month-to-month,57,34.61,1972.98,1,3.0,No
+C11280,2023-11-10,North,Standard,One year,70,63.07,4415.04,0,3.0,No
+C11281,2024-04-05,North,Standard,Two year,62,60.01,3720.68,1,3.0,No
+C11282,2022-04-24,South,Premium,One year,17,92.26,1568.37,1,4.0,No
+C11283,2021-07-09,North,Premium,Month-to-month,11,102.17,1123.85,0,5.0,Yes
+C11284,2022-05-30,West,Basic,Two year,13,21.74,282.68,1,5.0,No
+C11285,2024-05-14,West,Basic,Month-to-month,64,30.24,1935.37,0,4.0,No
+C11286,2023-02-13,South,Standard,Month-to-month,51,59.44,3031.46,0,4.0,No
+C11287,2021-08-07,East,Basic,Two year,32,25.74,823.76,3,,No
+C11288,2021-10-26,West,Basic,One year,40,24.35,973.95,4,2.0,No
+C11289,2023-06-12,South,Standard,Month-to-month,23,55.13,1267.99,1,2.0,Yes
+C11290,2023-08-11,East,Basic,Two year,53,41.08,2176.99,2,4.0,No
+C11291,2022-10-01,South,Standard,One year,70,57.62,4033.55,1,3.0,No
+C11292,2022-04-30,East,Standard,Month-to-month,47,57.96,2724.24,1,,No
+C11293,2024-02-07,West,Basic,Month-to-month,28,34.72,972.3,5,2.0,Yes
+C11294,2022-12-10,North,Basic,Two year,21,31.59,663.45,4,3.0,No
+C11295,2024-07-12,West,Standard,Two year,16,65.29,1044.7,1,3.0,Yes
+C11296,2024-05-25,East,Basic,Month-to-month,56,22.05,1234.78,0,4.0,No
+C11297,2021-05-12,East,Premium,Month-to-month,24,92.85,2228.43,2,3.0,Yes
+C11298,2024-01-13,East,Standard,One year,34,78.46,2667.63,1,5.0,No
+C11299,2022-08-15,West,Basic,Month-to-month,66,28.92,1908.58,3,2.0,No
+C11300,2023-12-31,South,Premium,Month-to-month,69,97.48,6726.32,2,3.0,No
+C11301,2024-01-30,East,Standard,Month-to-month,71,60.09,4266.68,0,3.0,No
+C11302,2022-04-11,North,Basic,Two year,1,34.9,34.9,1,3.0,No
+C11303,2022-06-11,South,Basic,One year,33,22.27,734.95,1,5.0,No
+C11304,2022-02-07,East,Standard,Month-to-month,29,60.8,1763.23,2,4.0,Yes
+C11305,2021-08-12,North,Premium,Two year,36,99.0,3563.83,1,3.0,No
+C11306,2023-01-29,North,Basic,One year,38,33.06,1256.19,0,4.0,No
+C11307,2022-09-21,East,Basic,Month-to-month,44,30.16,1327.2,2,3.0,No
+C11308,2022-07-06,West,Premium,Month-to-month,43,96.09,4131.66,2,4.0,Yes
+C11309,2021-02-27,East,Basic,Month-to-month,61,24.14,1472.84,3,2.0,No
+C11310,2021-11-24,South,Premium,Month-to-month,47,85.06,3997.95,2,4.0,No
+C11311,2021-08-19,East,Basic,Month-to-month,1,34.82,34.82,1,3.0,No
+C11312,2023-08-25,North,Basic,Month-to-month,22,20.66,454.52,0,4.0,No
+C11313,2024-01-14,East,Basic,Two year,58,26.83,1555.87,2,3.0,No
+C11314,2022-06-09,East,Premium,One year,56,108.77,6091.36,2,3.0,No
+C11315,2023-12-22,East,Standard,Month-to-month,71,56.74,4028.54,1,3.0,Yes
+C11316,2021-07-09,South,Basic,Two year,40,32.69,1307.8,2,4.0,No
+C11317,2023-11-14,North,Basic,One year,30,27.94,838.16,1,3.0,No
+C11318,2022-09-07,East,Basic,Two year,71,33.2,2357.01,1,3.0,No
+C11319,2021-03-19,South,Basic,Two year,32,29.33,938.47,1,4.0,No
+C11320,2024-03-14,East,Standard,One year,12,56.22,674.59,1,3.0,Yes
+C11321,2023-04-28,South,Standard,One year,69,66.96,4620.35,1,4.0,No
+C11322,2022-11-22,North,Basic,One year,29,27.62,801.01,0,4.0,No
+C11323,2022-08-13,South,Basic,One year,30,21.42,642.74,2,1.0,No
+C11324,2021-02-23,East,Basic,Two year,55,27.26,1499.22,1,3.0,No
+C11325,2023-05-18,West,Basic,Month-to-month,28,32.27,903.55,2,2.0,Yes
+C11326,2022-03-18,West,Premium,Month-to-month,64,92.73,5934.53,2,4.0,No
+C11327,2022-03-19,North,Basic,Month-to-month,62,33.7,2089.23,3,4.0,No
+C11328,2024-04-13,East,Standard,Two year,14,63.58,890.08,1,,No
+C11329,2022-01-20,North,Basic,Two year,35,41.4,1449.16,0,3.0,No
+C11330,2022-08-13,East,Standard,Month-to-month,6,55.45,332.72,1,3.0,Yes
+C11331,2024-04-20,South,Standard,Month-to-month,47,62.97,2959.74,1,3.0,No
+C11332,2023-02-12,South,Basic,Month-to-month,31,19.52,605.16,1,4.0,No
+C11333,2023-06-17,South,Standard,Two year,21,56.74,1191.55,2,4.0,Yes
+C11334,2022-11-05,South,Premium,One year,2,99.76,199.52,1,,No
+C11335,2023-04-02,East,Standard,Two year,49,61.51,3013.79,1,4.0,No
+C11336,2024-04-03,East,Standard,One year,5,58.84,294.19,1,4.0,No
+C11337,2022-10-27,East,Basic,Month-to-month,27,28.63,773.03,2,3.0,Yes
+C11338,2023-11-15,,Basic,One year,38,25.62,973.56,2,3.0,No
+C11339,2022-01-20,East,Standard,Two year,57,56.59,3225.4,0,3.0,No
+C11340,2024-01-04,South,Premium,Two year,24,100.92,2422.0,3,4.0,No
+C11341,2022-07-26,East,Basic,Month-to-month,36,32.38,1165.56,0,,No
+C11342,2021-04-16,South,Basic,Month-to-month,56,32.84,1839.22,2,4.0,No
+C11343,2024-03-04,East,Basic,Two year,67,34.89,2337.7,0,3.0,No
+C11344,2024-01-06,North,Standard,Month-to-month,61,66.0,4026.15,3,3.0,No
+C11345,2024-01-11,South,Basic,Two year,40,18.77,750.82,0,4.0,No
+C11346,2023-11-21,North,Premium,Month-to-month,13,96.15,1249.9,1,4.0,Yes
+C11347,2021-05-10,South,Standard,Two year,62,58.22,3609.82,1,4.0,No
+C11348,2022-09-03,North,Premium,Month-to-month,57,95.44,5440.34,3,3.0,No
+C11349,2023-10-20,East,Standard,Month-to-month,32,65.18,2085.85,1,3.0,No
+C11350,2021-02-15,West,Standard,Month-to-month,52,63.47,3300.19,0,4.0,No
+C11351,2023-05-21,South,Premium,Month-to-month,49,98.54,4828.24,1,4.0,No
+C11352,2024-07-08,North,Basic,Month-to-month,11,29.85,328.36,3,2.0,Yes
+C11353,2023-05-01,East,Standard,Two year,20,66.43,1328.61,2,5.0,No
+C11354,2024-07-07,North,Basic,Two year,62,27.15,1683.5,0,3.0,No
+C11355,2022-02-21,West,Standard,Month-to-month,43,57.34,2465.77,1,4.0,No
+C11356,2021-03-20,North,Basic,Two year,5,34.37,171.86,3,3.0,No
+C11357,2024-05-06,South,Standard,Month-to-month,48,61.86,2969.16,1,4.0,No
+C11358,2022-02-07,South,Basic,Two year,28,37.32,1045.06,1,3.0,Yes
+C11359,2023-01-05,North,Standard,Month-to-month,14,61.28,857.94,3,2.0,Yes
+C11360,2022-10-14,,Standard,One year,12,63.46,761.55,0,4.0,No
+C11361,2024-01-03,North,Premium,Month-to-month,40,96.02,3840.74,1,3.0,No
+C11362,2021-12-03,East,Premium,Month-to-month,23,93.75,2156.23,2,3.0,No
+C11363,2021-04-18,West,Basic,Month-to-month,67,29.1,1949.81,1,4.0,No
+C11364,2022-03-16,South,Standard,Month-to-month,22,43.89,965.64,1,4.0,No
+C11365,2022-10-19,East,Basic,Month-to-month,15,31.5,472.54,5,3.0,Yes
+C11366,2021-09-08,North,Basic,Month-to-month,6,34.74,208.43,3,3.0,Yes
+C11367,2021-11-09,East,Standard,Month-to-month,36,59.59,2145.36,3,4.0,No
+C11368,2021-02-05,South,Premium,Month-to-month,17,97.89,1664.07,1,3.0,Yes
+C11369,2022-06-20,North,Standard,One year,61,65.41,3989.82,3,3.0,No
+C11370,2024-04-08,West,Standard,Two year,49,58.91,2886.66,0,4.0,Yes
+C11371,2022-03-08,East,Standard,Two year,31,64.79,2008.51,1,2.0,No
+C11372,2021-09-19,North,Standard,One year,70,71.76,5023.18,1,2.0,No
+C11373,2022-12-26,North,Standard,Month-to-month,3,63.31,189.94,3,3.0,Yes
+C11374,2023-05-22,West,Basic,One year,14,34.55,483.68,0,4.0,No
+C11375,2021-06-22,West,Premium,Month-to-month,38,101.99,3875.77,4,3.0,Yes
+C11376,2023-12-19,East,Basic,Month-to-month,11,30.6,336.6,2,3.0,No
+C11377,2022-08-04,West,Premium,Month-to-month,34,100.74,3425.21,1,3.0,Yes
+C11378,2021-11-02,West,Standard,Month-to-month,4,59.55,238.18,1,4.0,No
+C11379,2022-02-24,East,Standard,Month-to-month,67,65.38,4380.66,1,3.0,No
+C11380,2024-05-17,East,Premium,Month-to-month,57,89.89,5123.89,1,2.0,Yes
+C11381,2023-06-08,North,Premium,Month-to-month,48,97.62,4685.88,3,3.0,No
+C11382,2023-07-21,South,Premium,Month-to-month,72,102.93,7411.08,3,3.0,No
+C11383,2021-11-19,East,Standard,Month-to-month,56,54.31,3041.6,3,3.0,No
+C11384,2022-03-22,West,Basic,Month-to-month,22,28.55,628.2,2,4.0,Yes
+C11385,2022-03-23,South,Standard,Two year,27,55.17,1489.69,0,5.0,No
+C11386,2023-09-24,South,Premium,One year,45,101.69,4575.94,0,4.0,No
+C11387,2021-12-04,North,Standard,Month-to-month,65,64.12,4167.66,2,3.0,Yes
+C11388,2021-05-31,East,Basic,One year,24,37.5,900.02,3,1.0,No
+C11389,2024-05-06,South,Basic,One year,60,32.04,1922.48,4,3.0,No
+C11390,2022-03-16,East,Standard,Month-to-month,69,55.03,3797.4,1,3.0,No
+C11391,2021-05-05,North,Standard,Month-to-month,7,60.6,424.22,0,5.0,No
+C11392,2024-06-18,East,Premium,Month-to-month,23,102.43,2355.78,1,4.0,No
+C11393,2021-09-02,East,Basic,Month-to-month,48,37.25,1788.17,1,4.0,No
+C11394,2023-05-22,South,Standard,Two year,27,46.85,1265.08,2,4.0,No
+C11395,2024-02-14,North,Standard,Month-to-month,66,61.29,4045.0,1,3.0,No
+C11396,2023-06-28,South,Basic,Month-to-month,36,18.68,672.38,2,3.0,No
+C11397,2022-05-02,East,Basic,Month-to-month,47,33.26,1563.25,3,2.0,No
+C11398,2023-05-29,North,Standard,One year,20,61.71,1234.22,0,3.0,No
+C11399,2023-09-03,North,Standard,Month-to-month,70,62.02,4341.55,2,3.0,No
+C11400,2022-04-14,South,Premium,Month-to-month,37,104.24,3856.7,2,4.0,Yes
+C11401,2021-04-14,North,Basic,Two year,19,31.37,596.0,0,3.0,No
+C11402,2021-04-14,West,Premium,One year,64,95.45,6108.9,2,4.0,No
+C11403,2021-07-03,West,Basic,One year,43,31.17,1340.46,0,5.0,No
+C11404,2024-05-21,West,Standard,Month-to-month,32,66.04,2113.3,0,,Yes
+C11405,2023-02-24,West,Standard,Month-to-month,39,58.49,2281.24,2,3.0,No
+C11406,2022-03-03,East,Basic,Month-to-month,21,29.32,615.71,1,3.0,No
+C11407,2021-08-03,North,Premium,Month-to-month,22,92.21,2028.58,0,5.0,Yes
+C11408,2022-10-27,West,Premium,Month-to-month,17,105.81,1798.77,1,5.0,No
+C11409,2021-11-11,East,Premium,Month-to-month,57,96.27,5487.17,2,4.0,No
+C11410,2021-07-06,East,Basic,Two year,26,24.9,647.47,4,3.0,No
+C11411,2022-04-20,East,Standard,Two year,32,56.6,1811.06,3,2.0,No
+C11412,2023-12-08,West,Standard,Month-to-month,53,54.22,2873.83,2,3.0,Yes
+C11413,2023-03-22,North,Premium,Two year,47,97.72,4592.79,1,3.0,No
+C11414,2022-01-05,East,Basic,Month-to-month,16,36.47,583.5,2,3.0,Yes
+C11415,2021-08-04,South,Basic,Month-to-month,57,33.7,1921.13,1,3.0,No
+C11416,2022-02-10,South,Premium,Two year,71,107.32,7619.91,3,4.0,No
+C11417,2021-03-26,South,Basic,Two year,53,37.68,1996.89,0,3.0,No
+C11418,2024-05-10,North,Basic,Month-to-month,54,24.03,1297.5,1,4.0,No
+C11419,2022-05-24,South,Basic,One year,8,31.91,255.3,2,3.0,Yes
+C11420,2024-07-08,South,Standard,Month-to-month,29,67.75,1964.69,2,2.0,No
+C11421,2023-05-27,South,Standard,Two year,4,72.31,289.26,2,3.0,No
+C11422,2021-01-22,West,Standard,Month-to-month,9,51.05,459.47,4,3.0,No
+C11423,2023-11-16,East,Premium,Month-to-month,60,91.0,5459.77,0,3.0,No
+C11424,2021-12-21,East,Basic,Month-to-month,12,31.84,382.08,1,4.0,No
+C11425,2023-01-08,West,Premium,One year,47,97.24,4570.06,4,2.0,No
+C11426,2022-02-26,North,Premium,One year,21,93.46,1962.69,2,5.0,No
+C11427,2022-02-24,South,Premium,Two year,11,101.34,1114.69,2,4.0,No
+C11428,2023-09-06,North,Standard,Month-to-month,55,54.64,3005.15,3,2.0,Yes
+C11429,2024-04-18,South,Basic,Two year,10,16.16,161.57,2,1.0,Yes
+C11430,2024-03-10,West,Basic,Two year,67,29.02,1944.1,0,5.0,No
+C11431,2022-02-11,North,Premium,One year,36,99.87,3595.16,1,4.0,Yes
+C11432,2024-07-22,East,Basic,Month-to-month,71,32.8,2328.61,1,3.0,No
+C11433,2023-09-25,West,Standard,Month-to-month,13,64.53,838.92,1,2.0,No
+C11434,2022-02-14,South,Standard,Month-to-month,61,60.19,3671.6,1,2.0,No
+C11435,2023-09-17,East,Standard,Month-to-month,68,57.79,3929.73,2,1.0,Yes
+C11436,2021-10-12,South,Standard,One year,62,55.33,3430.29,1,5.0,No
+C11437,2023-05-10,South,Standard,Month-to-month,17,49.71,845.0,1,5.0,No
+C11438,2024-03-09,South,Standard,Month-to-month,35,56.63,1982.05,1,3.0,Yes
+C11439,2022-11-20,North,Standard,Month-to-month,68,64.85,4409.86,1,5.0,No
+C11440,2021-09-30,South,Basic,One year,5,32.87,164.35,1,2.0,No
+C11441,2021-09-29,South,Basic,Month-to-month,52,40.89,2126.27,1,4.0,No
+C11442,2022-03-29,West,Premium,One year,37,98.26,3635.78,3,3.0,No
+C11443,2023-01-08,South,Premium,One year,41,88.92,3645.56,0,3.0,No
+C11444,2023-09-14,North,Standard,Month-to-month,38,63.87,2427.09,2,3.0,Yes
+C11445,2021-01-12,West,Basic,One year,49,35.08,1718.68,3,2.0,Yes
+C11446,2023-08-11,North,Basic,Month-to-month,57,22.44,1279.1,0,4.0,No
+C11447,2024-05-20,West,Premium,Month-to-month,50,89.89,4494.43,0,5.0,No
+C11448,2022-10-07,West,Premium,One year,3,100.0,300.01,0,4.0,Yes
+C11449,2022-11-14,East,Basic,Month-to-month,21,33.2,697.3,2,3.0,No
+C11450,2023-06-11,South,Standard,Month-to-month,42,52.71,2213.88,4,4.0,No
+C11451,2022-09-15,North,Basic,One year,36,27.18,978.55,2,2.0,No
+C11452,2021-10-11,North,Basic,Two year,40,24.68,987.14,2,5.0,No
+C11453,2024-05-19,North,Standard,Two year,5,52.35,261.76,1,3.0,No
+C11454,2022-12-12,South,Basic,One year,40,21.58,863.25,0,2.0,No
+C11455,2024-01-17,South,Premium,Two year,4,99.92,399.69,2,3.0,Yes
+C11456,2022-07-31,West,Premium,Month-to-month,8,96.98,775.88,1,3.0,No
+C11457,2022-01-19,South,Basic,Two year,68,25.27,1718.62,1,3.0,No
+C11458,2022-10-26,West,Standard,Month-to-month,58,44.17,2562.05,3,3.0,Yes
+C11459,2024-04-29,East,Basic,Two year,62,39.12,2425.75,1,1.0,No
+C11460,2023-05-21,North,Basic,One year,15,23.7,355.56,2,4.0,No
+C11461,2024-04-01,East,Basic,Month-to-month,55,28.33,1557.91,1,5.0,No
+C11462,2023-09-24,North,Standard,One year,1,52.59,52.59,3,2.0,Yes
+C11463,2021-08-08,North,Premium,Two year,8,101.28,810.2,2,4.0,No
+C11464,2021-06-12,West,Standard,Month-to-month,44,50.46,2220.22,3,4.0,No
+C11465,2022-07-14,South,Basic,One year,45,29.64,1333.74,3,4.0,No
+C11466,2023-02-21,North,Basic,Month-to-month,4,28.02,112.08,1,5.0,No
+C11467,2022-05-18,North,Premium,One year,52,104.36,5426.56,1,2.0,No
+C11468,2022-03-31,East,Standard,Month-to-month,64,52.82,3380.3,3,4.0,No
+C11469,2022-12-27,South,Standard,One year,31,55.38,1716.68,1,2.0,No
+C11470,2022-05-22,North,Basic,Month-to-month,41,27.74,1137.51,2,5.0,No
+C11471,2023-04-28,East,Premium,Month-to-month,28,111.09,3110.42,1,2.0,Yes
+C11472,2022-11-04,North,Standard,Two year,67,50.65,3393.33,1,2.0,No
+C11473,2022-06-11,East,Standard,Month-to-month,53,60.75,3219.91,2,4.0,No
+C11474,2021-05-12,South,Basic,Two year,49,25.33,1241.26,1,4.0,No
+C11475,2023-05-13,South,Standard,Month-to-month,1,60.87,60.87,2,3.0,Yes
+C11476,2023-07-06,South,Basic,Month-to-month,49,32.82,1608.34,2,3.0,No
+C11477,2023-03-20,East,Basic,Two year,34,29.89,1016.11,1,4.0,No
+C11478,2022-04-25,West,Standard,Month-to-month,51,60.58,3089.61,1,5.0,No
+C11479,2022-10-13,East,Premium,One year,19,100.67,1912.82,3,2.0,Yes
+C11480,2024-06-23,North,Basic,Two year,10,25.71,257.08,3,2.0,Yes
+C11481,2021-02-05,South,Basic,Two year,32,27.83,890.65,1,3.0,No
+C11482,2022-02-21,North,Basic,One year,34,19.58,665.67,2,3.0,No
+C11483,2021-12-09,North,Standard,Month-to-month,40,57.03,2281.36,4,3.0,No
+C11484,2024-06-28,North,Standard,Month-to-month,3,54.66,163.99,2,2.0,Yes
+C11485,2022-05-07,North,Basic,Month-to-month,31,27.6,855.75,0,4.0,No
+C11486,2021-08-23,West,Standard,Month-to-month,48,63.28,3037.43,2,2.0,Yes
+C11487,2023-07-19,East,Standard,Month-to-month,64,61.25,3919.94,3,3.0,No
+C11488,2024-01-09,West,Basic,Month-to-month,9,31.75,285.79,2,3.0,Yes
+C11489,2022-04-16,East,Standard,Month-to-month,64,65.38,4184.13,1,3.0,No
+C11490,2022-05-23,South,Basic,One year,24,15.4,369.62,3,4.0,No
+C11491,2021-11-27,South,Basic,Month-to-month,55,31.52,1733.49,1,5.0,No
+C11492,2023-05-23,South,Premium,One year,7,98.91,692.4,2,4.0,No
+C11493,2021-02-23,North,Basic,Month-to-month,58,28.49,1652.34,5,4.0,No
+C11494,2022-05-09,South,Basic,One year,71,21.57,1531.18,2,3.0,No
+C11495,2023-07-11,East,Standard,One year,37,62.2,2301.22,0,5.0,No
+C11496,2022-05-15,North,Basic,Month-to-month,44,35.62,1567.33,2,3.0,Yes
+C11497,2022-04-26,North,Basic,One year,20,34.93,698.62,2,3.0,No
+C11498,2024-01-04,South,Premium,One year,12,98.55,1182.61,1,4.0,Yes
+C11499,2022-11-15,East,Basic,Two year,59,32.7,1929.2,1,2.0,No
+C11500,2021-06-14,East,Basic,One year,66,34.32,2265.18,2,3.0,No
+C11501,2024-02-17,East,Premium,Two year,9,109.48,985.31,1,3.0,Yes
+C11502,2024-07-14,North,Premium,Two year,56,106.06,5939.57,0,4.0,No
+C11503,2023-05-05,North,Premium,One year,43,99.85,4293.55,0,3.0,No
+C11504,2021-11-05,South,Basic,Month-to-month,56,29.58,1656.34,0,3.0,No
+C11505,2021-11-15,North,Standard,Month-to-month,46,59.99,2759.6,4,2.0,No
+C11506,2022-11-03,East,Premium,Month-to-month,68,100.33,6822.78,0,4.0,No
+C11507,2021-12-30,West,Basic,One year,8,26.19,209.52,0,3.0,No
+C11508,2023-10-11,East,Premium,One year,2,103.45,206.9,3,2.0,Yes
+C11509,2023-03-21,North,Basic,Two year,15,25.07,376.03,0,4.0,No
+C11510,2024-07-12,North,Standard,Month-to-month,8,54.44,435.53,1,4.0,Yes
+C11511,2023-12-15,West,Basic,Month-to-month,49,31.06,1522.01,0,3.0,No
+C11512,2021-10-09,West,Basic,One year,40,25.74,1029.75,0,2.0,No
+C11513,2021-08-24,East,Basic,One year,62,27.63,1712.97,2,3.0,No
+C11514,2023-01-20,South,Premium,Month-to-month,66,87.14,5751.07,0,4.0,No
+C11515,2022-06-27,South,Basic,Month-to-month,29,33.58,973.69,1,3.0,No
+C11516,2022-01-23,East,Premium,Month-to-month,60,98.99,5939.36,3,3.0,No
+C11517,2021-09-26,West,Basic,Month-to-month,39,28.29,1103.49,2,1.0,Yes
+C11518,2022-04-29,South,Basic,Month-to-month,62,31.67,1963.79,1,4.0,No
+C11519,2021-06-04,North,Basic,Month-to-month,51,30.23,1541.54,0,3.0,No
+C11520,2021-01-22,North,Premium,Month-to-month,35,95.02,3325.58,1,4.0,No
+C11521,2023-06-21,North,Basic,Month-to-month,42,40.5,1701.07,0,3.0,No
+C11522,2023-11-14,West,Premium,Month-to-month,17,96.44,1639.49,4,2.0,Yes
+C11523,2022-06-09,East,Basic,Month-to-month,34,34.6,1176.33,0,3.0,Yes
+C11524,2022-08-08,West,Premium,Month-to-month,3,109.5,328.5,1,2.0,Yes
+C11525,2022-06-19,North,Standard,One year,46,55.47,2551.47,1,5.0,No
+C11526,2021-10-15,South,Basic,One year,7,29.56,206.89,2,2.0,Yes
+C11527,2024-01-01,East,Standard,One year,52,54.33,2825.34,2,3.0,No
+C11528,2023-03-20,East,Basic,Month-to-month,66,35.03,2312.01,2,2.0,Yes
+C11529,2021-01-19,North,Basic,Month-to-month,58,27.1,1571.87,4,2.0,No
+C11530,2021-12-27,South,Basic,Month-to-month,29,22.72,658.85,0,5.0,No
+C11531,2021-10-25,East,Standard,Month-to-month,41,66.56,2728.77,2,1.0,Yes
+C11532,2022-09-21,East,Standard,Two year,47,64.27,3020.76,2,3.0,No
+C11533,2021-03-12,South,Basic,Two year,48,23.93,1148.59,3,3.0,No
+C11534,2021-08-22,North,Basic,One year,32,35.79,1145.3,2,3.0,Yes
+C11535,2021-01-26,West,Premium,One year,15,100.13,1502.01,0,4.0,No
+C11536,2021-09-02,South,Basic,One year,13,44.56,579.29,3,2.0,No
+C11537,2022-11-21,East,Basic,Two year,12,38.84,466.02,0,2.0,No
+C11538,2021-02-23,South,Basic,Month-to-month,2,25.84,51.67,2,2.0,No
+C11539,2022-02-25,North,Basic,Two year,59,27.47,1620.79,0,3.0,No
+C11540,2023-08-29,North,Basic,One year,31,23.99,743.72,1,4.0,No
+C11541,2023-06-03,North,Standard,Month-to-month,17,59.78,1016.18,0,4.0,Yes
+C11542,2021-07-12,North,Basic,Month-to-month,61,29.28,1786.21,1,5.0,No
+C11543,2021-09-07,North,Basic,Month-to-month,32,33.23,1063.2,1,3.0,No
+C11544,2023-11-25,South,Standard,Month-to-month,56,59.51,3332.29,4,3.0,Yes
+C11545,2021-06-18,South,Basic,Two year,64,20.59,1317.54,2,3.0,No
+C11546,2022-08-31,South,Basic,One year,24,24.36,584.71,2,2.0,No
+C11547,2023-08-13,West,Standard,Month-to-month,11,67.11,738.16,4,3.0,Yes
+C11548,2022-12-15,North,Basic,Month-to-month,10,35.62,356.21,0,3.0,No
+C11549,2021-03-08,North,Standard,Month-to-month,49,58.08,2845.98,1,3.0,No
+C11550,2021-01-29,West,Basic,Month-to-month,44,28.23,1242.02,1,5.0,No
+C11551,2022-12-18,South,Basic,Month-to-month,18,28.04,504.73,1,2.0,No
+C11552,2023-12-18,South,Basic,One year,47,29.13,1369.31,3,3.0,Yes
+C11553,2021-03-09,North,Basic,Month-to-month,46,19.39,892.12,2,3.0,No
+C11554,2024-06-25,South,Premium,One year,64,104.13,6664.26,1,3.0,No
+C11555,2024-04-29,North,Basic,Month-to-month,59,25.24,1488.92,3,3.0,No
+C11556,2022-12-07,West,Basic,Two year,23,29.84,686.43,2,3.0,No
+C11557,2024-03-05,West,Standard,One year,60,44.53,2671.73,3,,No
+C11558,2023-12-15,South,Premium,Month-to-month,45,100.34,4515.46,1,2.0,No
+C11559,2021-03-15,North,Basic,One year,56,36.67,2053.3,1,,No
+C11560,2024-07-07,West,Premium,Month-to-month,67,86.2,5775.45,0,5.0,No
+C11561,2024-05-10,North,Premium,Month-to-month,38,107.7,4092.7,4,3.0,No
+C11562,2021-09-16,East,Basic,Month-to-month,9,31.71,285.37,2,2.0,No
+C11563,2022-12-23,West,Basic,Month-to-month,40,24.8,992.12,0,3.0,No
+C11564,2023-07-15,East,Standard,Month-to-month,65,49.92,3244.79,2,3.0,No
+C11565,2023-08-20,West,Basic,Month-to-month,13,35.66,463.6,2,5.0,No
+C11566,2022-12-29,South,Basic,Month-to-month,18,30.5,548.93,1,4.0,No
+C11567,2024-01-02,West,Basic,Two year,9,32.4,291.59,1,2.0,No
+C11568,2022-06-18,South,Standard,Month-to-month,59,57.45,3389.29,2,3.0,No
+C11569,2022-08-12,North,Premium,Month-to-month,54,94.43,5099.48,0,3.0,No
+C11570,2023-03-04,South,Premium,Month-to-month,29,103.99,3015.65,2,4.0,Yes
+C11571,2022-08-19,South,Standard,Month-to-month,4,53.53,214.12,2,3.0,Yes
+C11572,2022-05-02,East,Basic,Month-to-month,68,34.16,2323.18,3,4.0,No
+C11573,2022-03-11,West,Premium,Month-to-month,68,89.43,6080.97,1,3.0,No
+C11574,2024-04-26,North,Standard,One year,22,53.7,1181.36,0,5.0,No
+C11575,2023-03-09,North,Premium,Month-to-month,14,90.68,1269.51,0,4.0,No
+C11576,2023-05-19,South,Standard,Month-to-month,64,66.51,4256.47,0,4.0,No
+C11577,2021-02-10,South,Standard,One year,52,48.96,2546.17,1,2.0,No
+C11578,2024-02-29,West,Standard,One year,28,52.47,1469.15,4,2.0,No
+C11579,2023-06-09,West,Basic,Month-to-month,33,32.79,1081.93,0,4.0,No
+C11580,2021-08-18,West,Basic,Month-to-month,48,30.31,1455.04,2,3.0,No
+C11581,2023-08-11,East,Basic,One year,45,41.57,1870.62,1,5.0,No
+C11582,2023-10-24,East,Premium,Month-to-month,11,109.56,1205.13,2,3.0,Yes
+C11583,2023-06-18,North,Premium,Two year,55,102.54,5639.7,3,2.0,Yes
+C11584,2021-07-22,South,Standard,Month-to-month,18,62.96,1133.22,2,4.0,No
+C11585,2023-03-17,North,Basic,Month-to-month,22,18.53,407.72,1,3.0,No
+C11586,2022-12-05,West,Basic,Month-to-month,61,23.94,1460.54,2,3.0,No
+C11587,2022-02-23,North,Basic,Month-to-month,60,27.12,1626.98,0,4.0,No
+C11588,2021-11-16,North,Basic,Two year,52,27.98,1455.0,0,3.0,No
+C11589,2023-06-06,South,Basic,Month-to-month,55,21.11,1161.04,2,4.0,No
+C11590,2022-07-02,South,Basic,One year,15,23.66,354.86,2,3.0,No
+C11591,2022-05-17,East,Standard,Two year,42,54.14,2273.87,0,5.0,No
+C11592,2022-11-01,North,Standard,Two year,7,65.09,455.66,2,3.0,No
+C11593,2023-04-17,North,Basic,Month-to-month,42,31.44,1320.54,0,2.0,No
+C11594,2022-09-07,West,Basic,Month-to-month,55,27.09,1490.19,3,2.0,No
+C11595,2021-11-24,West,Basic,Month-to-month,28,27.42,767.68,1,3.0,No
+C11596,2024-04-05,East,Standard,Month-to-month,45,60.67,2730.16,2,3.0,No
+C11597,2021-12-11,East,Standard,Two year,70,55.0,3849.67,1,3.0,No
+C11598,2024-06-15,North,Basic,One year,21,27.49,577.22,1,4.0,No
+C11599,2023-04-27,West,Premium,Month-to-month,28,89.12,2495.33,1,2.0,No
+C11600,2021-05-23,East,Basic,Month-to-month,33,32.84,1083.78,2,3.0,Yes
+C11601,2021-08-12,South,Basic,One year,18,34.51,621.25,1,2.0,Yes
+C11602,2021-01-02,North,Standard,One year,37,61.08,2259.85,1,3.0,No
+C11603,2023-12-21,North,Premium,Month-to-month,41,101.74,4171.28,0,5.0,No
+C11604,2022-09-09,South,Premium,One year,31,101.09,3133.92,0,5.0,No
+C11605,2023-12-03,South,Basic,Month-to-month,67,40.71,2727.79,1,3.0,Yes
+C11606,2023-01-27,North,Basic,Month-to-month,64,30.17,1930.63,2,5.0,No
+C11607,2022-12-19,South,Standard,Month-to-month,67,51.4,3444.13,0,5.0,No
+C11608,2022-05-06,South,Premium,Two year,41,92.98,3812.13,1,4.0,No
+C11609,2021-12-04,North,Standard,Month-to-month,42,63.08,2649.43,1,5.0,No
+C11610,2022-11-13,South,Standard,One year,7,65.12,455.83,1,3.0,Yes
+C11611,2022-03-23,South,Basic,Month-to-month,29,33.42,969.19,3,3.0,No
+C11612,2024-05-05,South,Premium,Month-to-month,25,103.82,2595.44,2,2.0,Yes
+C11613,2021-07-13,East,Basic,One year,54,30.07,1623.56,0,4.0,No
+C11614,2022-02-19,South,Standard,One year,58,50.45,2925.83,3,2.0,No
+C11615,2023-08-28,North,Standard,Two year,41,54.92,2251.74,1,3.0,No
+C11616,2021-01-02,East,Premium,Month-to-month,2,88.6,177.19,2,4.0,No
+C11617,2024-05-28,South,Premium,Month-to-month,60,96.77,5805.97,2,3.0,No
+C11618,2022-03-14,South,Basic,Month-to-month,37,21.16,782.81,0,4.0,No
+C11619,2021-06-02,East,Basic,Month-to-month,60,29.54,1772.52,3,4.0,Yes
+C11620,2021-01-03,East,Premium,Two year,24,98.01,2352.2,2,2.0,Yes
+C11621,2021-04-04,West,Standard,Month-to-month,51,47.79,2437.05,2,4.0,No
+C11622,2024-07-17,West,Basic,Month-to-month,55,33.19,1825.7,2,2.0,No
+C11623,2022-07-18,East,Basic,Month-to-month,71,33.36,2368.23,1,3.0,No
+C11624,2023-01-03,East,Premium,One year,67,90.98,6095.93,0,4.0,Yes
+C11625,2024-06-17,North,Premium,Month-to-month,47,99.81,4691.02,1,4.0,Yes
+C11626,2022-04-25,East,Standard,Month-to-month,6,63.1,378.61,2,2.0,Yes
+C11627,2021-09-27,North,Basic,One year,71,27.3,1938.46,0,3.0,No
+C11628,2021-09-15,North,Standard,Month-to-month,20,63.9,1277.96,1,3.0,No
+C11629,2021-09-24,North,Premium,Two year,47,100.06,4702.64,1,3.0,No
+C11630,2023-05-21,South,Standard,Month-to-month,30,65.15,1954.36,4,3.0,Yes
+C11631,2022-06-05,North,Standard,Month-to-month,16,60.03,960.55,2,2.0,No
+C11632,2022-09-18,East,Premium,Month-to-month,66,98.01,6468.81,0,3.0,No
+C11633,2022-03-12,East,Standard,Two year,46,61.9,2847.6,3,3.0,No
+C11634,2023-12-06,East,Standard,Month-to-month,25,63.47,1586.79,1,3.0,No
+C11635,2021-12-12,North,Basic,Month-to-month,56,30.39,1702.02,2,4.0,No
+C11636,2022-02-08,East,Standard,Month-to-month,71,56.37,4001.93,3,2.0,Yes
+C11637,2023-01-18,West,Premium,Month-to-month,31,94.4,2926.35,1,3.0,Yes
+C11638,2023-12-16,North,Premium,Month-to-month,25,96.8,2419.88,1,5.0,No
+C11639,2021-05-21,North,Basic,Two year,13,25.64,333.32,2,4.0,Yes
+C11640,2021-08-13,North,Basic,Two year,25,30.12,753.09,2,3.0,No
+C11641,2021-04-27,South,Standard,Month-to-month,26,59.92,1557.85,2,4.0,No
+C11642,2021-08-06,North,Premium,Two year,67,98.44,6595.8,1,4.0,No
+C11643,2022-10-02,South,Basic,Month-to-month,57,28.92,1648.44,0,3.0,No
+C11644,2021-11-09,South,Standard,One year,31,59.92,1857.62,3,3.0,No
+C11645,2024-05-17,East,Basic,Month-to-month,15,37.97,569.49,1,4.0,Yes
+C11646,2021-02-12,South,Premium,Month-to-month,50,105.88,5293.76,0,5.0,No
+C11647,2021-09-13,East,Basic,Month-to-month,1,25.6,25.6,2,1.0,Yes
+C11648,2024-04-25,North,Basic,Month-to-month,45,31.36,1411.15,1,4.0,No
+C11649,2021-10-25,East,Standard,Two year,64,57.02,3649.52,1,4.0,No
+C11650,2023-06-25,East,Basic,Month-to-month,32,28.36,907.46,1,3.0,No
+C11651,2021-10-21,East,Basic,Month-to-month,70,27.51,1925.68,1,3.0,No
+C11652,2024-06-30,North,Basic,Month-to-month,52,25.31,1315.99,2,3.0,No
+C11653,2021-04-20,West,Basic,One year,63,21.05,1326.3,1,2.0,No
+C11654,2022-10-12,East,Basic,Month-to-month,27,14.69,396.58,1,3.0,Yes
+C11655,2021-05-08,North,Basic,Month-to-month,58,30.07,1744.04,2,4.0,No
+C11656,2021-08-23,South,Standard,Month-to-month,30,65.74,1972.31,2,2.0,Yes
+C11657,2022-02-19,South,Basic,Two year,53,23.67,1254.6,0,3.0,No
+C11658,2023-10-20,South,Standard,Month-to-month,28,61.83,1731.26,1,1.0,Yes
+C11659,2022-01-07,North,Premium,Month-to-month,40,96.67,3866.85,3,2.0,No
+C11660,2024-01-14,North,Standard,One year,3,60.52,181.55,2,3.0,Yes
+C11661,2023-02-03,South,Basic,Month-to-month,47,24.24,1139.14,1,3.0,No
+C11662,2024-05-28,East,Premium,One year,66,97.56,6438.96,1,3.0,No
+C11663,2021-08-01,South,Basic,Two year,54,28.26,1525.92,2,2.0,No
+C11664,2022-05-26,North,Basic,One year,21,15.14,317.94,2,4.0,No
+C11665,2024-03-28,South,Standard,Month-to-month,24,60.14,1443.38,1,3.0,No
+C11666,2023-11-28,North,Standard,Two year,70,58.1,4066.72,1,4.0,No
+C11667,2023-01-11,North,Basic,Month-to-month,15,14.53,218.0,0,4.0,No
+C11668,2021-01-16,West,Basic,Month-to-month,49,32.65,1599.67,1,3.0,No
+C11669,2023-11-11,North,Standard,Two year,50,58.69,2934.53,0,5.0,No
+C11670,2024-01-21,South,Standard,Two year,47,60.07,2823.1,1,3.0,No
+C11671,2021-06-15,South,Basic,One year,44,30.97,1362.75,0,5.0,No
+C11672,2023-03-17,North,Basic,Month-to-month,71,26.47,1879.21,1,3.0,No
+C11673,2023-11-28,West,Basic,Month-to-month,72,22.65,1630.64,1,,No
+C11674,2023-03-29,West,Basic,Month-to-month,28,26.3,736.3,1,4.0,No
+C11675,2022-06-14,North,Standard,Month-to-month,30,56.4,1691.94,0,4.0,No
+C11676,2023-02-15,South,Standard,One year,17,71.73,1219.49,2,3.0,Yes
+C11677,2022-03-07,South,Basic,Month-to-month,30,39.55,1186.63,3,3.0,Yes
+C11678,2023-07-13,North,Standard,Two year,67,56.04,3754.67,2,3.0,No
+C11679,2024-02-17,East,Premium,One year,9,96.47,868.2,2,3.0,No
+C11680,2021-11-05,East,Standard,One year,9,60.73,546.59,1,3.0,No
+C11681,2022-07-27,East,Basic,Two year,2,32.14,64.27,2,2.0,Yes
+C11682,2023-01-07,East,Premium,Month-to-month,23,94.84,2181.4,3,,Yes
+C11683,2022-01-17,North,Basic,One year,11,23.05,253.54,2,3.0,No
+C11684,2022-09-16,North,Premium,Month-to-month,49,110.08,5393.71,2,3.0,No
+C11685,2022-06-05,South,Basic,Month-to-month,43,34.98,1504.28,1,4.0,Yes
+C11686,2022-05-10,East,Basic,One year,65,19.83,1289.05,0,4.0,No
+C11687,2023-02-07,South,Premium,Month-to-month,70,88.6,6201.87,0,,No
+C11688,2024-04-22,South,Standard,Two year,21,54.05,1135.03,2,5.0,No
+C11689,2021-11-11,West,Premium,Two year,9,100.12,901.11,0,4.0,No
+C11690,2022-09-14,North,Premium,Two year,68,102.02,6937.68,2,2.0,No
+C11691,2022-10-16,North,Basic,Month-to-month,12,26.86,322.35,2,4.0,Yes
+C11692,2023-10-04,North,Standard,Month-to-month,6,49.45,296.7,2,3.0,Yes
+C11693,2022-03-03,West,Standard,Month-to-month,50,60.11,3005.67,4,2.0,No
+C11694,2024-06-29,North,Basic,Month-to-month,55,32.34,1778.58,2,4.0,No
+C11695,2021-06-15,North,Standard,Month-to-month,22,58.83,1294.21,1,4.0,No
+C11696,2023-08-22,South,Premium,One year,38,95.95,3646.13,2,4.0,No
+C11697,2021-02-07,East,Basic,Two year,4,32.18,128.71,3,2.0,Yes
+C11698,2022-03-19,North,Basic,Month-to-month,23,28.5,655.51,3,3.0,Yes
+C11699,2023-12-07,West,Basic,Two year,64,22.3,1427.43,0,5.0,No
+C11700,2021-01-24,North,Basic,Month-to-month,57,29.38,1674.43,2,2.0,Yes
+C11701,2024-03-13,East,Basic,Two year,11,21.29,234.15,0,4.0,No
+C11702,2023-12-28,North,Basic,Two year,67,34.44,2307.36,1,4.0,No
+C11703,2022-01-05,West,Premium,One year,32,101.56,3249.78,0,2.0,No
+C11704,2023-06-26,North,Standard,Two year,23,53.02,1219.45,1,5.0,No
+C11705,2023-09-20,East,Standard,One year,55,60.06,3303.21,1,3.0,No
+C11706,2021-06-25,West,Basic,One year,24,36.11,866.76,2,3.0,No
+C11707,2022-06-14,North,Basic,Month-to-month,57,16.32,930.14,2,5.0,No
+C11708,2022-01-23,North,Premium,Month-to-month,1,98.01,98.01,3,1.0,Yes
+C11709,2022-04-01,East,Basic,Month-to-month,69,38.43,2651.49,2,4.0,No
+C11710,2021-04-17,South,Premium,Two year,56,89.76,5026.76,2,3.0,Yes
+C11711,2022-01-08,South,Basic,Month-to-month,43,27.84,1197.26,0,4.0,No
+C11712,2024-02-22,East,Standard,One year,71,50.5,3585.53,0,3.0,No
+C11713,2022-03-05,South,Standard,Month-to-month,11,58.42,642.67,0,5.0,No
+C11714,2022-05-30,South,Basic,One year,6,14.79,88.74,1,2.0,No
+C11715,2022-04-06,South,Basic,Two year,6,19.33,116.01,1,4.0,No
+C11716,2024-06-24,South,Basic,One year,38,25.68,975.7,2,4.0,No
+C11717,2021-06-03,South,Basic,Month-to-month,47,29.63,1392.45,1,3.0,Yes
+C11718,2021-11-28,North,Basic,One year,28,31.03,868.9,1,3.0,No
+C11719,2023-12-06,North,Basic,Month-to-month,39,31.31,1220.95,2,3.0,Yes
+C11720,2022-07-19,North,Basic,Two year,62,35.54,2203.55,3,4.0,No
+C11721,2022-07-06,North,Standard,Month-to-month,18,62.91,1132.29,1,4.0,No
+C11722,2022-12-06,East,Basic,Month-to-month,12,33.14,397.69,1,3.0,No
+C11723,2021-09-08,North,Basic,Two year,12,23.08,276.99,1,2.0,No
+C11724,2021-07-13,North,Standard,Two year,60,57.9,3474.14,4,3.0,No
+C11725,2022-06-20,South,Standard,Two year,26,77.48,2014.48,3,3.0,Yes
+C11726,2024-04-26,South,Basic,Month-to-month,67,42.11,2821.47,1,3.0,Yes
+C11727,2022-09-12,North,Premium,One year,21,103.68,2177.29,3,4.0,No
+C11728,2021-01-10,South,Basic,Two year,44,33.16,1459.0,2,1.0,No
+C11729,2023-09-02,South,Premium,One year,26,104.62,2720.13,3,5.0,No
+C11730,2023-02-18,East,Basic,Month-to-month,30,26.45,793.52,2,3.0,Yes
+C11731,2021-07-30,West,Basic,Month-to-month,26,40.32,1048.43,3,2.0,Yes
+C11732,2021-10-13,West,Basic,Month-to-month,17,26.61,452.44,1,2.0,No
+C11733,2022-10-12,South,Premium,Month-to-month,55,98.34,5408.62,2,4.0,No
+C11734,2023-09-20,South,Basic,Month-to-month,30,41.61,1248.37,4,3.0,Yes
+C11735,2023-09-22,South,Premium,Month-to-month,34,86.59,2943.99,0,3.0,Yes
+C11736,2022-09-21,North,Standard,One year,39,60.95,2377.03,4,3.0,No
+C11737,2023-11-25,West,Basic,Two year,62,18.69,1158.58,0,4.0,No
+C11738,2024-07-04,North,Basic,Month-to-month,32,24.98,799.27,3,2.0,Yes
+C11739,2021-07-16,North,Basic,Month-to-month,37,28.28,1046.39,0,5.0,No
+C11740,2024-01-30,East,Standard,Two year,39,56.75,2213.13,4,3.0,No
+C11741,2022-04-20,East,Standard,Two year,21,59.84,1256.71,0,3.0,No
+C11742,2022-04-26,North,Basic,Two year,2,24.3,48.6,0,2.0,No
+C11743,2023-07-03,West,Premium,Month-to-month,67,98.21,6580.14,3,4.0,No
+C11744,2021-03-18,South,Standard,One year,7,51.82,362.77,0,3.0,No
+C11745,2022-03-17,East,Basic,One year,47,26.54,1247.16,1,2.0,No
+C11746,2023-02-18,North,Standard,Month-to-month,60,50.64,3038.22,0,5.0,No
+C11747,2023-05-09,West,Basic,Month-to-month,61,32.69,1994.15,0,4.0,No
+C11748,2021-11-30,North,Standard,Two year,27,51.18,1381.85,0,2.0,No
+C11749,2021-12-08,South,Basic,Month-to-month,17,32.91,559.54,1,2.0,Yes
+C11750,2023-07-23,West,Standard,Month-to-month,3,56.38,169.13,1,3.0,Yes
+C11751,2022-02-25,West,Basic,Month-to-month,71,27.03,1919.02,2,2.0,Yes
+C11752,2022-06-05,West,Basic,One year,67,35.79,2398.19,1,3.0,Yes
+C11753,2021-04-08,,Premium,Month-to-month,46,99.46,4575.18,1,5.0,No
+C11754,2021-06-03,North,Standard,One year,15,47.62,714.29,1,5.0,No
+C11755,2023-04-16,North,Basic,Month-to-month,27,31.77,857.92,0,4.0,No
+C11756,2023-05-14,South,Standard,Month-to-month,69,41.66,2874.61,4,3.0,No
+C11757,2022-01-17,North,Premium,Month-to-month,19,100.4,1907.6,2,4.0,Yes
+C11758,2024-03-17,West,Basic,Month-to-month,65,26.45,1719.17,3,3.0,No
+C11759,2021-04-23,North,Premium,Two year,8,90.54,724.29,1,2.0,No
+C11760,2023-03-15,South,Basic,Month-to-month,32,29.29,937.2,2,4.0,No
+C11761,2021-12-08,North,Standard,One year,3,57.0,170.99,2,3.0,No
+C11762,2021-10-02,North,Basic,Two year,27,40.7,1099.01,0,4.0,No
+C11763,2021-08-23,South,Basic,Month-to-month,15,26.22,393.34,0,4.0,No
+C11764,2022-09-06,North,Standard,Month-to-month,71,70.33,4993.71,4,2.0,No
+C11765,2022-05-02,West,Standard,Month-to-month,23,67.02,1541.49,0,5.0,Yes
+C11766,2024-03-18,East,Basic,Month-to-month,21,25.2,529.14,3,3.0,No
+C11767,2024-05-25,South,Standard,Two year,39,53.98,2105.15,1,4.0,No
+C11768,2022-01-06,West,Premium,Month-to-month,25,106.66,2666.42,2,3.0,Yes
+C11769,2024-04-09,East,Basic,One year,29,28.01,812.36,0,4.0,No
+C11770,2022-09-08,South,Basic,Month-to-month,28,29.77,833.54,2,4.0,Yes
+C11771,2023-12-27,West,Standard,Month-to-month,4,57.31,229.23,2,3.0,Yes
+C11772,2021-02-28,West,Basic,Month-to-month,27,21.63,584.08,2,4.0,Yes
+C11773,2023-11-07,East,Basic,Two year,11,26.61,292.67,2,3.0,No
+C11774,2023-08-09,South,Standard,One year,4,53.12,212.47,3,2.0,Yes
+C11775,2024-03-22,West,Standard,One year,2,49.72,99.44,3,3.0,No
+C11776,2021-09-05,West,Premium,Month-to-month,42,97.08,4077.19,0,4.0,No
+C11777,2021-08-08,South,Premium,Month-to-month,3,109.43,328.3,0,4.0,No
+C11778,2023-12-19,North,Premium,Two year,24,108.44,2602.54,4,4.0,Yes
+C11779,2022-10-10,West,Basic,One year,22,28.45,625.95,2,3.0,Yes
+C11780,2023-02-20,East,Premium,One year,30,99.63,2988.84,1,3.0,No
+C11781,2023-10-19,North,Standard,Month-to-month,46,61.87,2846.17,3,3.0,Yes
+C11782,2024-07-01,East,Basic,Month-to-month,34,36.92,1255.21,2,4.0,No
+C11783,2024-05-06,South,Premium,Two year,12,100.72,1208.61,2,3.0,No
+C11784,2023-01-10,West,Basic,Month-to-month,71,25.98,1844.37,3,2.0,No
+C11785,2023-03-06,South,Standard,Month-to-month,64,56.49,3615.32,1,2.0,Yes
+C11786,2021-12-05,North,Standard,One year,33,65.57,2163.97,1,4.0,No
+C11787,2021-06-25,North,Premium,Month-to-month,72,114.34,8232.44,5,3.0,No
+C11788,2021-09-17,South,Standard,One year,20,55.09,1101.8,3,2.0,No
+C11789,2022-03-28,West,Premium,One year,45,86.59,3896.66,2,4.0,No
+C11790,2022-09-11,North,Basic,Month-to-month,71,33.65,2389.49,0,4.0,No
+C11791,2021-09-02,South,Basic,Month-to-month,4,28.37,113.46,0,4.0,Yes
+C11792,2022-10-19,West,Basic,Month-to-month,12,29.65,355.81,0,5.0,No
+C11793,2023-09-23,North,Standard,Month-to-month,14,66.2,926.83,2,3.0,Yes
+C11794,2022-07-21,North,Basic,Month-to-month,62,29.23,1812.08,0,3.0,No
+C11795,2023-11-12,West,Basic,Month-to-month,37,20.91,773.57,0,2.0,No
+C11796,2023-10-28,North,Basic,Month-to-month,32,17.11,547.41,3,3.0,Yes
+C11797,2022-05-30,West,Standard,Month-to-month,68,58.54,3980.75,1,4.0,No
+C11798,2021-08-17,West,Basic,Month-to-month,44,21.91,964.05,0,4.0,No
+C11799,2021-01-01,North,Standard,One year,71,60.56,4299.46,1,4.0,No
+C11800,2022-07-06,East,Standard,Month-to-month,72,51.21,3687.43,1,3.0,No
+C11801,2024-04-15,East,Premium,Month-to-month,54,96.72,5222.87,3,4.0,No
+C11802,2021-03-31,East,Standard,One year,3,50.04,150.12,1,2.0,Yes
+C11803,2024-02-18,,Standard,One year,65,56.66,3682.77,2,3.0,No
+C11804,2022-11-10,South,Basic,One year,18,26.16,470.86,1,4.0,No
+C11805,2024-04-23,North,Basic,One year,7,32.38,226.68,0,4.0,No
+C11806,2023-08-14,North,Basic,Month-to-month,14,36.86,515.98,1,5.0,No
+C11807,2023-08-29,North,Basic,Two year,37,27.73,1026.0,1,4.0,No
+C11808,2022-01-29,West,Basic,One year,44,23.67,1041.64,1,,No
+C11809,2024-07-10,West,Basic,Month-to-month,35,40.52,1418.36,2,4.0,No
+C11810,2022-01-19,,Standard,One year,40,61.0,2440.03,2,3.0,No
+C11811,2021-12-21,East,Basic,One year,16,32.49,519.8,1,5.0,No
+C11812,2021-03-29,South,Premium,One year,8,102.47,819.78,1,4.0,No
+C11813,2021-06-14,North,Standard,Month-to-month,41,67.53,2768.86,3,3.0,No
+C11814,2022-11-12,South,Basic,One year,55,34.87,1917.98,2,3.0,No
+C11815,2023-12-20,West,Basic,One year,41,32.89,1348.48,1,2.0,No
+C11816,2021-11-02,South,Basic,One year,45,33.42,1504.1,1,3.0,No
+C11817,2023-11-25,East,Basic,Month-to-month,70,23.7,1659.03,0,3.0,No
+C11818,2023-06-06,West,Standard,Month-to-month,28,55.2,1545.53,1,4.0,No
+C11819,2021-12-13,North,Basic,Two year,5,28.2,141.01,0,3.0,No
+C11820,2021-06-16,West,Basic,Month-to-month,20,29.4,587.97,0,4.0,No
+C11821,2023-02-19,North,Standard,One year,22,58.95,1296.96,2,3.0,No
+C11822,2021-07-17,East,Basic,Month-to-month,48,30.69,1473.15,3,1.0,Yes
+C11823,2021-05-01,West,Standard,One year,13,59.0,767.02,2,3.0,Yes
+C11824,2022-08-15,West,Standard,One year,47,56.28,2645.36,1,3.0,No
+C11825,2021-07-11,West,Standard,One year,17,49.13,835.16,0,2.0,No
+C11826,2024-05-23,East,Basic,Two year,35,33.85,1184.67,2,,No
+C11827,2024-06-16,West,Basic,Month-to-month,23,32.36,744.32,2,4.0,Yes
+C11828,2024-02-09,North,Standard,Month-to-month,56,53.59,3000.79,1,2.0,Yes
+C11829,2024-02-08,South,Basic,Month-to-month,27,31.82,859.24,1,2.0,No
+C11830,2023-04-05,North,Premium,Month-to-month,26,101.21,2631.41,1,3.0,Yes
+C11831,2021-08-14,North,Basic,Month-to-month,69,29.28,2020.38,3,5.0,Yes
+C11832,2024-05-15,South,Basic,Two year,6,17.84,107.02,0,3.0,No
+C11833,2023-04-29,East,Basic,Month-to-month,24,21.63,519.04,0,4.0,No
+C11834,2021-04-15,East,Standard,One year,24,55.25,1325.98,1,3.0,Yes
+C11835,2023-07-14,North,Premium,One year,35,108.51,3797.89,0,4.0,No
+C11836,2022-11-09,West,Standard,Month-to-month,16,53.71,859.29,0,5.0,No
+C11837,2022-11-21,North,Basic,Month-to-month,12,26.77,321.24,3,3.0,Yes
+C11838,2021-09-26,North,Standard,Month-to-month,2,52.2,104.39,2,4.0,No
+C11839,2022-10-14,West,Premium,Month-to-month,16,95.9,1534.37,3,2.0,Yes
+C11840,2022-11-03,West,Basic,Month-to-month,50,30.9,1544.83,3,3.0,No
+C11841,2023-06-05,East,Standard,One year,16,46.43,742.84,0,2.0,No
+C11842,2024-07-16,South,Standard,One year,19,41.86,795.28,1,4.0,No
+C11843,2021-02-04,South,Basic,Month-to-month,41,32.81,1345.24,4,2.0,No
+C11844,2022-11-11,West,Basic,Month-to-month,36,29.05,1045.96,3,3.0,Yes
+C11845,2024-06-07,South,Standard,Two year,22,55.22,1214.88,1,2.0,No
+C11846,2023-04-26,West,Basic,Month-to-month,21,34.65,727.62,3,3.0,Yes
+C11847,2023-03-04,East,Basic,Month-to-month,21,34.66,727.85,0,4.0,Yes
+C11848,2024-07-22,South,Standard,One year,2,46.29,92.58,2,3.0,Yes
+C11849,2022-09-13,West,Premium,One year,38,97.84,3717.9,1,3.0,No
+C11850,2023-02-28,South,Basic,Two year,36,35.48,1277.39,1,2.0,No
+C11851,2021-12-31,East,Basic,Month-to-month,2,24.84,49.67,3,3.0,No
+C11852,2022-10-04,East,Standard,One year,27,56.97,1538.06,2,3.0,No
+C11853,2021-12-22,South,Premium,Month-to-month,63,104.56,6587.15,2,3.0,No
+C11854,2021-08-28,South,Basic,Month-to-month,39,27.24,1062.28,3,3.0,Yes
+C11855,2023-03-14,East,Standard,Month-to-month,4,51.67,206.69,2,4.0,No
+C11856,2023-01-02,South,Basic,Month-to-month,43,24.73,1063.4,3,3.0,No
+C11857,2021-09-08,North,Standard,Month-to-month,30,50.9,1526.97,0,4.0,No
+C11858,2022-01-20,West,Basic,Month-to-month,63,32.16,2026.3,2,4.0,No
+C11859,2023-07-01,West,Standard,One year,72,48.51,3492.73,1,4.0,No
+C11860,2024-02-11,North,Basic,One year,12,34.85,418.17,3,3.0,No
+C11861,2021-04-22,West,Standard,Month-to-month,13,48.98,636.76,2,3.0,Yes
+C11862,2022-04-01,South,Basic,Month-to-month,57,29.11,1659.45,0,5.0,No
+C11863,2022-05-18,North,Basic,One year,4,20.05,80.21,1,,Yes
+C11864,2023-02-02,West,Basic,Month-to-month,46,26.95,1239.62,0,3.0,No
+C11865,2022-01-03,South,Basic,Month-to-month,35,34.97,1223.97,1,4.0,Yes
+C11866,2021-01-03,East,Basic,Two year,5,35.57,177.85,0,5.0,No
+C11867,2021-01-03,West,Basic,Month-to-month,46,36.66,1686.56,0,5.0,Yes
+C11868,2023-03-19,South,Standard,Month-to-month,56,58.31,3265.3,2,3.0,No
+C11869,2023-06-24,North,Basic,One year,28,29.49,825.59,5,3.0,No
+C11870,2021-12-21,West,Premium,Month-to-month,12,100.24,1202.82,2,4.0,No
+C11871,2024-03-01,East,Standard,Month-to-month,16,62.53,1000.55,2,3.0,Yes
+C11872,2021-09-05,West,Standard,One year,7,56.45,395.14,5,3.0,Yes
+C11873,2022-05-20,North,Standard,One year,50,65.44,3271.95,0,4.0,No
+C11874,2024-01-12,East,Premium,Two year,38,100.79,3830.18,2,3.0,Yes
+C11875,2021-11-09,West,Standard,Month-to-month,43,65.7,2825.19,1,5.0,No
+C11876,2022-08-11,South,Basic,Month-to-month,41,31.71,1299.97,3,3.0,No
+C11877,2023-05-04,South,Standard,Month-to-month,25,62.91,1572.69,1,,No
+C11878,2024-05-09,South,Basic,Month-to-month,60,24.46,1467.79,1,5.0,No
+C11879,2021-05-28,North,Standard,Month-to-month,45,56.35,2535.58,0,5.0,Yes
+C11880,2024-02-23,North,Basic,Month-to-month,20,21.09,421.89,2,3.0,No
+C11881,2024-01-12,South,Standard,Month-to-month,61,57.07,3481.15,2,3.0,No
+C11882,2022-03-02,North,Basic,Month-to-month,16,27.79,444.57,2,2.0,Yes
+C11883,2022-10-20,East,Premium,Month-to-month,38,103.86,3946.51,1,3.0,Yes
+C11884,2024-04-14,South,Basic,One year,10,21.29,212.9,0,5.0,No
+C11885,2023-06-05,East,Standard,One year,28,78.24,2190.84,2,2.0,Yes
+C11886,2021-11-20,North,Standard,Month-to-month,52,58.11,3021.72,0,2.0,No
+C11887,2022-02-03,South,Basic,One year,45,36.39,1637.51,2,4.0,No
+C11888,2024-07-01,East,Standard,Month-to-month,64,65.08,4165.0,1,4.0,No
+C11889,2022-11-16,South,Basic,Month-to-month,37,13.72,507.72,0,2.0,No
+C11890,2021-04-26,East,Basic,Month-to-month,11,27.27,299.94,1,3.0,Yes
+C11891,2023-01-07,South,Basic,One year,8,37.68,301.45,2,3.0,Yes
+C11892,2024-03-12,East,Basic,Two year,70,14.29,1000.62,0,,No
+C11893,2023-03-19,West,Standard,Two year,66,63.45,4187.92,3,4.0,No
+C11894,2023-04-30,North,Basic,Month-to-month,63,23.35,1470.82,1,2.0,No
+C11895,2023-10-26,South,Basic,One year,9,26.04,234.37,1,4.0,No
+C11896,2021-05-19,East,Basic,Month-to-month,10,30.18,301.84,1,4.0,No
+C11897,2022-07-15,North,Premium,One year,54,87.64,4732.77,3,2.0,No
+C11898,2024-07-14,West,Standard,Two year,66,60.01,3960.81,0,2.0,No
+C11899,2022-07-16,South,Standard,One year,32,54.96,1758.75,3,3.0,No
+C11900,2024-06-19,North,Standard,Month-to-month,50,54.34,2717.07,2,3.0,Yes
+C11901,2022-07-11,East,Premium,Month-to-month,57,103.05,5873.62,1,3.0,Yes
+C11902,2022-02-13,West,Standard,Month-to-month,66,79.88,5272.2,0,3.0,No
+C11903,2021-02-21,East,Standard,One year,38,60.89,2313.99,1,3.0,No
+C11904,2024-01-05,West,Basic,One year,60,32.16,1929.34,2,4.0,No
+C11905,2022-04-27,North,Standard,One year,60,58.53,3511.82,1,3.0,No
+C11906,2022-04-19,South,Premium,Month-to-month,46,94.49,4346.76,1,3.0,Yes
+C11907,2024-04-20,East,Standard,One year,34,60.38,2053.08,1,4.0,No
+C11908,2023-11-05,West,Standard,Month-to-month,2,67.94,135.88,4,3.0,No
+C11909,2023-06-04,East,Premium,Two year,18,99.97,1799.41,2,4.0,No
+C11910,2024-05-02,East,Basic,Two year,8,34.17,273.4,0,,No
+C11911,2022-05-01,South,Basic,Month-to-month,56,27.47,1538.22,3,3.0,Yes
+C11912,2021-05-10,East,Standard,One year,61,73.95,4510.95,1,4.0,No
+C11913,2023-12-02,East,Premium,One year,60,88.94,5336.12,2,1.0,Yes
+C11914,2021-01-21,West,Basic,Month-to-month,21,32.34,679.07,4,2.0,Yes
+C11915,2021-12-23,West,Basic,Month-to-month,37,32.07,1186.77,1,4.0,No
+C11916,2023-08-28,East,Basic,Month-to-month,27,30.42,821.34,1,2.0,No
+C11917,2022-06-25,West,Standard,One year,67,52.12,3492.13,2,4.0,No
+C11918,2024-05-21,North,Basic,Month-to-month,16,21.99,351.84,0,2.0,No
+C11919,2022-01-12,East,Standard,Month-to-month,51,57.4,2927.62,2,4.0,No
+C11920,2022-02-04,South,Standard,One year,25,59.41,1485.24,1,3.0,No
+C11921,2022-06-15,East,Basic,Month-to-month,68,21.53,1464.31,0,3.0,No
+C11922,2022-01-20,North,Premium,One year,29,92.41,2679.98,2,3.0,No
+C11923,2021-07-01,South,Basic,Month-to-month,15,32.17,482.54,5,2.0,Yes
+C11924,2022-11-12,West,Standard,Month-to-month,26,65.0,1689.97,0,3.0,No
+C11925,2023-01-16,North,Basic,Month-to-month,68,25.44,1729.65,0,2.0,No
+C11926,2023-01-18,,Basic,Month-to-month,34,24.61,836.75,1,3.0,No
+C11927,2021-07-03,South,Basic,Two year,56,24.44,1368.46,1,4.0,No
+C11928,2021-03-07,West,Basic,One year,8,43.67,349.35,2,3.0,Yes
+C11929,2022-08-12,North,Basic,Month-to-month,68,31.73,2157.93,4,4.0,No
+C11930,2024-06-17,West,Basic,Month-to-month,32,28.4,908.78,0,3.0,No
+C11931,2023-09-17,North,Basic,Month-to-month,26,34.83,905.6,0,,No
+C11932,2023-06-03,South,Basic,Two year,18,42.57,766.21,1,3.0,No
+C11933,2024-03-11,East,Basic,Two year,41,35.82,1468.51,2,3.0,No
+C11934,2021-06-26,East,Standard,Month-to-month,51,50.22,2561.2,0,4.0,No
+C11935,2023-05-09,West,Premium,Month-to-month,65,98.27,6387.75,0,5.0,No
+C11936,2021-09-09,West,Basic,Month-to-month,38,26.36,1001.59,0,4.0,No
+C11937,2022-05-11,North,Premium,Month-to-month,49,96.72,4739.47,2,3.0,No
+C11938,2021-03-17,East,Standard,Month-to-month,57,51.47,2933.99,3,4.0,Yes
+C11939,2021-09-22,East,Basic,Month-to-month,21,26.43,554.96,0,3.0,No
+C11940,2021-11-04,South,Basic,Month-to-month,56,22.27,1246.87,1,2.0,No
+C11941,2021-12-31,East,Premium,One year,21,100.81,2117.08,2,4.0,No
+C11942,2024-06-16,West,Basic,One year,34,29.04,987.49,0,4.0,No
+C11943,2021-12-20,South,Basic,One year,69,20.28,1399.05,1,3.0,No
+C11944,2024-01-06,West,Standard,One year,38,48.51,1843.49,3,4.0,No
+C11945,2023-05-15,North,Standard,Month-to-month,49,55.89,2738.47,0,3.0,No
+C11946,2022-12-25,North,Premium,Month-to-month,55,102.68,5647.48,0,,Yes
+C11947,2023-09-26,East,Standard,Month-to-month,4,61.74,246.96,2,3.0,No
+C11948,2023-03-31,South,Basic,Month-to-month,68,28.37,1929.01,1,4.0,No
+C11949,2021-07-05,East,Basic,Month-to-month,19,8.9,169.15,2,4.0,No
+C11950,2021-03-10,South,Basic,Month-to-month,34,25.79,876.9,1,3.0,Yes
+C11951,2022-08-14,North,Standard,Month-to-month,41,54.31,2226.85,1,4.0,No
+C11952,2023-10-09,East,Premium,Month-to-month,35,96.75,3386.17,1,1.0,Yes
+C11953,2023-09-13,East,Basic,Two year,14,21.43,299.97,0,5.0,Yes
+C11954,2022-04-14,North,Basic,Two year,48,26.16,1255.66,3,1.0,No
+C11955,2023-06-27,North,Basic,One year,34,24.76,841.93,0,4.0,No
+C11956,2021-06-04,West,Basic,Month-to-month,29,45.09,1307.59,2,5.0,No
+C11957,2021-05-21,West,Standard,Month-to-month,49,62.99,3086.71,1,3.0,No
+C11958,2023-09-07,West,Premium,Two year,34,97.6,3318.36,3,1.0,No
+C11959,2023-01-17,South,Basic,One year,7,28.47,199.3,1,5.0,No
+C11960,2022-02-12,South,Standard,One year,72,58.05,4179.26,1,3.0,No
+C11961,2024-04-30,South,Premium,One year,19,99.89,1897.96,0,3.0,No
+C11962,2022-08-09,North,Basic,Two year,50,26.32,1316.14,2,3.0,No
+C11963,2024-01-20,South,Premium,One year,64,98.65,6313.81,1,4.0,No
+C11964,2021-08-16,North,Standard,Month-to-month,4,64.94,259.74,2,,No
+C11965,2021-11-04,North,Standard,Month-to-month,3,63.76,191.28,2,3.0,Yes
+C11966,2023-10-08,South,Basic,Two year,38,30.62,1163.49,0,5.0,No
+C11967,2023-12-30,North,Basic,Month-to-month,9,36.77,330.96,0,3.0,Yes
+C11968,2022-07-04,South,Basic,Month-to-month,37,30.11,1114.04,2,4.0,No
+C11969,2024-07-03,East,Premium,Month-to-month,60,92.85,5571.18,0,3.0,Yes
+C11970,2022-04-13,East,Premium,Month-to-month,60,88.24,5294.61,1,4.0,Yes
+C11971,2024-04-29,West,Basic,Month-to-month,49,24.57,1204.08,0,3.0,No
+C11972,2022-02-28,West,Standard,One year,67,58.38,3911.54,0,3.0,No
+C11973,2024-02-04,East,Basic,One year,34,31.16,1059.28,1,5.0,No
+C11974,2021-08-08,West,Standard,One year,43,65.24,2805.38,1,2.0,No
+C11975,2021-06-06,South,Standard,One year,62,55.3,3428.86,2,2.0,No
+C11976,2022-08-28,East,Premium,Month-to-month,28,93.91,2629.53,2,4.0,No
+C11977,2022-07-20,North,Standard,One year,16,63.4,1014.4,2,3.0,Yes
+C11978,2024-06-23,South,Basic,Month-to-month,69,35.84,2473.22,0,3.0,No
+C11979,2023-05-06,West,Basic,Month-to-month,1,25.88,25.88,0,3.0,No
+C11980,2023-12-09,East,Standard,Month-to-month,9,60.79,547.11,2,5.0,No
+C11981,2024-02-04,South,Premium,One year,59,107.04,6315.16,2,2.0,No
+C11982,2024-07-19,East,Basic,One year,47,30.69,1442.39,1,3.0,No
+C11983,2023-12-16,South,Basic,One year,46,28.43,1307.77,3,3.0,No
+C11984,2022-12-21,West,Basic,One year,51,16.25,828.8,2,2.0,No
+C11985,2022-06-22,North,Basic,Month-to-month,25,36.74,918.41,5,,Yes
+C11986,2022-12-12,North,Basic,One year,59,32.63,1925.44,6,3.0,No
+C11987,2022-04-08,North,Basic,Two year,42,29.52,1239.68,0,3.0,No
+C11988,2021-12-31,North,Basic,Month-to-month,23,25.96,597.11,3,4.0,No
+C11989,2023-06-29,West,Standard,One year,6,51.26,307.56,4,2.0,No
+C11990,2023-01-11,North,Premium,Month-to-month,24,98.16,2355.83,2,3.0,No
+C11991,2021-12-25,North,Premium,Month-to-month,23,98.12,2256.69,1,4.0,No
+C11992,2022-10-06,,Basic,One year,66,35.36,2333.94,3,5.0,No
+C11993,2022-07-01,East,Standard,Month-to-month,41,51.47,2110.21,4,1.0,Yes
+C11994,2023-10-24,East,Standard,Month-to-month,58,67.43,3911.05,1,4.0,No
+C11995,2024-01-14,South,Basic,Month-to-month,61,28.97,1767.18,2,5.0,No
+C11996,2023-09-16,North,Standard,Month-to-month,54,65.9,3558.63,1,3.0,No
+C11997,2021-12-31,West,Basic,One year,23,22.92,527.25,1,4.0,Yes
+C11998,2023-05-10,North,Basic,One year,15,30.84,462.67,4,3.0,No
+C11999,2024-01-09,North,Basic,Month-to-month,5,36.1,180.51,2,2.0,Yes
